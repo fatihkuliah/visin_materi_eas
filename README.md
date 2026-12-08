@@ -7,6 +7,22 @@ dibutuhkan untuk kuis itu, lalu semua soalnya beserta pembahasan.
 Sumber materi: halaman course <https://giga-iv.github.io/course/> (W09–W14), slide/infografis
 dari kelas, dan hasil Kahoot Kuis 5–9.
 
+## Cara menjalankan web latihan (ala Kahoot)
+
+Butuh Python 3 (sudah ada di Linux/macOS; di Windows install dari python.org).
+
+```sh
+cd latihan-kahoot
+python3 -m http.server 8000
+```
+
+Lalu buka **<http://localhost:8000>** di browser. Pilih kuis, lalu klik **Mulai**.
+Untuk mematikan server, tekan `Ctrl+C` di terminal.
+
+> Di Windows, pakai `python` atau `py` kalau `python3` tidak dikenali.
+> Kalau `index.html` dibuka langsung (double-click), daftar kuis tidak muncul otomatis. Pilih file
+> `latihan-kahoot/soal/kuisN.json` lewat tombol file di halaman awal.
+
 ## Mulai dari sini
 
 Buka folder [`rangkuman/pdf/`](rangkuman/pdf/).
@@ -37,11 +53,18 @@ Isi setiap PDF:
 3. Kuis 5 dan 6 cukup dibaca ringkasannya dan dicek soal berlabel merah.
 4. W14 dibaca terakhir, karena belum pernah keluar di kuis.
 
+## Latihan ala Kahoot
+
+Folder [`latihan-kahoot/`](latihan-kahoot/) berisi simulasi Kahoot: 304 soal (90 asli + 214 latihan baru),
+timer 30 detik, pause, skip, pilih soal, dan pembahasan. Jalankan `python3 -m http.server` di folder itu,
+lalu buka di browser. Detailnya ada di [README-nya](latihan-kahoot/README.md).
+
 ## Struktur folder
 
 ```
 EAS/
 ├── README.md
+├── latihan-kahoot/          ← simulasi Kahoot (index.html + soal/*.json)
 ├── rangkuman/
 │   ├── pdf/                 ← hasil jadi, baca ini
 │   └── tex/                 ← source LaTeX

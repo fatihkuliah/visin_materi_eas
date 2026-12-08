@@ -1,0 +1,938 @@
+{
+ "id": "kuis8",
+ "title": "Kuis 8 · W12 Chart spec & stack",
+ "timeLimit": 30,
+ "questions": [
+  {
+   "id": "k8-asli-01",
+   "type": "quiz",
+   "question": "A spec colours points by \"cluster\" (1, 2, 3) typed quantitative. What does the legend show?",
+   "options": [
+    "Three separate hues, one for each cluster",
+    "An error, because 1, 2 and 3 are numbers",
+    "A smooth gradient, so clusters look ordered",
+    "No legend, because colour needs a nominal field"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Type quantitative selalu digambar sebagai smooth gradient. Library mengikuti type yang ditulis, bukan arti angka 1, 2, 3.",
+   "origin": "kahoot",
+   "classPct": 44.12,
+   "wrongWhy": "A (14 orang memilih) adalah hasil kalau field-nya bertipe nominal. Angka cluster di sini hanya label, tapi spec menyebutnya quantitative."
+  },
+  {
+   "id": "k8-asli-02",
+   "type": "quiz",
+   "question": "x is month names typed nominal with no sort given. How do the months run along the axis?",
+   "options": [
+    "Alphabetical, so April comes before January",
+    "In calendar order, from January to December",
+    "Random, and different each time the page loads",
+    "Longest name first, then the shorter ones"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Nominal tidak punya urutan bawaan. Tanpa sort, library mengurutkan secara alfabetis, jadi April muncul sebelum January.",
+   "origin": "kahoot",
+   "classPct": 38.24,
+   "wrongWhy": "B (15 orang memilih) mengira library \"tahu\" urutan kalender. Library hanya melihat teks. Calendar order baru muncul dengan sort eksplisit atau type temporal."
+  },
+  {
+   "id": "k8-asli-03",
+   "type": "quiz",
+   "question": "y is the mean of sales per group. Group C has the most rows but not the tallest bar. Why?",
+   "options": [
+    "The y scale ignores groups that have many rows",
+    "Rows of group C were dropped as duplicates",
+    "The x axis sorted group C into the last place",
+    "A mean is the average per row, not the total"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Mean adalah average per row, bukan total. Jumlah row yang banyak tidak membuat average lebih tinggi.",
+   "origin": "kahoot",
+   "classPct": 85.29
+  },
+  {
+   "id": "k8-asli-04",
+   "type": "quiz",
+   "question": "The kiosk browser is old and cannot be updated. What should make you doubt a WebGPU only stack?",
+   "options": [
+    "WebGPU only works for flat charts, never for maps or 3D scenes",
+    "Support depends on browser and device, so check them first",
+    "WebGPU was removed from every major browser earlier this year",
+    "WebGPU needs a paid licence for every kiosk that runs it"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Support WebGPU tergantung browser dan device. Browser kiosk yang lama dan tidak bisa di-update mungkin belum mendukungnya.",
+   "origin": "kahoot",
+   "classPct": 64.71,
+   "wrongWhy": "A salah: WebGPU justru dipakai juga untuk peta dan 3D. C dan D juga klaim yang tidak benar."
+  },
+  {
+   "id": "k8-asli-05",
+   "type": "quiz",
+   "question": "A stacked bar uses stack \"normalize\". Users grew from 100 to 900. What can the reader not see?",
+   "options": [
+    "Which group holds the biggest share of the users",
+    "The share of each group inside every bar",
+    "That the total of users grew nine times",
+    "The order of the groups from bottom to top"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Stack normalize membuat setiap bar jadi 100%. Share tiap group terlihat, tapi total (100 jadi 900) hilang.",
+   "origin": "kahoot",
+   "classPct": 38.24,
+   "wrongWhy": "A dan B justru informasi yang paling jelas di chart normalize, karena memang itu tujuannya. Soalnya bertanya apa yang tidak terlihat."
+  },
+  {
+   "id": "k8-asli-06",
+   "type": "quiz",
+   "question": "A heatmap shows an ordered quantity in the rainbow scheme. Which Week 2 and 3 idea does it break?",
+   "options": [
+    "Hue steps do not read as an ordered change in lightness",
+    "Colour must never be used to carry a quantity on any heatmap",
+    "A good colour scale needs at least ten clearly separate hues",
+    "Warm colours must always be used for the larger values"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Urutan nilai dibaca dari perubahan lightness (terang ke gelap), bukan dari pergantian hue seperti rainbow.",
+   "origin": "kahoot",
+   "classPct": 61.76,
+   "wrongWhy": "B (8 orang memilih) adalah generalisasi berlebihan. Colour boleh membawa quantity; yang salah hanya pemilihan colour scale-nya. Pakai sequential scale."
+  },
+  {
+   "id": "k8-asli-07",
+   "type": "quiz",
+   "question": "Bars use a log y scale. Bar B looks twice as long as bar A. What follows?",
+   "options": [
+    "B is exactly twice A, as with any bar chart",
+    "B is about half of A, because logs reverse order",
+    "Nothing can be said, because log scales hide all data",
+    "B is not twice A, since length is not proportional"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Di log scale, panjang bar sebanding dengan logaritma nilai. Dua kali lebih panjang tidak berarti nilainya dua kali lipat.",
+   "origin": "kahoot",
+   "classPct": 44.12,
+   "wrongWhy": "A menganggap log scale sama dengan linear. C berlebihan: nilai tetap bisa dibaca dari axis. B salah karena log tidak membalik urutan."
+  },
+  {
+   "id": "k8-asli-08",
+   "type": "quiz",
+   "question": "A team says \"We choose D3 because it is powerful.\" What is missing from a defensible choice?",
+   "options": [
+    "A longer list of every feature and chart type that D3 offers",
+    "Data size, task and platform, a rejected option, a limit",
+    "A screenshot of the finished chart and the version of D3 used",
+    "A vote of everyone in the class on which tool looks best"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Pilihan stack yang bisa dipertahankan menyebut data size, task, platform, alternatif yang ditolak, dan limit.",
+   "origin": "kahoot",
+   "classPct": 67.65,
+   "wrongWhy": "A (10 orang memilih) cuma memperpanjang daftar fitur. Itu tetap tidak menjelaskan kenapa D3 cocok untuk kasus ini."
+  },
+  {
+   "id": "k8-asli-09",
+   "type": "quiz",
+   "question": "A team needs a hand drawn floor plan whose shapes no chart grammar has. Which tool fits best?",
+   "options": [
+    "Vega-Lite, a declarative grammar for standard charts",
+    "Altair, which writes Vega-Lite from Python",
+    "D3, because it draws every shape you tell it to",
+    "Observable Plot, for quick exploratory charts of tables"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Bentuk yang tidak ada di grammar chart mana pun hanya bisa digambar dengan tool imperative seperti D3.",
+   "origin": "kahoot",
+   "classPct": 67.65,
+   "wrongWhy": "Vega-Lite, Altair, dan Observable Plot adalah declarative, jadi terbatas pada grammar-nya."
+  },
+  {
+   "id": "k8-asli-10",
+   "type": "quiz",
+   "question": "A team must zoom and filter 2,000,000 GPS points live in the browser. Which stack fits?",
+   "options": [
+    "A GPU library such as Deck.gl, which draws on the graphics card",
+    "Altair with its default settings, sending all rows to the browser",
+    "Vega-Lite drawing one separate SVG circle for every single point",
+    "A data table with two million rows that the viewer scrolls"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Dua juta point yang harus di-zoom dan di-filter langsung butuh GPU, misalnya Deck.gl.",
+   "origin": "kahoot",
+   "classPct": 88.24
+  },
+  {
+   "id": "k8-asli-11",
+   "type": "quiz",
+   "question": "Altair raises MaxRowsError on a 40,000 row DataFrame. Which fix keeps the chart working?",
+   "options": [
+    "Type every field as nominal so that the rows are ignored",
+    "Switch the mark to point, which has no limit on rows",
+    "Hide the error message in the browser console panel",
+    "Aggregate or sample the rows first, or use VegaFusion"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "MaxRowsError muncul di atas 5000 row. Solusinya aggregate atau sample dulu, simpan data ke file, atau pakai VegaFusion.",
+   "origin": "kahoot",
+   "classPct": 91.18
+  },
+  {
+   "id": "k8-asli-12",
+   "type": "quiz",
+   "question": "Two million taxi trips, and the question is where pick ups are densest. Best first step?",
+   "options": [
+    "Draw all two million trips as separate SVG circles",
+    "Count trips in each map cell, then draw the cells",
+    "Keep only the first fifty rows and hope they are typical",
+    "Switch to a pie chart of trips for each hour"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Big data belum tentu big chart. Hitung jumlah per map cell dulu (aggregate), lalu gambar cell-nya.",
+   "origin": "kahoot",
+   "classPct": 73.53,
+   "wrongWhy": "Menggambar dua juta SVG circle (A) akan sangat lambat, dan mengambil 50 row pertama (C) tidak mewakili data."
+  },
+  {
+   "id": "k8-asli-13",
+   "type": "quiz",
+   "question": "A repository has data, code and a README, yet a colleague gets a different chart. What is likely missing?",
+   "options": [
+    "A logo and a longer title for the project page",
+    "A second copy of the data file",
+    "The versions of the libraries that were used",
+    "More comments written above every line of the code"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Data, code, dan README sudah ada. Yang kurang adalah versions library (requirements.txt atau lockfile).",
+   "origin": "kahoot",
+   "classPct": 85.29
+  },
+  {
+   "id": "k8-asli-14",
+   "type": "quiz",
+   "question": "A notebook shows a chart, but a fresh run from top to bottom gives an error. Which test finds the cause?",
+   "options": [
+    "Restart the kernel and run every cell in order",
+    "Zoom the browser out and reload the chart image",
+    "Run only the last cell twice in a row",
+    "Add more markdown cells above the chart"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Restart kernel lalu run all cells dari atas. Cara ini membuang hidden state.",
+   "origin": "kahoot",
+   "classPct": 88.24
+  },
+  {
+   "id": "k8-asli-15",
+   "type": "quiz",
+   "question": "A one page printed report has 40 rows and four totals to compare. Which stack fits?",
+   "options": [
+    "D3, because it is the most powerful tool for every chart",
+    "A declarative library: no custom shape and no GPU needed",
+    "A GPU library, to be safe in case the data grows",
+    "Any tool at all, because the stack never matters with 40 rows"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "40 row dan empat total tidak butuh custom shape maupun GPU. Library declarative sudah cukup.",
+   "origin": "kahoot",
+   "classPct": 64.71,
+   "wrongWhy": "D (6 orang memilih) salah karena stack tetap harus dipilih dengan alasan, walaupun datanya kecil. A salah karena \"powerful\" bukan alasan; D3 malah lebih sulit tanpa manfaat di sini."
+  },
+  {
+   "id": "k8-lat-01",
+   "question": "The idea that charts are assembled from independent parts is the:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Grammar of graphics",
+    "Martini glass",
+    "Base rate",
+    "Split attention"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Wilkinson (1999). Bar vs scatter hanya beda di mark."
+  },
+  {
+   "id": "k8-lat-02",
+   "question": "Changing \"mark\": \"point\" to \"bar\" with the same data gives:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A pie chart",
+    "Aggregated bars",
+    "The same rows drawn as bars",
+    "An error"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Hanya bentuk mark yang berubah, satu row tetap satu mark."
+  },
+  {
+   "id": "k8-lat-03",
+   "question": "In a spec, which key says what column goes to which channel?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "mark",
+    "data",
+    "title",
+    "encoding"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "encoding memetakan field ke x, y, color, size."
+  },
+  {
+   "id": "k8-lat-04",
+   "question": "Which slot usually hides the surprise when reading a spec?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "X",
+    "EXTRA",
+    "Y",
+    "MARK"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "color, size, stack, bin ada di EXTRA, sering terlewat."
+  },
+  {
+   "id": "k8-lat-05",
+   "question": "Sizes S, M, L should be typed as:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "ordinal",
+    "quantitative",
+    "nominal",
+    "temporal"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Ada urutan tapi bukan jarak angka: ordinal."
+  },
+  {
+   "id": "k8-lat-06",
+   "question": "A quantitative x-axis behaves like:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Alphabetical list",
+    "A ruler, gaps allowed",
+    "One slot per name",
+    "Random order"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Quantitative = penggaris, jarak bermakna."
+  },
+  {
+   "id": "k8-lat-07",
+   "question": "Months typed nominal with no sort appear:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "By value",
+    "In calendar order",
+    "Alphabetically",
+    "Randomly"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Nominal tanpa sort = urut alfabet."
+  },
+  {
+   "id": "k8-lat-08",
+   "question": "Fix for months shown alphabetically:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Use a log scale",
+    "Add a legend",
+    "Add an explicit sort, or type temporal",
+    "Change mark to line"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Library tidak tahu urutan kalender kecuali kamu menulisnya."
+  },
+  {
+   "id": "k8-lat-09",
+   "question": "Six rows, aggregate mean by course (IF, SI) gives how many bars?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "1"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Satu bar per course."
+  },
+  {
+   "id": "k8-lat-10",
+   "question": "A wrong field type produces an error message.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Library menggambar yang ditulis, tanpa error."
+  },
+  {
+   "id": "k8-lat-11",
+   "question": "Which tool is imperative?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Observable Plot",
+    "Vega-Lite",
+    "Altair",
+    "D3"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "D3: kamu menulis cara menggambar bentuk demi bentuk."
+  },
+  {
+   "id": "k8-lat-12",
+   "question": "Altair is…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A JS imperative library",
+    "A GPU renderer",
+    "A spreadsheet",
+    "Python that writes Vega-Lite"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Altair menghasilkan spec Vega-Lite."
+  },
+  {
+   "id": "k8-lat-13",
+   "question": "Rule for picking a library:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Most powerful tool always",
+    "Newest tool",
+    "Highest-level tool that can draw it",
+    "Whatever the team likes"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Turun ke D3 hanya untuk bentuk custom."
+  },
+  {
+   "id": "k8-lat-14",
+   "question": "SVG's advantage over Canvas:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "It draws millions of points",
+    "It needs no browser",
+    "Each mark is an element you can click and style",
+    "It uses the GPU"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "SVG: satu elemen per mark, bisa diklik dan dibaca screen reader."
+  },
+  {
+   "id": "k8-lat-15",
+   "question": "Universal row limit where SVG stops working?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "1,000 rows",
+    "None; measure on your device",
+    "10,000 rows",
+    "1 million rows"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Tidak ada angka universal. Tergantung device dan browser."
+  },
+  {
+   "id": "k8-lat-16",
+   "question": "Deck.gl / regl-scatterplot belong to which group?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Notebook tools",
+    "GPU (WebGL)",
+    "Declarative grammar",
+    "SVG"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Library GPU untuk jutaan mark."
+  },
+  {
+   "id": "k8-lat-17",
+   "question": "Three facts to write before choosing a stack:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Budget, team, deadline",
+    "Title, axis, legend",
+    "Colour, font, size",
+    "Data, task, platform"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "DATA, TASK, PLATFORM."
+  },
+  {
+   "id": "k8-lat-18",
+   "question": "A complete stack answer includes a reason, a rejected option and…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A limit",
+    "A screenshot",
+    "A vote",
+    "A logo"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Limit: apa yang terjadi kalau data 100× lebih besar."
+  },
+  {
+   "id": "k8-lat-19",
+   "question": "Which is NOT part of a reproducible pipeline?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A screenshot of the chart",
+    "Pinned versions",
+    "Data or how to get it",
+    "One command in README"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Empat hal: data, code, versions, one command."
+  },
+  {
+   "id": "k8-lat-20",
+   "question": "MaxRowsError appears because Altair…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Cannot read CSV",
+    "Has no bar mark",
+    "Embeds the data inside the spec",
+    "Needs a GPU"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Data ditanam di spec lalu dikirim ke browser."
+  },
+  {
+   "id": "k8-lat-21",
+   "question": "Which TWO fix MaxRowsError? (select two)",
+   "origin": "latihan",
+   "type": "multi",
+   "options": [
+    "Aggregate or sample first",
+    "Save data to a file and point the chart to it",
+    "Switch mark to point",
+    "Delete the legend"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Tiga solusi: aggregate/sample, simpan ke file, atau VegaFusion."
+  },
+  {
+   "id": "k8-lat-22",
+   "question": "A notebook that runs top to bottom after \"restart & run all\" has no hidden state.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Itu tesnya."
+  },
+  {
+   "id": "k8-lat-23",
+   "question": "The spec has \"mark\": \"point\". How many marks for 6 rows (no aggregate)?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "12",
+    "2",
+    "1",
+    "6"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Tanpa aggregate, 1 row = 1 mark."
+  },
+  {
+   "id": "k8-lat-24",
+   "question": "\"I saw the word score and thought bar.\" The lesson:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Read the mark from the spec, not a guess",
+    "Score always means bar",
+    "Ignore the spec",
+    "Bars are default"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Spec bilang mark: point, jadi tiap row satu titik."
+  },
+  {
+   "id": "k8-lat-25",
+   "question": "Mean score per course in the example (IF vs SI):",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "IF = SI",
+    "IF ≈ 63.7, SI ≈ 62.3",
+    "IF ≈ 74, SI ≈ 79",
+    "IF ≈ 55, SI ≈ 48"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "IF (55+62+74)/3 ≈ 63,7. SI (48+60+79)/3 ≈ 62,3."
+  },
+  {
+   "id": "k8-lat-26",
+   "question": "Adding \"color\": course (nominal) gives:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Two separate hues with a legend",
+    "A gradient",
+    "Six colours",
+    "An error"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Nominal di colour = hue terpisah."
+  },
+  {
+   "id": "k8-lat-27",
+   "question": "Ordinal colour usually runs:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "As separate hues",
+    "Random",
+    "Rainbow",
+    "Light to dark"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Ordinal punya urutan, jadi terang ke gelap."
+  },
+  {
+   "id": "k8-lat-28",
+   "question": "A temporal axis is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "One slot per name",
+    "A gradient",
+    "A ruler in calendar time",
+    "Alphabetical"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Temporal = tanggal dan waktu."
+  },
+  {
+   "id": "k8-lat-29",
+   "question": "Clusters labelled 1, 2, 3 should be typed:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "ordinal",
+    "nominal",
+    "quantitative",
+    "temporal"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Angka hanya label, tidak ada urutan atau jarak."
+  },
+  {
+   "id": "k8-lat-30",
+   "question": "In D3, d3.scaleLinear([0,10],[40,360]) maps…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Rows to columns",
+    "Pixels to data",
+    "Data 0–10 to pixels 40–360",
+    "Colours to data"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Imperative: kamu sendiri membuat scale dari domain data ke pixel."
+  },
+  {
+   "id": "k8-lat-31",
+   "question": "Class vote: custom shape no library has. Answer?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "D3",
+    "A pie chart",
+    "Vega-Lite",
+    "Altair"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Bentuk custom hanya bisa dengan tool imperative."
+  },
+  {
+   "id": "k8-lat-32",
+   "question": "In the live demo, SVG added ~500 elements, Canvas added…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "0",
+    "500",
+    "1",
+    "5000"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Canvas = satu permukaan piksel, jadi hanya satu elemen."
+  },
+  {
+   "id": "k8-lat-33",
+   "question": "Uber's 2016 announcement drew in the browser…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "5000 rows with SVG",
+    "One chart in D3",
+    "A table",
+    "Two million points with a GPU framework"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Deck.gl, contoh GPU untuk data sangat besar."
+  },
+  {
+   "id": "k8-lat-34",
+   "question": "Drawing time in the demo depends on:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The colour",
+    "Nothing",
+    "Your device and browser, now",
+    "Only the library"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Satu bacaan, berubah tiap run. Tidak ada angka universal."
+  },
+  {
+   "id": "k8-lat-35",
+   "question": "Which declarative tool is JavaScript?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "D3",
+    "Altair",
+    "Deck.gl",
+    "Observable Plot"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Observable Plot: declarative dalam JS. Altair Python, D3 imperative."
+  },
+  {
+   "id": "k8-lat-36",
+   "question": "MaxRowsError threshold:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Any CSV file",
+    "More than 500 rows",
+    "More than 5,000 rows",
+    "More than 1 million rows"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Altair melindungi browser di atas 5.000 row."
+  },
+  {
+   "id": "k8-lat-37",
+   "question": "Which tool lets Altair handle large data on the server side?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "regl",
+    "Matplotlib",
+    "VegaFusion",
+    "D3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Salah satu dari tiga solusi MaxRowsError."
+  },
+  {
+   "id": "k8-lat-38",
+   "question": "A file that pins exact library versions:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "requirements.txt or a lockfile",
+    "index.html",
+    "README",
+    "A screenshot"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "VERSIONS adalah bagian yang paling sering lupa."
+  },
+  {
+   "id": "k8-lat-39",
+   "question": "\"We chose D3 because it is powerful\" lacks:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A screenshot",
+    "Nothing",
+    "A colour palette",
+    "Data, task, platform reasons, rejection and limit"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Alasan, opsi yang ditolak, dan batasan tidak disebut."
+  },
+  {
+   "id": "k8-lat-40",
+   "question": "Big data always needs a big chart.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Sering cukup aggregate dulu, lalu gambar beberapa ribu cell."
+  },
+  {
+   "id": "k8-lat-41",
+   "question": "Normalize hides whether the total grew.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Semua bar jadi 100%."
+  },
+  {
+   "id": "k8-lat-42",
+   "question": "Which TWO are declarative? (select two)",
+   "origin": "latihan",
+   "type": "multi",
+   "options": [
+    "Vega-Lite",
+    "Altair",
+    "D3",
+    "Raw Canvas API"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Vega-Lite, Altair, Observable Plot declarative. D3 imperative."
+  }
+ ]
+}

@@ -1,0 +1,939 @@
+{
+ "id": "kuis7",
+ "title": "Kuis 7 · W11 What a chart gives",
+ "timeLimit": 30,
+ "questions": [
+  {
+   "id": "k7-asli-01",
+   "type": "quiz",
+   "question": "A chart image has no text alternative. What does a screen reader usually announce?",
+   "options": [
+    "\"Image\", or the file name, with no data at all",
+    "The chart title and both axis labels read aloud",
+    "A short summary that the browser writes itself",
+    "Every data value in the chart, from left to right"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Image tanpa text alternative hanya dibacakan \"image\" atau nama file-nya. Tidak ada data sama sekali.",
+   "origin": "kahoot",
+   "classPct": 74.29,
+   "wrongWhy": "B dan C (6 dan 2 orang memilih) salah karena screen reader tidak bisa melihat isi gambar. Judul, axis label, dan summary hanya terbaca kalau ditulis sebagai teks."
+  },
+  {
+   "id": "k7-asli-02",
+   "type": "quiz",
+   "question": "\"The highest value is 82.6, in Japan.\" Which level of chart description is this?",
+   "options": [
+    "Level 1, construction",
+    "Level 2, statistics",
+    "Level 3, patterns",
+    "Level 4, context"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Nilai tertinggi beserta angkanya adalah statistik, yaitu Level 2.",
+   "origin": "kahoot",
+   "classPct": 88.57
+  },
+  {
+   "id": "k7-asli-03",
+   "type": "quiz",
+   "question": "You must cut one sentence from a description for blind readers. Which one goes?",
+   "options": [
+    "Highest loans are in week 7, at about 900",
+    "Loans rise to mid semester, then fall, with one dip",
+    "So the library should add staff in the middle weeks",
+    "A line chart of weekly loans, weeks across the bottom"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\"So the library should add staff\" adalah kesimpulan author (Level 4). Blind reader menilai Level 4 paling tidak berguna, jadi kalimat ini yang dibuang.",
+   "origin": "kahoot",
+   "classPct": 57.14,
+   "wrongWhy": "A adalah Level 2 (angka), B Level 3 (pola), D Level 1 (construction). Ketiganya justru yang dibutuhkan."
+  },
+  {
+   "id": "k7-asli-04",
+   "type": "quiz",
+   "question": "A reader presses a key to move from a chart summary down to its axes. Which design dimension is this?",
+   "options": [
+    "Description, what the screen reader says at each place",
+    "Structure, how the information is organised as a tree",
+    "Sonification, turning values into pitch",
+    "Navigation, how the reader moves between places"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Menekan tombol untuk berpindah tempat adalah navigation.",
+   "origin": "kahoot",
+   "classPct": 54.29,
+   "wrongWhy": "Structure (B, 8 orang memilih) adalah susunan tree-nya: summary → axis → point. Structure adalah \"peta\"-nya, navigation adalah \"cara bergerak\" di peta itu."
+  },
+  {
+   "id": "k7-asli-05",
+   "type": "quiz",
+   "question": "A sonified line chart rises, then one note jumps far above the rest. What does the listener learn?",
+   "options": [
+    "The exact value of that note, to one decimal place",
+    "The trend is rising, and one value is an outlier",
+    "The unit and scale printed on the y-axis",
+    "Which year each of the notes belongs to"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Sonification memberi bentuk: trend naik, dan satu note yang melompat jauh adalah outlier.",
+   "origin": "kahoot",
+   "classPct": 71.43,
+   "wrongWhy": "Unit dan scale (C), nilai tepat (A), dan tahun (D) tidak bisa didengar dari pitch."
+  },
+  {
+   "id": "k7-asli-06",
+   "type": "quiz",
+   "question": "A button shows \"Lantai 2\" but its accessible name is \"btn-floor-2\". Which criterion fails?",
+   "options": [
+    "SC 1.4.3 Contrast (Minimum)",
+    "SC 2.2.2 Pause, Stop, Hide",
+    "SC 2.5.3 Label in Name",
+    "SC 1.4.1 Use of Colour"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Teks yang terlihat (\"Lantai 2\") harus termuat di accessible name. Itu SC 2.5.3 Label in Name.",
+   "origin": "kahoot",
+   "classPct": 88.57
+  },
+  {
+   "id": "k7-asli-07",
+   "type": "quiz",
+   "question": "Why can a public kiosk not rely on features that visitors must learn beforehand?",
+   "options": [
+    "Screen readers cannot learn any new keys after they start",
+    "WCAG does not allow any on-screen hints on a public kiosk",
+    "Kiosks cannot play sound for any visitor who needs it",
+    "Most visitors use it once, so it must teach in place"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Kebanyakan visitor memakai kiosk sekali, jadi tidak sempat belajar. Instruksi harus diajarkan di tempat.",
+   "origin": "kahoot",
+   "classPct": 77.14,
+   "wrongWhy": "WCAG tidak melarang hint (B). Justru hint satu baris di tempat adalah solusinya."
+  },
+  {
+   "id": "k7-asli-08",
+   "type": "quiz",
+   "question": "Why are data values usually mapped to pitch on a logarithmic scale?",
+   "options": [
+    "Laptop speakers distort the lowest notes",
+    "Pitch is heard as ratios, not equal steps",
+    "It lets listeners hear exact decimal values",
+    "WCAG 1.1.1 asks for it in every sound"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Telinga mendengar pitch sebagai ratio: 220 ke 440 Hz terdengar sama besar dengan 440 ke 880 Hz. Karena itu dipakai logarithmic scale.",
+   "origin": "kahoot",
+   "classPct": 77.14,
+   "wrongWhy": "Pitch tidak bisa memberi nilai desimal yang tepat (C)."
+  },
+  {
+   "id": "k7-asli-09",
+   "type": "quiz",
+   "question": "Alt text says \"Bar chart showing data.\" Which rewrite helps a blind reader most?",
+   "options": [
+    "Loans by week: peak 900 in week 7, low 150 in week 1, one dip",
+    "A tall, colourful bar chart with a legend and a grey title bar",
+    "Bar chart of loans by week; it proves the library needs more staff",
+    "Figure 3: see the report for the chart of loans by week"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "A memberi isi chart: variabel (loans by week), angka extreme (900 dan 150), dan pola (one dip). Itu Level 1–3.",
+   "origin": "kahoot",
+   "classPct": 57.14,
+   "wrongWhy": "C (8 orang memilih) sudah menyebut jenis chart, tapi isinya kesimpulan (Level 4) dan kata \"proves\" berlebihan. B hanya menggambarkan tampilan, D hanya merujuk ke tempat lain."
+  },
+  {
+   "id": "k7-asli-10",
+   "type": "quiz",
+   "question": "One screen says \"Kembali\" and another says \"Mundur\" for the same action. Which WCAG idea fails?",
+   "options": [
+    "Non-text content: every image needs a text alternative",
+    "Language of page: each passage declares its language",
+    "Consistent identification: same function, same name",
+    "Label in name: the visible text is in the accessible name"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Satu fungsi harus punya satu nama di semua screen. Itu Consistent Identification (SC 3.2.4).",
+   "origin": "kahoot",
+   "classPct": 91.43
+  },
+  {
+   "id": "k7-asli-11",
+   "type": "quiz",
+   "question": "Which label for a kiosk button follows the four plain-wording checks best?",
+   "options": [
+    "Go",
+    "Room locator service, version two",
+    "More information and options",
+    "Show my room on the map"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\"Show my room on the map\" lolos keempat plain-language check: menyebut apa yang terjadi, memakai kata reader, konsisten, dan kata penting di depan.",
+   "origin": "kahoot",
+   "classPct": 31.43,
+   "wrongWhy": "C (17 orang memilih) terdengar aman tapi tidak menyebut apa yang terjadi kalau ditekan, jadi gagal di check 1. B memakai bahasa sistem. A (\"Go\") adalah contoh buruk yang disebut langsung di kuliah."
+  },
+  {
+   "id": "k7-asli-12",
+   "type": "quiz",
+   "question": "A sonified chart starts with two short tones, one low and one high. What are they for?",
+   "options": [
+    "They act like the bottom and top of the y-axis",
+    "They tell the listener which language to expect",
+    "They show where each new data series begins",
+    "They test that the speakers are loud enough"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Dua tone pembuka adalah nada terendah dan tertinggi scale. Fungsinya seperti bawah dan atas y-axis, supaya listener tahu batasnya.",
+   "origin": "kahoot",
+   "classPct": 54.29,
+   "wrongWhy": "C (8 orang memilih) salah karena tone itu diputar sekali di awal setiap clip, bukan di antara data series."
+  },
+  {
+   "id": "k7-asli-13",
+   "type": "quiz",
+   "question": "Why is a 120 row data table a weak description of a rising trend?",
+   "options": [
+    "Screen readers cannot read the cells of a table aloud at all",
+    "The listener must hold the values and work out the trend",
+    "WCAG 1.1.1 forbids using any table as a description",
+    "A table always hides the highest and lowest values"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Listener harus mengingat 120 nilai satu per satu, lalu menyimpulkan trend-nya sendiri.",
+   "origin": "kahoot",
+   "classPct": 54.29,
+   "wrongWhy": "WCAG tidak melarang table (C), dan screen reader bisa membaca table (A). Table memuat semua nilai, tapi tidak menyampaikan pola."
+  },
+  {
+   "id": "k7-asli-14",
+   "type": "quiz",
+   "question": "A description holds only Level 1 and Level 4. What do blind readers still lack?",
+   "options": [
+    "The chart title, which they never hear read",
+    "More of the author's own conclusions",
+    "Statistics and trends, Levels 2 and 3",
+    "The colour of each bar and the font used"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Level 1 dan 4 sudah ada. Yang hilang adalah Level 2 (angka) dan Level 3 (pola), padahal dua itu yang paling dibutuhkan.",
+   "origin": "kahoot",
+   "classPct": 60.0,
+   "wrongWhy": "B (lebih banyak kesimpulan author) justru Level 4, yang sudah ada dan dinilai paling tidak berguna."
+  },
+  {
+   "id": "k7-asli-15",
+   "type": "quiz",
+   "question": "An English label sits on an Indonesian page with no language declared. What happens?",
+   "options": [
+    "The screen reader skips the label as foreign text",
+    "The screen reader translates it into Indonesian first",
+    "The label is read in perfect English",
+    "It is read with Indonesian pronunciation"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Screen reader memakai language halaman. Label bahasa Inggris tanpa language declaration dibaca dengan lafal Indonesia.",
+   "origin": "kahoot",
+   "classPct": 60.0,
+   "wrongWhy": "A (9 orang memilih) salah karena screen reader tidak melewati teks asing. Teks tetap dibaca, hanya lafalnya salah. Screen reader juga tidak menerjemahkan (B)."
+  },
+  {
+   "id": "k7-lat-01",
+   "question": "A chart drawn in <canvas> with no text gives a screen reader…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "An auto summary",
+    "All data values",
+    "Nothing at all",
+    "The title only"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Canvas tanpa teks tidak dibacakan sama sekali."
+  },
+  {
+   "id": "k7-lat-02",
+   "question": "WCAG SC 1.1.1 asks for a text alternative that serves:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The exact pixel colours",
+    "The file name",
+    "A one-word label",
+    "The equivalent purpose"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Equivalent purpose: pembaca bisa melakukan hal yang sama dengan pembaca awas."
+  },
+  {
+   "id": "k7-lat-03",
+   "question": "W3C's two-part approach for complex images:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Long alt only",
+    "Short alt + long description",
+    "File name + title",
+    "Caption only"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Alt pendek (gambar apa dan poin utamanya) ditambah long description (teks atau tabel)."
+  },
+  {
+   "id": "k7-lat-04",
+   "question": "\"A line chart of weekly loans, weeks on the x-axis.\" Level?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Level 4",
+    "Level 3",
+    "Level 1",
+    "Level 2"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Construction: jenis chart dan axis = Level 1."
+  },
+  {
+   "id": "k7-lat-05",
+   "question": "\"Loans rise to mid-semester, then fall.\" Level?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Level 1",
+    "Level 3",
+    "Level 2",
+    "Level 4"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Pattern/trend = Level 3."
+  },
+  {
+   "id": "k7-lat-06",
+   "question": "Which levels can a computer generate from data alone?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Only Level 4",
+    "None",
+    "Levels 1 and 2",
+    "Levels 3 and 4"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "L1 dan L2 bisa dihitung dari data. L3 butuh mata, L4 butuh pengetahuan dunia."
+  },
+  {
+   "id": "k7-lat-07",
+   "question": "The four levels of Lundgard & Satyanarayan are a quality ranking.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Levelnya adalah jenis isi yang berbeda, bukan peringkat kualitas."
+  },
+  {
+   "id": "k7-lat-08",
+   "question": "In the 50-word recipe, what comes first?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The conclusion",
+    "The colour scheme",
+    "All data values",
+    "One L1 clause (what chart)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Overview dulu: satu klausa L1, lalu L2, lalu L3. L4 diserahkan ke teks sekitar."
+  },
+  {
+   "id": "k7-lat-09",
+   "question": "Zong et al. (2022) tested their designs with how many blind readers?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "90",
+    "13",
+    "5",
+    "30"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "13 pembaca tunanetra."
+  },
+  {
+   "id": "k7-lat-10",
+   "question": "In Zong et al., \"what is read aloud at each place\" is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Structure",
+    "Navigation",
+    "Description",
+    "Sonification"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Description = isi yang dibacakan. Structure = tree, navigation = cara bergerak."
+  },
+  {
+   "id": "k7-lat-11",
+   "question": "In a frequency of 220 Hz → 440 Hz, the pitch rises by:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Two octaves",
+    "No change",
+    "Half an octave",
+    "One octave"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Dua kali frekuensi = satu oktaf."
+  },
+  {
+   "id": "k7-lat-12",
+   "question": "Mapping value 0–100 to 220–880 Hz covers:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Ten octaves",
+    "Two octaves",
+    "One octave",
+    "Four octaves"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "220→440→880: dua oktaf, nyaman didengar."
+  },
+  {
+   "id": "k7-lat-13",
+   "question": "\"Does more mean higher pitch?\" This question is about:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Level 4",
+    "Contrast",
+    "Navigation",
+    "Polarity"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Polarity (Walker 2002): pendengar tidak selalu sepakat, jadi harus disebutkan."
+  },
+  {
+   "id": "k7-lat-14",
+   "question": "Sonification can NOT give the listener:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A dip",
+    "An outlier",
+    "The exact value, like 17.3",
+    "A rising trend"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Pitch memberi bentuk, bukan nilai tepat atau unit."
+  },
+  {
+   "id": "k7-lat-15",
+   "question": "Which button label passes \"say what happens\"?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Go",
+    "Options",
+    "Print this room's timetable",
+    "OK"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Label menyebut apa yang terjadi kalau ditekan."
+  },
+  {
+   "id": "k7-lat-16",
+   "question": "\"Kembali\" on one screen, \"Mundur\" on another fails:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "SC 1.1.1 Non-text",
+    "SC 3.1.1 Language",
+    "SC 2.5.3 Label in Name",
+    "SC 3.2.4 Consistent Identification"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Fungsi sama harus punya nama sama di semua layar."
+  },
+  {
+   "id": "k7-lat-17",
+   "question": "A heading just says \"Info\". Which WCAG area?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "2.4.6 Headings and Labels",
+    "1.4.3 Contrast",
+    "3.1.2 Language of Parts",
+    "2.2.2 Pause"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Label/heading harus menjelaskan tujuannya."
+  },
+  {
+   "id": "k7-lat-18",
+   "question": "An English label inside an Indonesian page needs:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A language declaration (3.1.2)",
+    "A tooltip",
+    "A translation by the reader",
+    "Bold text"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Language of Parts. Tanpa itu dibaca dengan lafal Indonesia."
+  },
+  {
+   "id": "k7-lat-19",
+   "question": "Where should key words go in a label?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "In a tooltip",
+    "At the front",
+    "At the end",
+    "In brackets"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Pembaca dan screen reader memindai awal label."
+  },
+  {
+   "id": "k7-lat-20",
+   "question": "ISO 24495-1 defines good text as text readers can…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Print",
+    "Find, understand and use",
+    "Translate",
+    "Read in 5 seconds"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Plain language: find, understand, use."
+  },
+  {
+   "id": "k7-lat-21",
+   "question": "Where should the second language label go?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Only in audio",
+    "On a separate screen",
+    "Hidden in a menu",
+    "Beside the first, same order, each declared"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Bahasa kedua di samping bahasa pertama, urutan sama, masing-masing dideklarasikan."
+  },
+  {
+   "id": "k7-lat-22",
+   "question": "A table of all values is enough on its own for a long chart description.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Tabel memuat nilai, tapi trend dan exception harus ditulis."
+  },
+  {
+   "id": "k7-lat-23",
+   "question": "WCAG SC 1.1.1 is at which level?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Level A (minimum)",
+    "Level AAA",
+    "Level AA",
+    "Not in WCAG"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Level A = syarat minimum. Chart tanpa alt gagal syarat minimum."
+  },
+  {
+   "id": "k7-lat-24",
+   "question": "Lundgard & Satyanarayan compared how many blind and sighted readers?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "13 blind, 13 sighted",
+    "30 blind, 90 sighted",
+    "5 blind, 5 sighted",
+    "90 blind, 30 sighted"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "30 pembaca tunanetra dan 90 pembaca awas, dan penilaian keduanya sangat berbeda."
+  },
+  {
+   "id": "k7-lat-25",
+   "question": "\"Loans are highest in week 7, about 900\" is Level…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "4: context",
+    "1: construction",
+    "3: patterns",
+    "2: statistics"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Ekstrem, range, perbandingan = Level 2."
+  },
+  {
+   "id": "k7-lat-26",
+   "question": "\"Exam stress caused the dip\" is Level…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "2: statistics",
+    "4: context",
+    "1: construction",
+    "3: patterns"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Sebab dan makna = Level 4."
+  },
+  {
+   "id": "k7-lat-27",
+   "question": "Level 1 alone…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Replaces a table",
+    "Helps almost nobody",
+    "Is the most useful",
+    "Is forbidden by WCAG"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Hanya menyebut jenis chart tidak memberi isi."
+  },
+  {
+   "id": "k7-lat-28",
+   "question": "Zong et al.'s tree goes from overview to axes to intervals to…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Legends only",
+    "Colours",
+    "Fonts",
+    "Points"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Overview → axes → intervals → points."
+  },
+  {
+   "id": "k7-lat-29",
+   "question": "Jumping straight to a target in the tree is which kind of navigation?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Targeted",
+    "Structural",
+    "Random",
+    "Spatial"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Turun/naik = structural, sideways sepanjang axis = spatial, lompat = targeted."
+  },
+  {
+   "id": "k7-lat-30",
+   "question": "In the clips, each data note lasts:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "0.6 seconds",
+    "3 seconds",
+    "0.1 seconds",
+    "1 minute"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Dua reference tone, lalu 12 note masing-masing 0,6 detik, total sekitar 8 detik."
+  },
+  {
+   "id": "k7-lat-31",
+   "question": "Value 100 in the clips plays:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "220 Hz",
+    "440 Hz",
+    "1000 Hz",
+    "880 Hz"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Value 0 = 220 Hz, value 100 = 880 Hz."
+  },
+  {
+   "id": "k7-lat-32",
+   "question": "Clip 1 rises to a peak in the middle then falls. It matches:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Chart A",
+    "Chart B",
+    "Chart C",
+    "No chart"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Clip 1 = chart B. Clip 3 = chart C (turun ke titik rendah lalu pulih)."
+  },
+  {
+   "id": "k7-lat-33",
+   "question": "Clip 2 is flat, then rises sharply at the end. What can you tell?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The year",
+    "The exact last value",
+    "The unit",
+    "The shape: flat then a late jump"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Sonification memberi bentuk, bukan nilai tepat."
+  },
+  {
+   "id": "k7-lat-34",
+   "question": "If polarity is unclear, you should…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Test it, or say it: \"higher pitch means more\"",
+    "Remove the reference tones",
+    "Use louder notes",
+    "Use a table only"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Walker (2002): pendengar tidak selalu sepakat soal polarity."
+  },
+  {
+   "id": "k7-lat-35",
+   "question": "A QR code with no text label mainly fails:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "2.2.2 Pause",
+    "1.4.3 Contrast",
+    "3.3.2 Labels or Instructions",
+    "3.1.1 Language"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Konten yang butuh input harus punya label atau instruksi."
+  },
+  {
+   "id": "k7-lat-36",
+   "question": "A voice-control user says \"tap Lantai 2\" but the name is \"floor-btn-2\". Result?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "It works fine",
+    "It opens a menu",
+    "They cannot reach the button",
+    "It reads in English"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "SC 2.5.3: teks terlihat harus termuat di accessible name."
+  },
+  {
+   "id": "k7-lat-37",
+   "question": "\"Classes now in this room\" vs \"Info\" as a heading:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "\"Info\" passes, it is shorter",
+    "Both fail",
+    "\"Classes now in this room\" passes 2.4.6",
+    "Both pass"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Heading harus menjelaskan isinya."
+  },
+  {
+   "id": "k7-lat-38",
+   "question": "The kiosk's 3D building is…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Decoration only",
+    "Read automatically",
+    "Also a chart that needs a text alternative",
+    "Exempt from WCAG"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Canvas 3D tanpa teks tidak dibacakan apa pun."
+  },
+  {
+   "id": "k7-lat-39",
+   "question": "Shneiderman's order that structured navigation follows:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Overview, zoom and filter, details on demand",
+    "Filter, then nothing",
+    "Details first, then overview",
+    "Random access only"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Ringkasan dulu, lalu turun ke detail kalau diminta."
+  },
+  {
+   "id": "k7-lat-40",
+   "question": "Blind readers wanted Level 3 because sighted readers see patterns at a glance.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Pattern adalah yang tidak bisa mereka dapat sendiri."
+  },
+  {
+   "id": "k7-lat-41",
+   "question": "A missing language declaration makes the screen reader skip the text.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Teks tetap dibacakan, hanya dengan lafal yang salah."
+  },
+  {
+   "id": "k7-lat-42",
+   "question": "Which TWO are plain-language label checks? (select two)",
+   "origin": "latihan",
+   "type": "multi",
+   "options": [
+    "Say what happens",
+    "Key word first",
+    "Use system codes",
+    "Use different words per screen"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Empat cek: sebut apa yang terjadi, kata pembaca, satu kata untuk satu hal, kata penting di depan."
+  }
+ ]
+}

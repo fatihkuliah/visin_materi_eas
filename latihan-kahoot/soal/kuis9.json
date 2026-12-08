@@ -1,0 +1,1247 @@
+{
+ "id": "kuis9",
+ "title": "Kuis 9 · W13 A generated chart is a claim",
+ "timeLimit": 30,
+ "questions": [
+  {
+   "id": "k9-asli-01",
+   "type": "quiz",
+   "question": "Which component of the NL2VIS pipeline can a human inspect and verify directly?",
+   "options": [
+    "The visualization spec",
+    "The hidden tokens",
+    "The graphics renderer",
+    "The raw weights"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Spec adalah satu-satunya bagian pipeline yang bisa dibaca manusia baris per baris.",
+   "origin": "kahoot",
+   "classPct": 90.48
+  },
+  {
+   "id": "k9-asli-02",
+   "type": "truefalse",
+   "question": "Language models fail quietly on vague prompts by returning a plausible visual specification.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "LLM tidak bilang \"saya tidak paham\". Ia tetap memberi spec yang terlihat masuk akal. Itu yang disebut fail quietly.",
+   "origin": "kahoot",
+   "classPct": 92.86
+  },
+  {
+   "id": "k9-asli-03",
+   "type": "quiz",
+   "question": "Why does stating the viewer task improve the generated chart over naming marks?",
+   "options": [
+    "It formats data tables",
+    "It reduces token count",
+    "It speeds up rendering",
+    "It implies necessary sorting"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Task seperti \"viewer must see which stall sells most\" sudah menyiratkan sort dan perbandingan, jadi lebih banyak pilihan yang tertutup.",
+   "origin": "kahoot",
+   "classPct": 78.57
+  },
+  {
+   "id": "k9-asli-04",
+   "type": "quiz",
+   "question": "Why should you write wait_min instead of waiting time inside your prompt text?",
+   "options": [
+    "Prevents hallucinating missing columns",
+    "Makes the text shorter",
+    "Improves color palette selection",
+    "Guarantees faster server response"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Nama kolom yang persis mencegah model mengarang kolom yang tidak ada (hallucinated field).",
+   "origin": "kahoot",
+   "classPct": 80.95
+  },
+  {
+   "id": "k9-asli-05",
+   "type": "quiz",
+   "question": "What specific challenge inspired researchers to create the newer nvBench two point zero benchmark?",
+   "options": [
+    "Slow graphics rendering speeds",
+    "Corrupted tabular database files",
+    "Missing open source fonts",
+    "Ambiguous natural language queries"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "nvBench 2.0 dibuat untuk query yang ambiguous, yaitu pertanyaan yang punya lebih dari satu chart benar.",
+   "origin": "kahoot",
+   "classPct": 85.71
+  },
+  {
+   "id": "k9-asli-06",
+   "type": "multi",
+   "question": "Which two habits ensure reproducible results when generating visualization specifications with chat assistants?",
+   "options": [
+    "Record the model name",
+    "Use vague aesthetic terms",
+    "Start a new chat",
+    "Combine multiple previous sessions"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Dua kebiasaan reproducible dari kuliah: record the model name, dan start a new chat untuk setiap run.",
+   "origin": "kahoot",
+   "classPct": 35.71,
+   "wrongWhy": "D (25 orang memilih) justru kebalikannya. Chat mengingat percakapan sebelumnya, jadi menggabungkan sesi lama membuat hasil ikut terpengaruh dan tidak bisa diulang orang lain."
+  },
+  {
+   "id": "k9-asli-07",
+   "type": "quiz",
+   "question": "Why should you spend most of your limited prompt words describing encoding choices?",
+   "options": [
+    "Defaults easily distort intent",
+    "Renderers reject short prompts",
+    "Models cannot understand style",
+    "Vega-Lite forbids column names"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Default library dan model mudah membelokkan maksudmu. Kata-kata di bagian encoding menutup pilihan yang paling sering salah.",
+   "origin": "kahoot",
+   "classPct": 66.67
+  },
+  {
+   "id": "k9-asli-08",
+   "type": "quiz",
+   "question": "Which component of the prompt frame specifically dictates axis choices, ordering, and aggregation?",
+   "options": [
+    "STYLE",
+    "ENCODING",
+    "DATA",
+    "TASK"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Axis, order, dan aggregation termasuk ENCODING.",
+   "origin": "kahoot",
+   "classPct": 71.43,
+   "wrongWhy": "TASK (D, 8 orang memilih) hanya menyebut apa yang harus dilakukan viewer. TASK tidak menentukan axis atau aggregation."
+  },
+  {
+   "id": "k9-asli-09",
+   "type": "truefalse",
+   "question": "Does a cleanly rendered generated chart prove that the chart is correct?",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Render yang bersih hanya membuktikan spec-nya valid. Keenam failure family tetap menghasilkan chart yang rapi.",
+   "origin": "kahoot",
+   "classPct": 83.33
+  },
+  {
+   "id": "k9-asli-10",
+   "type": "quiz",
+   "question": "Which practices make visualization specifications reproducible when using a chat assistant?",
+   "options": [
+    "Ask several models",
+    "Use colorful charts",
+    "Keep raw spec and records",
+    "Change prompts repeatedly"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Simpan raw spec dan catat model serta waktunya.",
+   "origin": "kahoot",
+   "classPct": 88.1,
+   "wrongWhy": "Mengganti prompt terus (D) atau memakai banyak model (A) justru membuat hasil tidak bisa diulang."
+  },
+  {
+   "id": "k9-asli-11",
+   "type": "quiz",
+   "question": "Why should prompts devote most of their limited words to encoding choices?",
+   "options": [
+    "They replace data checks",
+    "They make prompts shorter",
+    "They guarantee readability",
+    "Encodings determine chart meaning"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Encoding menentukan arti chart: apa di axis, urutannya, dan aggregation-nya.",
+   "origin": "kahoot",
+   "classPct": 80.95
+  },
+  {
+   "id": "k9-asli-12",
+   "type": "quiz",
+   "question": "Which prompt-frame component specifies axes, ordering, and aggregation?",
+   "options": [
+    "The chart title",
+    "The viewer description",
+    "The task statement",
+    "The encoding specification"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Sama dengan nomor 8, hanya kalimatnya beda: jawabannya encoding specification.",
+   "origin": "kahoot",
+   "classPct": 61.9,
+   "wrongWhy": "Chart title (A) masuk STYLE, task statement (C) masuk TASK."
+  },
+  {
+   "id": "k9-asli-13",
+   "type": "quiz",
+   "question": "A chart renders successfully, but its field is absent from the table; what fails first?",
+   "options": [
+    "Validity",
+    "Colour contrast",
+    "Readability",
+    "Salience"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Menurut kuliah, field yang tidak ada di data membuat chart rusak atau kosong, jadi berhenti di gate pertama: Validity.",
+   "origin": "kahoot",
+   "classPct": 54.76,
+   "wrongWhy": "Readability (C, 17 orang memilih) adalah gate terakhir, jadi tidak mungkin \"gagal pertama\" kalau masalahnya ada di data. Catatan: kalimat \"renders successfully\" di soal memang membingungkan, tapi kuncinya mengikuti contoh pie chart di kuliah."
+  },
+  {
+   "id": "k9-asli-14",
+   "type": "quiz",
+   "question": "A prompt requests sorted values, but the generated chart is unsorted; which repair diagnosis fits best?",
+   "options": [
+    "Data hallucination",
+    "Readability fault",
+    "Prompt fault",
+    "Model fault"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Sort sudah diminta di prompt tapi tidak diikuti. Itu MODEL failure (dropped instruction).",
+   "origin": "kahoot",
+   "classPct": 59.52,
+   "wrongWhy": "Prompt fault (C) berlaku kalau kamu tidak menyebut sort. Readability (B) adalah nama gate, bukan diagnosis prompt atau model."
+  },
+  {
+   "id": "k9-asli-15",
+   "type": "quiz",
+   "question": "Which colour strategy best distinguishes categories while preserving readable detail?",
+   "options": [
+    "One hue for all categories",
+    "Distinct hues with contrast",
+    "Red and green only",
+    "Rainbow for ordered values"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Category dibedakan dengan hue yang berbeda dan contrast yang cukup.",
+   "origin": "kahoot",
+   "classPct": 80.95,
+   "wrongWhy": "Red-green saja (C) gagal untuk colour-blind viewer. Rainbow (D) salah untuk ordered values."
+  },
+  {
+   "id": "k9-asli-16",
+   "type": "quiz",
+   "question": "A chart uses forty bars to answer a question about score distribution; what issue does this illustrate?",
+   "options": [
+    "Task mismatch",
+    "Invalid rendering",
+    "Missing legend",
+    "Hallucinated field"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Empat puluh bar menunjukkan setiap skor, tapi tidak menjawab pertanyaan distribusi. Itu task mismatch.",
+   "origin": "kahoot",
+   "classPct": 78.57
+  },
+  {
+   "id": "k9-asli-17",
+   "type": "quiz",
+   "question": "In NL2VIS, which part of the output can you read line by line to check it?",
+   "options": [
+    "The chart picture alone",
+    "The spec the model wrote",
+    "The model's training data",
+    "The chat history of the class"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Spec yang ditulis model bisa dibaca baris per baris dan dicocokkan dengan table.",
+   "origin": "kahoot",
+   "classPct": 85.71
+  },
+  {
+   "id": "k9-asli-18",
+   "type": "quiz",
+   "question": "A chat AI returns a clean chart with a title and tidy axes. What do you know so far?",
+   "options": [
+    "That it matches your data",
+    "That a viewer can read it easily",
+    "Only that its spec is valid",
+    "That it answers the viewer's task"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Chart yang ter-render hanya membuktikan spec-nya valid. Legal dan readable belum dicek.",
+   "origin": "kahoot",
+   "classPct": 64.29,
+   "wrongWhy": "B (8 orang memilih) salah karena tampilan rapi belum berarti readable untuk task-nya."
+  },
+  {
+   "id": "k9-asli-19",
+   "type": "quiz",
+   "question": "Prompt: 'Show wait time per weekday.' The data have 3 rows per day. What is left to the model?",
+   "options": [
+    "Whether to use the mean or the sum",
+    "The exact column names used in the data",
+    "How many weekdays the data table holds",
+    "The numbers in the data table"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Prompt tidak menyebut aggregation padahal ada tiga row per hari. Model yang memilih mean atau sum.",
+   "origin": "kahoot",
+   "classPct": 61.9,
+   "wrongWhy": "Nama kolom (B), jumlah hari (C), dan angkanya (D) sudah ditentukan oleh data yang ditempel."
+  },
+  {
+   "id": "k9-asli-20",
+   "type": "quiz",
+   "question": "Six canteen stalls must be ranked. Which prompt line closes the riskiest default?",
+   "options": [
+    "Make the chart look modern and clean",
+    "Use a pleasant and friendly colour palette",
+    "Add a title that mentions the canteen",
+    "Sort bars by portions, largest first"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Untuk ranking, default paling berisiko adalah urutan. \"Sort bars by portions, largest first\" menutup pilihan itu.",
+   "origin": "kahoot",
+   "classPct": 66.67,
+   "wrongWhy": "A, B, dan C hanya soal STYLE, tidak mengubah apakah ranking-nya terbaca."
+  },
+  {
+   "id": "k9-asli-21",
+   "type": "quiz",
+   "question": "'Compare the gross of these films.' The table has local_gross and world_gross. What is the issue?",
+   "options": [
+    "A chat AI cannot read data given as CSV text",
+    "Gross is not a quantitative field",
+    "The prompt allows more than one right chart",
+    "Films can only be shown as a pie chart"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Ada dua kolom gross dan prompt tidak menyebut yang mana, jadi lebih dari satu chart bisa benar. Prompt-nya ambiguous.",
+   "origin": "kahoot",
+   "classPct": 64.29,
+   "wrongWhy": "B (8 orang memilih) salah karena gross adalah angka pendapatan, jelas quantitative."
+  },
+  {
+   "id": "k9-asli-22",
+   "type": "quiz",
+   "question": "Your CSV says July = 2450. The generated spec's data.values says July = 5400. Which failure family?",
+   "options": [
+    "Hallucinated data",
+    "Misleading default",
+    "Task mismatch",
+    "Dropped instruction"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Angka di data.values berbeda dari table asli. Itu hallucinated data.",
+   "origin": "kahoot",
+   "classPct": 92.86
+  },
+  {
+   "id": "k9-asli-23",
+   "type": "quiz",
+   "question": "The spec encodes theta with field 'share'. The CSV has only 'mode' and 'students'. Which family?",
+   "options": [
+    "Perceptual fault",
+    "Hallucinated field",
+    "Misleading default",
+    "Dropped instruction"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Kolom \"share\" tidak ada di CSV. Itu hallucinated field.",
+   "origin": "kahoot",
+   "classPct": 73.81,
+   "wrongWhy": "Misleading default (C) berarti kolomnya ada, hanya diolah dengan default yang salah."
+  },
+  {
+   "id": "k9-asli-24",
+   "type": "quiz",
+   "question": "Lab wait data: 3 rows per day. The chart shows the sum of wait_min, days from A to Z. Which family?",
+   "options": [
+    "Hallucinated data",
+    "Hallucinated field",
+    "Perceptual fault",
+    "Misleading default"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Kolom wait_min ada di data. Masalahnya sum (bukan mean) dan urutan A–Z. Keduanya default yang menyesatkan.",
+   "origin": "kahoot",
+   "classPct": 45.24,
+   "wrongWhy": "B (17 orang memilih) salah karena hallucinated field berarti kolomnya tidak ada. Di sini kolomnya ada."
+  },
+  {
+   "id": "k9-asli-25",
+   "type": "quiz",
+   "question": "40 exam scores are drawn as 40 bars of height 1 or 2. The task was the distribution. Which family?",
+   "options": [
+    "Task mismatch",
+    "Hallucinated data",
+    "Dropped instruction",
+    "Perceptual fault"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Task-nya distribusi, tapi chart menampilkan setiap skor. Chart menjawab pertanyaan lain, jadi task mismatch.",
+   "origin": "kahoot",
+   "classPct": 61.9,
+   "wrongWhy": "Dropped instruction (C) butuh perintah eksplisit yang diabaikan, dan soal tidak menyebut perintah seperti itu. Perceptual fault (D) berarti isinya benar tapi susah dibaca."
+  },
+  {
+   "id": "k9-asli-26",
+   "type": "quiz",
+   "question": "A generated spec is missing a bracket and draws nothing. Which VisEval check fails first?",
+   "options": [
+    "Legality",
+    "Readability",
+    "Reproducibility",
+    "Validity"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Bracket yang hilang berarti spec tidak menghasilkan chart. Gagal di Validity.",
+   "origin": "kahoot",
+   "classPct": 85.71
+  },
+  {
+   "id": "k9-asli-27",
+   "type": "quiz",
+   "question": "The chart renders but ignores 'top 10' and shows all 15 courses. Which VisEval check fails?",
+   "options": [
+    "Validity",
+    "Legality",
+    "Readability",
+    "None, it rendered"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Chart ter-render, jadi lolos Validity. Tapi chart mengabaikan \"top 10\", jadi tidak cocok dengan request dan gagal di Legality.",
+   "origin": "kahoot",
+   "classPct": 50.0,
+   "wrongWhy": "A (14 orang memilih) salah karena Validity hanya bertanya \"apakah chart-nya muncul?\", dan jawabannya ya. D (\"none, it rendered\") adalah kesalahan yang justru diperingatkan di kuliah."
+  },
+  {
+   "id": "k9-asli-28",
+   "type": "quiz",
+   "question": "Two lines are drawn in pure red and pure green. What is the Week 2 and 3 problem?",
+   "options": [
+    "Red-green colour-blind viewers cannot separate them",
+    "Red and green look too bright and harsh on a classroom projector",
+    "Lines must always be drawn in black",
+    "Two lines are too many for one chart"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Viewer yang red-green colour-blind tidak bisa membedakan kedua line. Repair-nya: dua colour dengan lightness berbeda, misalnya biru dan oranye.",
+   "origin": "kahoot",
+   "classPct": 90.48
+  },
+  {
+   "id": "k9-asli-29",
+   "type": "quiz",
+   "question": "Room occupancy (0 to 100%) is drawn with a red-yellow-green scale. Why is that poor?",
+   "options": [
+    "Heatmaps should always use a full rainbow colour scale",
+    "Percentages cannot be shown with colour",
+    "Yellow cells cannot be printed on paper",
+    "It suggests a meaningful midpoint the data lack"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Red-yellow-green adalah diverging scale, yang menyiratkan midpoint yang bermakna. Occupancy 0–100% hanya bergerak satu arah, jadi midpoint itu palsu. Pakai sequential scale.",
+   "origin": "kahoot",
+   "classPct": 30.95,
+   "wrongWhy": "B (24 orang, lebih dari separuh kelas) adalah generalisasi berlebihan. Persentase boleh ditampilkan dengan colour; yang salah adalah jenis scale-nya."
+  },
+  {
+   "id": "k9-asli-30",
+   "type": "quiz",
+   "question": "Your repair fixed the colours, but the title disappeared. What does this show?",
+   "options": [
+    "A repair only ever changes the one line you name in it",
+    "The first spec must have been invalid",
+    "Each repair is a new chart, so check it all",
+    "Titles are never part of a chart spec"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Setiap repair me-regenerate seluruh spec, jadi bagian lain bisa ikut berubah. Cek ulang semuanya.",
+   "origin": "kahoot",
+   "classPct": 66.67,
+   "wrongWhy": "A (7 orang memilih) salah karena model tidak mengedit satu baris. Ia menulis ulang semuanya."
+  },
+  {
+   "id": "k9-lat-01",
+   "question": "NL2VIS stands for:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Natural language to visualisation",
+    "New layout to vision",
+    "Numeric logic to visuals",
+    "Network layer to view"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Kalimat + tabel → model → spec → renderer → chart."
+  },
+  {
+   "id": "k9-lat-02",
+   "question": "Which three things does the model see?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Your screen, mouse, keyboard",
+    "Your previous charts only",
+    "Your words, pasted data, its training",
+    "The renderer output"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Model hanya melihat permintaan, data yang ditempel, dan hasil training."
+  },
+  {
+   "id": "k9-lat-03",
+   "question": "NL4DV (rule-based) on a vague prompt:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Guesses colours",
+    "Always succeeds",
+    "Fails quietly",
+    "Fails loudly"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Sistem berbasis aturan bilang \"I did not understand\". LLM gagal diam-diam."
+  },
+  {
+   "id": "k9-lat-04",
+   "question": "\"Polish is not evidence\" means:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Never style charts",
+    "Titles are evidence",
+    "Polished charts are invalid",
+    "A clean chart can still be wrong"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Rapi hanya membuktikan valid."
+  },
+  {
+   "id": "k9-lat-05",
+   "question": "A vague prompt leaves about how many choices open?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "20",
+    "2",
+    "8",
+    "0"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Mark, x/y, aggregation, bin, order, colour, filter, text."
+  },
+  {
+   "id": "k9-lat-06",
+   "question": "Prompt part that should get the most words (60-word limit)?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "STYLE",
+    "TASK",
+    "ENCODING",
+    "MARK"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Default di encoding paling mudah membelokkan maksud."
+  },
+  {
+   "id": "k9-lat-07",
+   "question": "Where does \"filter to 2025 only\" belong in the 5-part frame?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "TASK",
+    "STYLE",
+    "ENCODING",
+    "DATA"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Menurut kuliah, filter masuk ENCODING (infografis 13a keliru menaruhnya di DATA)."
+  },
+  {
+   "id": "k9-lat-08",
+   "question": "\"Title mentions the canteen\" goes in:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "DATA",
+    "STYLE",
+    "ENCODING",
+    "TASK"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Judul, label, accent colour = STYLE."
+  },
+  {
+   "id": "k9-lat-09",
+   "question": "Word that closes a choice:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "\"nice\"",
+    "\"sorted\"",
+    "\"modern\"",
+    "\"clean\""
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Kata selera tidak menutup pilihan apa pun."
+  },
+  {
+   "id": "k9-lat-10",
+   "question": "Model retyped a table and July 2450 became 5400. Family?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Hallucinated field",
+    "Task mismatch",
+    "Hallucinated data",
+    "Misleading default"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Angka di data.values berbeda dari tabel."
+  },
+  {
+   "id": "k9-lat-11",
+   "question": "\"Show top 10\" but all 15 courses appear. Family?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Hallucinated field",
+    "Task mismatch",
+    "Dropped instruction",
+    "Perceptual fault"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Perintah eksplisit diabaikan."
+  },
+  {
+   "id": "k9-lat-12",
+   "question": "An extra channel nobody asked for, using a made-up column, is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Hallucinated field",
+    "Dropped instruction",
+    "Perceptual fault",
+    "Misleading default"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Kolom tidak ada di tabel = hallucinated field."
+  },
+  {
+   "id": "k9-lat-13",
+   "question": "Pure red vs green lines for two programmes is a:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Hallucinated data",
+    "Validity failure",
+    "Perceptual fault",
+    "Dropped instruction"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Isinya benar, tapi viewer colour-blind tidak bisa membedakan."
+  },
+  {
+   "id": "k9-lat-14",
+   "question": "Which gate does a missing bracket fail?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Readability",
+    "None",
+    "Legality",
+    "Validity"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Spec tidak bisa di-render."
+  },
+  {
+   "id": "k9-lat-15",
+   "question": "Which gate is checked by comparing with the request and table yourself?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Readability",
+    "Legality",
+    "Validity",
+    "Salience"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Legal = sesuai permintaan dan tabel."
+  },
+  {
+   "id": "k9-lat-16",
+   "question": "15 hues where nothing stands out fails:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Legality",
+    "Validity",
+    "Nothing",
+    "Readability"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Viewer tidak bisa mengerjakan task-nya."
+  },
+  {
+   "id": "k9-lat-17",
+   "question": "You may judge Readability before checking Legality.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Urutannya wajib: Valid → Legal → Readable."
+  },
+  {
+   "id": "k9-lat-18",
+   "question": "You never mentioned colour and got red-green. Diagnosis?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Model failure",
+    "Data error",
+    "Renderer bug",
+    "Prompt failure"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Tidak disebut, model memilih sendiri = prompt failure."
+  },
+  {
+   "id": "k9-lat-19",
+   "question": "Good repair wording:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "\"Make it nicer\"",
+    "\"Use better colours\"",
+    "\"Try again\"",
+    "\"Change X to Y, because the viewer must Z\""
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Repair menyebut perubahan dan kriterianya."
+  },
+  {
+   "id": "k9-lat-20",
+   "question": "Why open a new chat for every run?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Old chats lose data",
+    "Chats remember earlier turns",
+    "It is free",
+    "New chats are faster"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Percakapan sebelumnya bisa mencondongkan jawaban."
+  },
+  {
+   "id": "k9-lat-21",
+   "question": "nvBench (2021) contains about:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "2,524 queries",
+    "7,878 ambiguous queries",
+    "146 databases",
+    "25,750 NL–chart pairs"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "nvBench: 25.750 pasangan dari 780 tabel."
+  },
+  {
+   "id": "k9-lat-22",
+   "question": "Which benchmark introduced valid/legal/readable?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "VLAT",
+    "nvBench (2021)",
+    "nvBench 2.0 (2025)",
+    "VisEval (2024)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "VisEval, Best Paper IEEE VIS 2024."
+  },
+  {
+   "id": "k9-lat-23",
+   "question": "Occupancy 0–100% should use:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A rainbow",
+    "A sequential single-hue scale",
+    "15 hues",
+    "Red-yellow-green"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Data satu arah = sequential. Diverging hanya kalau midpoint bermakna."
+  },
+  {
+   "id": "k9-lat-24",
+   "question": "Diverging scales fit data with:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Categories",
+    "Only positive counts",
+    "A meaningful midpoint, like profit/loss at zero",
+    "Dates"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Dua hue bertemu di titik tengah yang bermakna."
+  },
+  {
+   "id": "k9-lat-25",
+   "question": "Which TWO lock reproducibility? (select two)",
+   "origin": "latihan",
+   "type": "multi",
+   "options": [
+    "Lock the output format to one spec",
+    "Record model name and time",
+    "Use aesthetic words",
+    "Reuse one long chat"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Kunci format, catat model dan waktu, simpan spec mentah, chat baru."
+  },
+  {
+   "id": "k9-lat-26",
+   "question": "VisEval had how many queries over how many databases?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "146 over 2,524",
+    "7,878 over 105",
+    "2,524 over 146",
+    "25,750 over 780"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "VisEval (Chen dkk. 2024), dari Microsoft Research dan ShanghaiTech."
+  },
+  {
+   "id": "k9-lat-27",
+   "question": "nvBench covers 780 tables from how many domains?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "25",
+    "12",
+    "146",
+    "105"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "nvBench (Luo, Tang & Li 2021)."
+  },
+  {
+   "id": "k9-lat-28",
+   "question": "NL4DV is from:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Chen et al. (2024)",
+    "Narechania, Srinivasan & Stasko (2021)",
+    "Ware (2020)",
+    "Luo et al. (2025)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Contoh sistem yang gagal keras."
+  },
+  {
+   "id": "k9-lat-29",
+   "question": "In Round 1, the runner team stands in for:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The lecturer",
+    "The viewer",
+    "The renderer",
+    "The model"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Runner melihat prompt dan data, tapi tidak melihat target card, seperti model."
+  },
+  {
+   "id": "k9-lat-30",
+   "question": "Rainfall months shown Apr, Aug, Dec… The open choice was:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Filter",
+    "Colour",
+    "Order",
+    "Mark"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Tanpa order, default-nya alfabet."
+  },
+  {
+   "id": "k9-lat-31",
+   "question": "A y-axis starting at 20 makes August (20 mm) look like…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The wettest month",
+    "No rain fell",
+    "An outlier high",
+    "Missing data"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Axis tidak dari nol menyesatkan: misleading default."
+  },
+  {
+   "id": "k9-lat-32",
+   "question": "Sorting the canteen data showed which stall sells most?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Mie Ayam, 63",
+    "Bakso, 500",
+    "Ayam Geprek, 744 portions",
+    "Soto, 151"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Data sama, gambar beda, dan satu kata yang mengubahnya: sorted."
+  },
+  {
+   "id": "k9-lat-33",
+   "question": "Prompt A had 5 words. What did it close?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Order and mark",
+    "Only mark",
+    "Nothing",
+    "Everything"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Model bebas memilih bar, line, atau pie, dan urutan alfabet."
+  },
+  {
+   "id": "k9-lat-34",
+   "question": "Prompt B: \"Months in calendar order on x, rain_mm on y starting at zero\" is which part?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "DATA",
+    "ENCODING",
+    "STYLE",
+    "TASK"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Axis, order, dan axis start termasuk ENCODING."
+  },
+  {
+   "id": "k9-lat-35",
+   "question": "\"The viewer must see the wet and dry seasons\" is which part?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "TASK",
+    "ENCODING",
+    "STYLE",
+    "MARK"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Apa yang harus dilakukan viewer = TASK."
+  },
+  {
+   "id": "k9-lat-36",
+   "question": "How many words did Prompt B use?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "60",
+    "120",
+    "5",
+    "36"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Jauh di bawah 60, tapi menutup pilihan yang dibiarkan terbuka oleh Prompt A."
+  },
+  {
+   "id": "k9-lat-37",
+   "question": "How many of the six failure families still render cleanly?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Three",
+    "One",
+    "All six",
+    "None"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Semua ter-render rapi. Karena itu render bukan bukti."
+  },
+  {
+   "id": "k9-lat-38",
+   "question": "Lab wait times summed over 3 weeks, weekdays A–Z. Intended peak?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Tuesday, 22 min",
+    "Wednesday, mean 30 min",
+    "Monday, 12.3 min",
+    "Friday, 7.7 min"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Chart yang dimaksud: mean per hari Senin–Jumat, puncak Rabu 30 menit."
+  },
+  {
+   "id": "k9-lat-39",
+   "question": "Exam scores: the intended chart used…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Bins of 10 points",
+    "40 separate bars",
+    "A line by student",
+    "A pie chart"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Bin 10 poin menunjukkan sebagian besar mahasiswa di 60–79."
+  },
+  {
+   "id": "k9-lat-40",
+   "question": "Temperature vs kWh: the model adds a channel nobody asked for. Family?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Hallucinated data",
+    "Readability only",
+    "Task mismatch",
+    "Hallucinated field"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Channel tambahan dari kolom yang tidak ada."
+  },
+  {
+   "id": "k9-lat-41",
+   "question": "The repair loop starts with:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Add more style words",
+    "Change model",
+    "Regenerate until pretty",
+    "Diagnose: prompt or model"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Diagnose → sebut kriteria → repair sekali → verify semua."
+  },
+  {
+   "id": "k9-lat-42",
+   "question": "\"Top 10\" is which kind of choice?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A mark",
+    "A filter the model may drop",
+    "A style word",
+    "A title"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Filter termasuk ENCODING dan sering diabaikan model."
+  },
+  {
+   "id": "k9-lat-43",
+   "question": "You must fill all five prompt parts every time.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Dengan 60 kata kamu harus memilih: habiskan kata di pilihan yang paling mungkin salah."
+  },
+  {
+   "id": "k9-lat-44",
+   "question": "Most Round 1 crosses were probably PROMPT failures.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Sebagian besar adalah pilihan yang tidak kamu buat, lalu dibuat model."
+  },
+  {
+   "id": "k9-lat-45",
+   "question": "Which TWO are open choices a vague prompt leaves? (select two)",
+   "origin": "latihan",
+   "type": "multi",
+   "options": [
+    "Aggregation (mean or sum)",
+    "Order of bars",
+    "The numbers in your table",
+    "The column names in your data"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Angka dan nama kolom sudah ditentukan oleh data. Aggregation dan order harus disebut."
+  }
+ ]
+}

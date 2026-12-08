@@ -1,0 +1,932 @@
+{
+ "id": "kuis5",
+ "title": "Kuis 5 · W09 Who drives the thread?",
+ "timeLimit": 30,
+ "questions": [
+  {
+   "id": "k5-asli-01",
+   "type": "quiz",
+   "question": "What changes when a visualization moves from exploring data to explaining it?",
+   "options": [
+    "The data becomes larger and must be filtered first",
+    "Colour can be used freely, since nobody compares values",
+    "Who drives the cognitive thread: the author, not the reader",
+    "The chart must become interactive so readers can ask their questions"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Data dan colour tidak berubah. Yang berubah adalah siapa yang mengatur cognitive thread: saat explaining, author yang menyetir, bukan reader.",
+   "origin": "kahoot",
+   "classPct": 94.44,
+   "wrongWhy": "Chart tidak wajib jadi interactive (D). Justru interaktivitas mengembalikan setir ke reader."
+  },
+  {
+   "id": "k5-asli-02",
+   "type": "quiz",
+   "question": "A bar chart shows one short bar among 37 long ones. What can the picture alone NOT say?",
+   "options": [
+    "That one bar is shorter than all of the others",
+    "That the short bar sits far away from all of the other bars",
+    "Which of the 38 bars is the longest",
+    "That the national value is not the average of the bars"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Gambar bisa menunjukkan satu bar lebih pendek. Tapi kalimat logis seperti \"nilai nasional bukan rata-rata bar\" hanya bisa disampaikan dengan kata.",
+   "origin": "kahoot",
+   "classPct": 83.33,
+   "wrongWhy": "A, B, dan C semuanya bisa dilihat langsung dari gambar."
+  },
+  {
+   "id": "k5-asli-03",
+   "type": "quiz",
+   "question": "Pictures and words carry exactly the same information. What did careful studies find?",
+   "options": [
+    "Twice the learning, because two memory systems are used",
+    "No clear gain; choose the best medium for each part and link them",
+    "Words alone always win, because language is richer than any image",
+    "Pictures alone always win, because they are seen in parallel"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Kalau isinya sama persis, memakai gambar dan kata sekaligus tidak otomatis lebih baik. Pilih medium terbaik untuk tiap bagian, lalu hubungkan.",
+   "origin": "kahoot",
+   "classPct": 97.22,
+   "wrongWhy": "Tidak ada yang \"selalu menang\" (C, D), dan tidak ada efek \"dua kali belajar\" (A)."
+  },
+  {
+   "id": "k5-asli-04",
+   "type": "quiz",
+   "question": "Why does a note placed beside its bar beat a paragraph under the chart?",
+   "options": [
+    "The eyes need not travel, so less is held in working memory",
+    "Notes beside bars are larger, so they are easier to read",
+    "A paragraph under the chart is read first and then forgotten",
+    "Readers trust short notes more than paragraphs of long text"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Note di samping bar membuat mata tidak perlu bolak-balik, jadi working memory tidak perlu menahan apa pun. Split attention hilang.",
+   "origin": "kahoot",
+   "classPct": 100.0
+  },
+  {
+   "id": "k5-asli-05",
+   "type": "quiz",
+   "question": "A frame says “Only 3 provinces reach Very high”, but readers looked at the wrong bars. Which slot failed?",
+   "options": [
+    "CLAIM",
+    "ANCHOR",
+    "NUMBER",
+    "LIMIT"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Claim-nya sudah benar, tapi reader melihat bar yang salah. Slot yang bertugas menunjuk mark adalah ANCHOR.",
+   "origin": "kahoot",
+   "classPct": 94.44
+  },
+  {
+   "id": "k5-asli-06",
+   "type": "quiz",
+   "question": "Which of these notes on a chart is a LIMIT?",
+   "options": [
+    "Papua Pegunungan: 54.91",
+    "Only one province of 38 is in the Low group, below 60",
+    "Four Papua provinces did not exist before 2022",
+    "Papua Pegunungan, with a line to the shortest bar"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "LIMIT menyebut apa yang tidak bisa ditunjukkan data. Provinsi yang baru ada sejak 2022 berarti datanya tidak bisa dibandingkan ke tahun sebelumnya.",
+   "origin": "kahoot",
+   "classPct": 86.11,
+   "wrongWhy": "A adalah NUMBER, B adalah CLAIM, D adalah ANCHOR (ada garis ke bar)."
+  },
+  {
+   "id": "k5-asli-07",
+   "type": "quiz",
+   "question": "In a live talk, why speak about a chart instead of putting a paragraph on the slide?",
+   "options": [
+    "People can listen and look at once; they cannot read and look",
+    "Spoken English is easier to understand than written English",
+    "Slides with text are hard to project clearly in large lecture rooms",
+    "Paragraphs on slides are not allowed in academic presentations"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Telinga dan mata bisa bekerja bersamaan. Membaca paragraf dan melihat chart sama-sama memakai mata, jadi saling berebut.",
+   "origin": "kahoot",
+   "classPct": 100.0
+  },
+  {
+   "id": "k5-asli-08",
+   "type": "quiz",
+   "question": "When should a presenter highlight the mark they are going to talk about?",
+   "options": [
+    "Just after finishing the sentence about it",
+    "Only at the end, to summarise the whole chart",
+    "Never, because pointing distracts from the words",
+    "Just before they start to speak about that mark"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Tunjuk dulu, baru bicara (deictic gesture). Kalau highlight datang setelah kalimat, audience sudah sibuk mencari selama kalimat berjalan.",
+   "origin": "kahoot",
+   "classPct": 97.22
+  },
+  {
+   "id": "k5-asli-09",
+   "type": "quiz",
+   "question": "Combining pointing with speech reduces misunderstandings most for which speakers?",
+   "options": [
+    "Speakers who use a laser pointer",
+    "Speakers whose first language is not English",
+    "Speakers presenting to fewer than ten people",
+    "Speakers who are sitting rather than standing"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Pointing paling membantu ketika kata-katanya sendiri kurang jelas, misalnya speaker yang bahasa ibunya bukan Inggris.",
+   "origin": "kahoot",
+   "classPct": 100.0
+  },
+  {
+   "id": "k5-asli-10",
+   "type": "quiz",
+   "question": "In scrollytelling, who controls what?",
+   "options": [
+    "The author sets the order; the reader sets the pace",
+    "The reader sets the order; the author sets the pace",
+    "The author sets both order and pace, like a video",
+    "The reader sets both, as in a free exploration dashboard"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Scrollytelling: author menentukan order step, reader menentukan pace (kecepatan scroll).",
+   "origin": "kahoot",
+   "classPct": 94.44,
+   "wrongWhy": "C itu video (author-driven penuh). D itu dashboard (reader-driven penuh)."
+  },
+  {
+   "id": "k5-asli-11",
+   "type": "quiz",
+   "question": "Step 3 of a scrolly changes the highlight, the scale and the colours at once. What is the risk?",
+   "options": [
+    "The page loads too slowly on phones with older processors",
+    "Readers notice all three changes and feel overloaded",
+    "Readers notice one change at most, maybe not the intended one",
+    "None, as long as every step has at most 15 words of text"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Change blindness. Dari tiga perubahan sekaligus, reader paling banyak menangkap satu, dan belum tentu yang kamu maksud.",
+   "origin": "kahoot",
+   "classPct": 75.0,
+   "wrongWhy": "B salah karena justru reader tidak melihat ketiga perubahan itu. D salah karena masalahnya ada di jumlah perubahan, bukan jumlah kata."
+  },
+  {
+   "id": "k5-asli-12",
+   "type": "quiz",
+   "question": "Which redirects a reader's attention fastest?",
+   "options": [
+    "An arrow symbol pointing at the mark",
+    "A sentence telling the reader where to look",
+    "A legend entry naming the mark's colour",
+    "A mark that appears or starts to move"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Sesuatu yang muncul atau mulai bergerak adalah pull cue, dan menarik attention dalam sekitar 100 ms.",
+   "origin": "kahoot",
+   "classPct": 88.89,
+   "wrongWhy": "Arrow (A) adalah push cue, butuh 200–400 ms. Kalimat dan legend lebih lambat lagi."
+  },
+  {
+   "id": "k5-asli-13",
+   "type": "quiz",
+   "question": "Hochberg: viewers identified detail better when which came first?",
+   "options": [
+    "A wide overview of the whole scene",
+    "A close-up of the detail itself",
+    "A title slide with the claim in words",
+    "A short animation of the change"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Overview dulu. Viewer yang sudah melihat keseluruhan scene lebih mudah mengenali detail.",
+   "origin": "kahoot",
+   "classPct": 86.11,
+   "wrongWhy": "Close-up dulu (B) membuat viewer tidak tahu detail itu berada di mana."
+  },
+  {
+   "id": "k5-asli-14",
+   "type": "quiz",
+   "question": "Static frames and an animation carry the same information. Which helped understanding more?",
+   "options": [
+    "The animation, since motion holds attention for longer",
+    "The static frames, since any step can be revisited when needed",
+    "Neither; understanding depends only on the narration",
+    "The animation, since the brain prefers moving images to still ones"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Static frames bisa dilihat ulang kapan saja. Animation menampilkan tiap momen sekali lalu hilang (Mayer dkk. 2005).",
+   "origin": "kahoot",
+   "classPct": 77.78,
+   "wrongWhy": "A dan D terdengar masuk akal, tapi menurut studinya motion tidak membuat orang lebih paham."
+  },
+  {
+   "id": "k5-asli-15",
+   "type": "quiz",
+   "question": "Between two scroll steps, which works as an anchor?",
+   "options": [
+    "A new colour scheme for every step",
+    "A fresh title that replaces the old one",
+    "The same axis and gridlines kept in every step",
+    "A zoom that hides the previous highlight"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Anchor adalah sesuatu yang tetap sama di setiap step, seperti axis dan gridline, supaya reader tidak kehilangan orientasi.",
+   "origin": "kahoot",
+   "classPct": 97.22,
+   "wrongWhy": "A, B, D semuanya mengganti sesuatu, jadi justru menghilangkan anchor."
+  },
+  {
+   "id": "k5-lat-01",
+   "question": "When you EXPLORE data, who drives the cognitive thread?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The reader (you, the analyst)",
+    "The author of the report",
+    "The audience in the room",
+    "The chart library"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Saat explore, kamu sendiri yang bertanya, jadi reader yang menyetir. Saat explain, author yang menyetir."
+  },
+  {
+   "id": "k5-lat-02",
+   "question": "A chart with only a title was given to the class. What happened?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Nobody could read the axes",
+    "The chart failed to render",
+    "Everyone wrote the same story",
+    "Everyone wrote a different story"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Tanpa annotation tidak ada yang menyetir, jadi tiap orang membuat cerita sendiri."
+  },
+  {
+   "id": "k5-lat-03",
+   "question": "Which is pictures' strength over words?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Expressing \"only\" and \"except\"",
+    "Stating a cause with \"because\"",
+    "Saying what is NOT true",
+    "Showing structure and position at a glance"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Gambar dibaca sekaligus (gist): kuat untuk struktur, pattern, posisi. Logika (only, except, not) adalah kekuatan kata."
+  },
+  {
+   "id": "k5-lat-04",
+   "question": "Why did flowcharts mostly disappear from programming?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Code editors banned images",
+    "if/else logic reads better as words",
+    "Screens became too small",
+    "Charts cannot show order"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Logika bersyarat lebih jelas ditulis sebagai kata. Contoh dari kuliah."
+  },
+  {
+   "id": "k5-lat-05",
+   "question": "\"Jane manages Jim, Jim manages Joe…\" is easiest to understand as:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A longer paragraph",
+    "An org chart",
+    "A table of names",
+    "A spoken sentence"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Struktur hierarki lebih cepat dibaca sebagai gambar (bagan organisasi)."
+  },
+  {
+   "id": "k5-lat-06",
+   "question": "Working memory holds about how many visual objects (Ware)?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "1",
+    "12",
+    "3",
+    "7"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Sekitar 3 objek. Karena itu split attention cepat membebani pembaca."
+  },
+  {
+   "id": "k5-lat-07",
+   "question": "A legend sits far in the corner and readers look back and forth. This is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Order effect",
+    "Split attention",
+    "Change blindness",
+    "Hidden state"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Mata bolak-balik antara teks dan mark = split attention. Solusinya: catatan di samping mark."
+  },
+  {
+   "id": "k5-lat-08",
+   "question": "Which annotation slot answers \"says what?\"",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "ANCHOR",
+    "NUMBER",
+    "CLAIM",
+    "LIMIT"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "CLAIM = pesan chart. ANCHOR = mark yang mana, NUMBER = berapa, LIMIT = apa yang tidak bisa ditunjukkan."
+  },
+  {
+   "id": "k5-lat-09",
+   "question": "A note says \"lowest in Indonesia\" but gives no value. Which slot is missing?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "NUMBER",
+    "LIMIT",
+    "ANCHOR",
+    "CLAIM"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Tanpa angka dan pembanding, klaim tidak bisa dicek. Itu slot NUMBER."
+  },
+  {
+   "id": "k5-lat-10",
+   "question": "What happens if the LIMIT slot is missing?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Readers cannot check the claim",
+    "Readers invent their own story",
+    "Readers trust the chart beyond the data",
+    "Readers look at the wrong bar"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "LIMIT melindungi klaim. Tanpa LIMIT, pembaca percaya melebihi yang ditunjukkan data."
+  },
+  {
+   "id": "k5-lat-11",
+   "question": "Adding a LIMIT note weakens your claim.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. LIMIT justru melindungi klaim dari dibaca berlebihan."
+  },
+  {
+   "id": "k5-lat-12",
+   "question": "Putting the same full paragraph on the slide AND reading it aloud helps the audience most.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Membaca teks dan melihat chart sama-sama memakai mata. Bicarakan, jangan taruh paragraf di slide."
+  },
+  {
+   "id": "k5-lat-13",
+   "question": "Pointing at a mark while speaking is called a:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Push cue",
+    "Scroll trigger",
+    "Anchor slot",
+    "Deictic gesture"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Deictic gesture = menunjuk sambil bicara."
+  },
+  {
+   "id": "k5-lat-14",
+   "question": "In Segel & Heer's spectrum, a video is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Mixed",
+    "Exploratory",
+    "Author-driven",
+    "Reader-driven"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Video: author mengatur order dan pace. Dashboard: reader mengatur keduanya."
+  },
+  {
+   "id": "k5-lat-15",
+   "question": "A free dashboard with filters is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Author-driven",
+    "A slideshow",
+    "Reader-driven",
+    "Mixed, author sets pace"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Reader mengatur order dan pace sendiri."
+  },
+  {
+   "id": "k5-lat-16",
+   "question": "In a \"martini glass\" story, the reader first…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Only reads a table",
+    "Follows a few guided steps, then explores",
+    "Only watches a video",
+    "Explores freely, then gets a summary"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Batang gelas yang sempit = langkah terpandu dari author, lalu terbuka untuk eksplorasi reader."
+  },
+  {
+   "id": "k5-lat-17",
+   "question": "Best rule for each step of a stepped story:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Change the axis each step",
+    "Change one thing per step",
+    "Change everything at once",
+    "Use a new colour per step"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Satu perubahan per langkah. Banyak perubahan sekaligus memicu change blindness."
+  },
+  {
+   "id": "k5-lat-18",
+   "question": "Roughly how fast does a pull cue (something appearing) grab attention?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "About 5 seconds",
+    "About 100 ms",
+    "About 2 seconds",
+    "About 400 ms"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Pull cue (muncul/bergerak) ~100 ms. Push cue seperti arrow butuh 200–400 ms."
+  },
+  {
+   "id": "k5-lat-19",
+   "question": "An arrow pointing at a mark is a:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Anchor",
+    "Push cue",
+    "Limit",
+    "Pull cue"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Arrow harus dibaca dan diikuti mata, jadi push cue dan lebih lambat dari pull cue."
+  },
+  {
+   "id": "k5-lat-20",
+   "question": "For learning, animation beats a set of static frames because motion holds attention.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Mayer dkk. (2005): static frames bisa dilihat ulang, animation lewat sekali lalu hilang."
+  },
+  {
+   "id": "k5-lat-21",
+   "question": "In a slide deck, what should stay the same across steps?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Nothing at all",
+    "Axis, scale and colours",
+    "The highlight",
+    "The annotation text"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Yang tetap (anchor) membuat pembaca tidak kehilangan orientasi. Yang berubah hanya satu hal."
+  },
+  {
+   "id": "k5-lat-22",
+   "question": "Scrollytelling: who sets the pace?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Nobody",
+    "The author, by a timer",
+    "The reader, by scrolling",
+    "The browser"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Author menentukan order step, reader menentukan pace lewat scroll."
+  },
+  {
+   "id": "k5-lat-23",
+   "question": "An explanatory chart is always a hybrid. What does each part do?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Picture shows the pattern; words say what it means",
+    "Both repeat the same message",
+    "Words show the pattern; picture gives logic",
+    "Picture gives numbers; words give colour"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Gambar menunjukkan pattern, beberapa kata menjelaskan artinya."
+  },
+  {
+   "id": "k5-lat-24",
+   "question": "Ware G9.5 says text should be…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Only in the title",
+    "In a legend below the chart",
+    "As close as possible to what it explains, linked by a line",
+    "In a separate paragraph"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Taruh teks sedekat mungkin dengan bagian yang dijelaskan, dan hubungkan dengan garis atau panah."
+  },
+  {
+   "id": "k5-lat-25",
+   "question": "Chandler & Sweller (1991): people understood a diagram better when…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Text was on a separate page",
+    "Text was integrated into the diagram",
+    "There was no text",
+    "Text was read aloud twice"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Teks yang menyatu dengan diagram menghindari split attention."
+  },
+  {
+   "id": "k5-lat-26",
+   "question": "In a talk, what should you do instead of paragraphs on the slide (G9.6)?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Use smaller font",
+    "Animate the paragraph",
+    "Add a bigger legend",
+    "Speak next to the chart"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Orang bisa mendengar sambil melihat, tapi tidak bisa membaca sambil melihat."
+  },
+  {
+   "id": "k5-lat-27",
+   "question": "G9.8 says the order is:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Never point",
+    "Point first, then speak",
+    "Speak first, then point",
+    "Point only at the end"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Mata perlu waktu untuk sampai ke mark, jadi tunjuk dulu."
+  },
+  {
+   "id": "k5-lat-28",
+   "question": "Round 2 storyboard = a scrollytelling script with:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Four steps, your order, their pace",
+    "Ten steps, auto-play",
+    "One step, their order",
+    "Free exploration only"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Empat langkah. Author menentukan urutan, reader menentukan kecepatan."
+  },
+  {
+   "id": "k5-lat-29",
+   "question": "Step 1 of the storyboard (the establishing shot) shows:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The conclusion only",
+    "The LIMIT note",
+    "A close-up of one bar",
+    "The whole chart and one sentence on what the axis shows"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "G9.11: overview dulu, detail dipahami lebih baik setelah overview."
+  },
+  {
+   "id": "k5-lat-30",
+   "question": "In step 3 of the storyboard, the step-2 highlight should be:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Enlarged",
+    "Still faintly visible",
+    "Recoloured red",
+    "Removed completely"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Anchor (G9.12): mark yang di-highlight sebelumnya tetap samar terlihat sebagai patokan."
+  },
+  {
+   "id": "k5-lat-31",
+   "question": "\"Pull beats push\" (G11.3) means the change should…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Be marked by an arrow only",
+    "Be explained in a long caption",
+    "Happen in a legend",
+    "Appear or brighten while the rest greys out"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Perubahan yang muncul/menyala menarik mata lebih cepat daripada arrow atau teks."
+  },
+  {
+   "id": "k5-lat-32",
+   "question": "When does animation earn its place (Ware)?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "For causality and body movement",
+    "For any chart that changes",
+    "For long text",
+    "For decoration"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Animation cocok untuk sebab-akibat dan gerakan tubuh, bukan untuk chart yang sekadar berubah."
+  },
+  {
+   "id": "k5-lat-33",
+   "question": "If you animate, you should…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Add background music",
+    "Cut it into short replayable segments",
+    "Play it once, fast",
+    "Loop it forever"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "G9.13–G9.14: segmen pendek yang bisa diulang. Scroll step adalah contohnya."
+  },
+  {
+   "id": "k5-lat-34",
+   "question": "Ware's design process (Ch. 12) has how many steps?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "10",
+    "7",
+    "4",
+    "3"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Tujuh langkah, biasanya diulang seperti spiral."
+  },
+  {
+   "id": "k5-lat-35",
+   "question": "Where does an explanatory story usually fail in Ware's process?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Step 1, the question",
+    "Step 3, sketching",
+    "Step 7, evaluation",
+    "Never"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Kamu tidak bisa melihat annotation-mu seperti pembaca baru. Karena itu perlu evaluasi."
+  },
+  {
+   "id": "k5-lat-36",
+   "question": "Which word belongs to words, not pictures?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "\"except\"",
+    "\"taller\"",
+    "\"grouped\"",
+    "\"next to\""
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Logika seperti only, except, because, not adalah kekuatan kata."
+  },
+  {
+   "id": "k5-lat-37",
+   "question": "CLAIM, ANCHOR, NUMBER, LIMIT is a research finding about annotations.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Itu skema anotasi Round 1 dari kuliah, bukan hasil penelitian."
+  },
+  {
+   "id": "k5-lat-38",
+   "question": "Keeping scale, colours and order the same across steps helps the reader.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar (G9.10). Hanya satu hal yang berubah per langkah."
+  },
+  {
+   "id": "k5-lat-39",
+   "question": "A movie shows each moment once; static frames let the reader look back.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Itu alasan static frames menang untuk pemahaman (Mayer dkk. 2005)."
+  },
+  {
+   "id": "k5-lat-40",
+   "question": "A chart explains when it decides for the reader even when…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The author is not in the room",
+    "It has no title",
+    "It is interactive",
+    "The reader is an expert"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Chart penjelas harus tetap menyetir walau author tidak ada."
+  },
+  {
+   "id": "k5-lat-41",
+   "question": "A note \"Papua Pegunungan\" with a thin line to its bar fills which slot?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "LIMIT",
+    "NUMBER",
+    "CLAIM",
+    "ANCHOR"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Garis ke bar menunjukkan mark yang mana."
+  },
+  {
+   "id": "k5-lat-42",
+   "question": "Readers missed your point in one step. Most likely cause?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The axis stayed the same",
+    "The title was short",
+    "Several things changed at once",
+    "One mark brightened"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Banyak perubahan sekaligus: reader paling banyak menangkap satu, belum tentu yang dimaksud."
+  }
+ ]
+}

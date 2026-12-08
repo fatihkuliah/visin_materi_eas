@@ -1,0 +1,948 @@
+{
+ "id": "kuis6",
+ "title": "Kuis 6 · W10 Surprised on purpose",
+ "timeLimit": 30,
+ "questions": [
+  {
+   "id": "k6-asli-01",
+   "type": "quiz",
+   "question": "How does a user study differ from an inspection of a display?",
+   "options": [
+    "It is cheaper, so it always finds more problems than experts do",
+    "It watches real people, so it can find failures nobody imagined",
+    "It needs only experts, who predict where visitors will fail later",
+    "It measures algorithm speed instead of how people use the display"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Inspection hanya menemukan failure yang bisa dibayangkan expert. User study mengamati orang sungguhan, jadi bisa muncul failure yang tidak terbayangkan.",
+   "origin": "kahoot",
+   "classPct": 95.24,
+   "wrongWhy": "C adalah definisi inspection, bukan user study. D adalah scenario VA, yang tidak melibatkan user."
+  },
+  {
+   "id": "k6-asli-02",
+   "type": "quiz",
+   "question": "Before a surprising observation counts as a finding, what must you be able to say?",
+   "options": [
+    "Who, how many (x of n), which exact task, and the rule set first",
+    "Which device, which day, which room, and who typed up the notes",
+    "How fast, how happy, how old, and how many questions they asked",
+    "Which tool, which colour, which font, and the participant's grade"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Finding butuh empat hal: who, how many (x of n), task yang persis, dan rule yang ditetapkan sebelum data.",
+   "origin": "kahoot",
+   "classPct": 100.0
+  },
+  {
+   "id": "k6-asli-03",
+   "type": "quiz",
+   "question": "A kiosk board must get one message across to people passing by. Which scenario asks if it did?",
+   "options": [
+    "UP: can people do a task correctly and fast?",
+    "UE: how do people feel about using it?",
+    "VA: how good is an algorithm's output, without users?",
+    "CTV: does the message get across to an audience?"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Pertanyaannya \"apakah message tersampaikan ke orang lewat\". Itu CTV (Communication through Visualisation).",
+   "origin": "kahoot",
+   "classPct": 97.62,
+   "wrongWhy": "UP mengukur kecepatan dan ketepatan task, UE mengukur perasaan user, VA tanpa user."
+  },
+  {
+   "id": "k6-asli-04",
+   "type": "quiz",
+   "question": "Which of Lam et al.'s seven scenarios is not a user study at all?",
+   "options": [
+    "UP, evaluating user performance",
+    "CDA, evaluating collaborative data analysis",
+    "VA, evaluating visualisation algorithms",
+    "UWP, understanding environments and work practices"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "VA (Visualisation Algorithms) menilai output algorithm tanpa user, jadi bukan user study.",
+   "origin": "kahoot",
+   "classPct": 97.62
+  },
+  {
+   "id": "k6-asli-05",
+   "type": "quiz",
+   "question": "A group picks its questionnaire before writing its research question. What is the risk?",
+   "options": [
+    "It may answer a question that nobody actually asked",
+    "It will make the participants prefer the newer design",
+    "It forces a controlled comparison with an odd number of people",
+    "It stops them from running a pilot session first"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Kalau method dipilih sebelum research question, studinya bisa menjawab pertanyaan yang tidak ditanyakan siapa pun.",
+   "origin": "kahoot",
+   "classPct": 95.24
+  },
+  {
+   "id": "k6-asli-06",
+   "type": "quiz",
+   "question": "In an insight-based study, what do you write down before the first participant?",
+   "options": [
+    "A 1, 0.5 or 0 success rule for each task with a right answer",
+    "Which half of the participants meets which design first",
+    "The Single Ease Question wording for each insight reported",
+    "Coding rules: what counts as one insight, and a correct one"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Insight-based study tidak punya satu jawaban benar. Yang ditulis duluan adalah coding rules: apa yang dihitung sebagai satu insight, dan kapan insight itu benar.",
+   "origin": "kahoot",
+   "classPct": 95.24,
+   "wrongWhy": "A (success rule 1/0,5/0) itu untuk task-based. B itu counterbalancing untuk controlled comparison."
+  },
+  {
+   "id": "k6-asli-07",
+   "type": "quiz",
+   "question": "Which task wording gives away part of the answer to the participant?",
+   "options": [
+    "Your friend says the meeting is in the GIGA lab. Find it.",
+    "Find the room called Lab GIGA, which is on Lantai 3.",
+    "You need the GIGA lab for a meeting. Where is it?",
+    "A guest asks where the GIGA lab is. Show them on the kiosk."
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Menyebut \"Lantai 3\" sudah membocorkan separuh jawaban. Task harus menyebut tujuan, bukan lokasi.",
+   "origin": "kahoot",
+   "classPct": 90.48
+  },
+  {
+   "id": "k6-asli-08",
+   "type": "quiz",
+   "question": "Every participant tries both gesture schemes. Why do half meet scheme A first and half meet B first?",
+   "options": [
+    "So that each scheme is tried by the same number of regular students",
+    "So that participants cannot work out which scheme the team prefers",
+    "Practice helps whatever comes second, so orders are balanced",
+    "So that the same task set is never reused under both schemes"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Within-subjects menimbulkan order effect: kondisi yang dicoba kedua diuntungkan practice. Separuh A dulu dan separuh B dulu menyeimbangkannya (counterbalancing).",
+   "origin": "kahoot",
+   "classPct": 73.81,
+   "wrongWhy": "A dan B (masing-masing 5 orang memilih) adalah tujuan lain yang tidak ada hubungannya dengan urutan. Kata kuncinya \"practice helps whatever comes second\"."
+  },
+  {
+   "id": "k6-asli-09",
+   "type": "quiz",
+   "question": "With eight participants, why report the median time rather than the mean?",
+   "options": [
+    "The median is always the fastest time, which is the fairest result",
+    "The mean cannot be calculated when some participants fail the task",
+    "One very slow person pulls the mean but barely moves the median",
+    "Times are subjective, so only a rating scale can be averaged"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Dengan 8 participant, satu orang yang sangat lambat menarik mean jauh, tapi hampir tidak menggeser median.",
+   "origin": "kahoot",
+   "classPct": 97.62
+  },
+  {
+   "id": "k6-asli-10",
+   "type": "quiz",
+   "question": "Which prompt gives the most faithful think-aloud data?",
+   "options": [
+    "Why did you tap that room label just now?",
+    "What are you looking for on the screen now?",
+    "Do you like this design better than the old one?",
+    "How difficult or easy was that task, from 1 to 7?"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Tanya apa yang sedang dicari (concurrent report). Laporan seperti ini akurat.",
+   "origin": "kahoot",
+   "classPct": 88.1,
+   "wrongWhy": "\"Why\" (A) membuat orang mengarang alasan. C menanyakan preference. D adalah SEQ, bukan think-aloud."
+  },
+  {
+   "id": "k6-asli-11",
+   "type": "quiz",
+   "question": "A team has four first-time visitors and four regulars. Why report each kind separately?",
+   "options": [
+    "Eight is too few people to report any single figure at all",
+    "Separate tables are required so that the report reaches eight pages",
+    "Regulars always score higher, so their results must be removed",
+    "An average over all eight can hide the people the model protects"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Average dari delapan orang bisa menyembunyikan kelompok yang paling perlu dilindungi desain, misalnya first-time visitor.",
+   "origin": "kahoot",
+   "classPct": 97.62
+  },
+  {
+   "id": "k6-asli-12",
+   "type": "quiz",
+   "question": "Faulkner (2003) tested the 'five users' claim. What did groups of five find?",
+   "options": [
+    "From about 55 to 99 percent, depending on which five took part",
+    "Always about 85 percent of the known problems, whichever five",
+    "Almost no problems, so at least thirty users are always needed",
+    "The same problems as ten users, but found twice as fast"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Grup lima orang menemukan antara 55% dan 99% problem, tergantung lima orang yang mana. Jadi \"5 user cukup\" tidak bisa dipegang.",
+   "origin": "kahoot",
+   "classPct": 92.86
+  },
+  {
+   "id": "k6-asli-13",
+   "type": "quiz",
+   "question": "Why is the commit time of PLAN.md checked?",
+   "options": [
+    "It shows how quickly the group started on the assignment",
+    "It shows the rules were set before any data could bend them",
+    "It decides which group may book the next big-screen slot",
+    "It proves that every participant was over eighteen years old"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Commit time membuktikan rules sudah ditulis sebelum data ada, jadi tidak bisa dibengkokkan oleh hasil.",
+   "origin": "kahoot",
+   "classPct": 97.62
+  },
+  {
+   "id": "k6-asli-14",
+   "type": "quiz",
+   "question": "A friend you brought says 'yes, fine' before you read the consent script. What now?",
+   "options": [
+    "Skip the script, because a friend has already said yes to you",
+    "Record the yes and read the script only if they ask for it",
+    "Ask them to sign a form that records their name and their NRP",
+    "Read the script aloud anyway; consent is the yes that follows"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Consent adalah \"ya\" setelah consent script dibacakan. \"Ya\" sebelum itu belum dihitung.",
+   "origin": "kahoot",
+   "classPct": 95.24
+  },
+  {
+   "id": "k6-asli-15",
+   "type": "quiz",
+   "question": "Which test checks whether people can spot misleading charts, such as truncated axes?",
+   "options": [
+    "VLAT, the 53-item test of reading twelve common kinds of chart",
+    "Mini-VLAT, the 12-item short form of the literacy test",
+    "CALVI, the test of critical thinking about misleading charts",
+    "SEQ, a one-question rating of how easy a task felt"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "CALVI menguji kemampuan mengenali misleading chart (truncated axis, scale yang tidak tepat).",
+   "origin": "kahoot",
+   "classPct": 95.24,
+   "wrongWhy": "VLAT dan Mini-VLAT menguji kemampuan membaca chart biasa. SEQ adalah rating kemudahan task."
+  },
+  {
+   "id": "k6-lat-01",
+   "question": "Inspection (experts imagining users) can only find failures that…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Are measured in ms",
+    "Appear in logs",
+    "Real users report",
+    "Someone can imagine"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Inspection murah tapi terbatas pada kegagalan yang terbayangkan. User study bisa memunculkan surprise."
+  },
+  {
+   "id": "k6-lat-02",
+   "question": "Which is a finding, not an anecdote?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "One person looked confused",
+    "Users seemed to dislike it",
+    "The kiosk felt slow",
+    "3 of 4 new visitors failed to find IF-105 in 60 s"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Finding menyebut who, x of n, task persis, dan rule."
+  },
+  {
+   "id": "k6-lat-03",
+   "question": "When must the success rule be committed?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Before session S01",
+    "After the last session",
+    "After seeing S01",
+    "When writing the report"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Aturan ditulis dan di-commit sebelum data ada, supaya tidak bisa dibengkokkan hasil."
+  },
+  {
+   "id": "k6-lat-04",
+   "question": "S05 found the right room but said the wrong floor; no rule covers it. Best move?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Rerun S05 with a hint",
+    "Score 1 quietly",
+    "Decide by analogy, log it, declare it",
+    "Drop S05 from data"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Ambiguity log: putuskan dengan analogi, catat, dan nyatakan terbuka di laporan."
+  },
+  {
+   "id": "k6-lat-05",
+   "question": "Lam et al. (2012) grouped evaluations into how many scenarios?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "10",
+    "5",
+    "7",
+    "3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Tujuh scenario: UWP, VDAR, CTV, CDA, UP, UE, VA."
+  },
+  {
+   "id": "k6-lat-06",
+   "question": "\"How fast and accurately can people find a room?\" fits:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "CTV",
+    "UE",
+    "UWP",
+    "UP"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "UP = User Performance: kecepatan dan ketepatan task."
+  },
+  {
+   "id": "k6-lat-07",
+   "question": "\"How does it feel to use?\" fits:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "CDA",
+    "VA",
+    "UP",
+    "UE"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "UE = User Experience: rating, kuesioner."
+  },
+  {
+   "id": "k6-lat-08",
+   "question": "\"How do people work today, before our tool?\" fits:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "VA",
+    "UP",
+    "VDAR",
+    "UWP"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "UWP = Understanding Environments and Work Practices: observasi, interview."
+  },
+  {
+   "id": "k6-lat-09",
+   "question": "Which scenario evaluates group analysis?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "UWP",
+    "CDA",
+    "CTV",
+    "UE"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "CDA = Collaborative Data Analysis."
+  },
+  {
+   "id": "k6-lat-10",
+   "question": "A good task wording:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "\"Your friend says the meeting is in the GIGA lab. Find it.\"",
+    "\"Is Lab GIGA on Lantai 3?\"",
+    "\"Tap Lantai 3, then Lab GIGA.\"",
+    "\"Find Lab GIGA on Lantai 3.\""
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Task menyebut tujuan, tidak membocorkan jawaban atau langkahnya."
+  },
+  {
+   "id": "k6-lat-11",
+   "question": "In A vs B testing, the thing you change is the:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Dependent variable",
+    "Order effect",
+    "Base rate",
+    "Independent variable"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Independent variable = yang diubah. Dependent variable = yang diukur."
+  },
+  {
+   "id": "k6-lat-12",
+   "question": "Success, time and errors are:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Scenarios",
+    "Dependent variables",
+    "Independent variables",
+    "Coding rules"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Yang diukur adalah dependent variable."
+  },
+  {
+   "id": "k6-lat-13",
+   "question": "Counterbalancing needs the number of participants to be:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Over 100",
+    "Odd",
+    "Exactly 5",
+    "Even"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Separuh A dulu, separuh B dulu, jadi jumlahnya harus genap."
+  },
+  {
+   "id": "k6-lat-14",
+   "question": "SEQ is asked…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Once, right after each task",
+    "Only if the task failed",
+    "Before the first task",
+    "Once at the very end"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Single Ease Question: satu pertanyaan skala 1–7 tepat setelah tiap task."
+  },
+  {
+   "id": "k6-lat-15",
+   "question": "A task succeeded but SEQ was 2/7. This means:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The participant lied",
+    "A finding: they got there, but it was hard",
+    "Ignore it, the task succeeded",
+    "The SEQ was asked wrongly"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Berhasil tapi susah payah tetap finding."
+  },
+  {
+   "id": "k6-lat-16",
+   "question": "Good think-aloud notes record:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Your reading: \"was confused\"",
+    "Only the final answer",
+    "Your guess of their mood",
+    "What you see: \"tapped IF-105 twice\""
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Catat perilaku yang terlihat, bukan tafsiranmu."
+  },
+  {
+   "id": "k6-lat-17",
+   "question": "Preference (\"which did you like more?\") should be the headline result.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Orang sering suka desain lebih baru/cantik walau hasilnya lebih buruk."
+  },
+  {
+   "id": "k6-lat-18",
+   "question": "Nielsen & Landauer's \"5 users\" holds for one similar group, finding problems, in several rounds.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Di luar kondisi itu, angka 5 tidak bisa dipegang (Faulkner 2003)."
+  },
+  {
+   "id": "k6-lat-19",
+   "question": "How many sessions did the course assignment require at minimum?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "20",
+    "5",
+    "3",
+    "8"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Minimal 8 sesi, karena kiosk punya beberapa jenis visitor."
+  },
+  {
+   "id": "k6-lat-20",
+   "question": "Max length of one session in the course rules:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "30 minutes",
+    "7 minutes",
+    "1 hour",
+    "1 minute"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Sesi pendek, maksimal 7 menit, di ruang publik."
+  },
+  {
+   "id": "k6-lat-21",
+   "question": "How are participants named in notes?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Student ID",
+    "S01, S02, …",
+    "Full name",
+    "Photo of face"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Tanpa data identitas. Foto hanya layar dan tangan."
+  },
+  {
+   "id": "k6-lat-22",
+   "question": "VLAT has how many items?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "7",
+    "53",
+    "10",
+    "12"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "VLAT 53 soal, 12 jenis chart. Mini-VLAT 12 soal."
+  },
+  {
+   "id": "k6-lat-23",
+   "question": "Why run a pilot session first?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "To get extra data points",
+    "To train participants",
+    "To choose the winner early",
+    "To fix the script and tasks before real data"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Pilot menguji naskah dan task, bukan mengumpulkan data."
+  },
+  {
+   "id": "k6-lat-24",
+   "question": "How many papers did Lam et al. read?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "53",
+    "361",
+    "7",
+    "850"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "850 paper dibaca, 361 melaporkan evaluasi."
+  },
+  {
+   "id": "k6-lat-25",
+   "question": "Of those papers, how many reported an evaluation?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "361",
+    "55",
+    "850",
+    "120"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "361 paper, lalu dikelompokkan jadi 7 scenario."
+  },
+  {
+   "id": "k6-lat-26",
+   "question": "Each of Lam's scenarios is defined by…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The chart type",
+    "The question the evaluation answers",
+    "The number of users",
+    "The year of the paper"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Scenario ditentukan oleh pertanyaannya, bukan method-nya."
+  },
+  {
+   "id": "k6-lat-27",
+   "question": "The three method families used again and again are task-based, insight-based and…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Inspection",
+    "Sonification",
+    "Controlled comparison",
+    "Benchmarking"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Task-based, insight-based, controlled comparison."
+  },
+  {
+   "id": "k6-lat-28",
+   "question": "A task is written in four parts: exact words, correct answer, success rule and…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "What counts as an error",
+    "The participant's name",
+    "The chart colour",
+    "The preferred design"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Empat bagian: kata-kata persis, jawaban benar, success rule, dan definisi error."
+  },
+  {
+   "id": "k6-lat-29",
+   "question": "Success rule scale used in the course:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "0 to 100",
+    "Yes / no only",
+    "1 to 7",
+    "1, 0.5, 0"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Rule menentukan apa yang dihitung 1, 0,5, dan 0."
+  },
+  {
+   "id": "k6-lat-30",
+   "question": "Someone gives up after 40 s when your limit is 60 s. What do you need?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "A hint",
+    "A new participant",
+    "A longer limit",
+    "A rule written beforehand"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Kasus seperti ini harus diputuskan oleh rule yang sudah ditulis, bukan setelah melihat data."
+  },
+  {
+   "id": "k6-lat-31",
+   "question": "In A vs B with within-subjects, the two task sets must be…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Random each time",
+    "Different but equivalent",
+    "Identical",
+    "Chosen by the participant"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Find IF-108 vs Find IF-106 hanya setara kalau kedua ruangan sama mudah dilihat. Cek di pilot."
+  },
+  {
+   "id": "k6-lat-32",
+   "question": "SEQ question wording:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "\"Overall, how difficult or easy was that task?\"",
+    "\"Why did you tap that?\"",
+    "\"Did you like the design?\"",
+    "\"Would you recommend it?\""
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Skala 1 (very difficult) sampai 7 (very easy)."
+  },
+  {
+   "id": "k6-lat-33",
+   "question": "Who compared one-question post-task scales?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Lam et al. (2012)",
+    "Faulkner (2003)",
+    "Sauro & Dumas (2009)",
+    "Ware (2020)"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Mereka menemukan satu pertanyaan ini hampir sesensitif instrumen panjang."
+  },
+  {
+   "id": "k6-lat-34",
+   "question": "Ericsson & Simon (1993) found that reasonably faithful reports are…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Concurrent reports of what a person attends to",
+    "Interviews a week later",
+    "Explanations of why they acted",
+    "Ratings after the session"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Laporan saat itu juga tentang apa yang diperhatikan akurat. Penjelasan \"kenapa\" kurang bisa dipercaya."
+  },
+  {
+   "id": "k6-lat-35",
+   "question": "The divergent model from Week 7 decides…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The success rule scale",
+    "The SEQ wording",
+    "Who you recruit and how you report",
+    "The chart colours"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Model enam jenis pembaca menentukan rekrutmen dan pelaporan per kelompok."
+  },
+  {
+   "id": "k6-lat-36",
+   "question": "Participants must be:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Under 18",
+    "Lecturers",
+    "Classmates only",
+    "18 or older and not in this class"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Aturan Field Kit."
+  },
+  {
+   "id": "k6-lat-37",
+   "question": "Which may NOT be recorded?",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Faces and voices",
+    "Task time",
+    "Success score",
+    "Screen and hands (with a yes)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Tanpa nama, NRP, nomor HP, wajah, atau suara."
+  },
+  {
+   "id": "k6-lat-38",
+   "question": "Mini-VLAT was made by:",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Pandey & Ottley (2023)",
+    "Lee, Kim & Kwon (2017)",
+    "Nielsen (1993)",
+    "Ge, Cui & Kay (2023)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Mini-VLAT 12 soal. VLAT oleh Lee, Kim & Kwon. CALVI oleh Ge, Cui & Kay."
+  },
+  {
+   "id": "k6-lat-39",
+   "question": "CALVI checks for misleading charts such as…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "Truncated axes and cherry-picked data",
+    "Wrong fonts",
+    "Missing legends only",
+    "Slow loading"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Truncated axis, scale tidak tepat, data yang dipilih-pilih."
+  },
+  {
+   "id": "k6-lat-40",
+   "question": "Leaving S05's case \"open to decide at analysis time\" is wrong because…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "It decides after seeing the data",
+    "It wastes time",
+    "It breaks consent",
+    "It needs more participants"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Keputusan setelah melihat data condong ke kesimpulan yang diharapkan."
+  },
+  {
+   "id": "k6-lat-41",
+   "question": "Scoring S05 as 1 quietly also changes…",
+   "origin": "latihan",
+   "type": "quiz",
+   "options": [
+    "The task wording",
+    "What success meant for S01–S04",
+    "The consent script",
+    "The SEQ scale"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Definisi success jadi berbeda untuk peserta sebelumnya."
+  },
+  {
+   "id": "k6-lat-42",
+   "question": "The \"3 of 8\" in the course figures is real data from a study.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Salah. Itu placeholder untuk menunjukkan bentuk finding."
+  },
+  {
+   "id": "k6-lat-43",
+   "question": "Inspection is fast and cheap but limited to what you can imagine.",
+   "origin": "latihan",
+   "type": "truefalse",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Benar. Itu alasan perlu user study."
+  }
+ ]
+}
