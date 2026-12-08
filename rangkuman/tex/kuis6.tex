@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\usepackage{gaya}
+\begin{document}
+\judul{Kuis 6}{Menguji chart dengan orang sungguhan}{materi W10 · Surprised on purpose}
+
+\begin{inti}
+User study sengaja mencari surprise dengan mengamati orang sungguhan. Surprise itu baru jadi \textbf{bukti} kalau kamu bisa menyebut: \emph{siapa}, \emph{berapa (x dari n)}, \emph{melakukan apa}, dan \emph{dengan aturan apa}. Aturannya pun harus sudah ditulis sebelum participant pertama datang.
+\end{inti}
+
+Urutan file ini: (1) kenapa harus mengamati orang, (2) dari surprise ke bukti, (3) mulai dari pertanyaan, (4) tiga cara menguji, (5) apa yang diukur dan dilaporkan, (6) berapa orang dan etika sesi. Semua 15 soal ada di akhir.
+
+\section{Menebak vs mengamati}
+
+\begin{itemize}
+  \item \istilah{Inspection}: pakar membayangkan di mana pengguna akan gagal. Murah, tapi hanya menemukan failure yang \emph{bisa dibayangkan}.
+  \item \istilah{User study}: mengamati orang sungguhan memakai display. Bisa memunculkan failure yang tidak terpikir oleh siapa pun.
+\end{itemize}
+
+Di W7 kalian sudah melakukan inspection (membayangkan enam jenis pembaca). W10 adalah langkah berikutnya: membuktikannya dengan orang sungguhan.
+
+\section{Dari surprise ke bukti}
+
+Surprise saja hanyalah anekdot. Supaya jadi finding, kamu harus bisa menyebut empat hal:
+
+\begin{center}
+\begin{tikzpicture}[node distance=3mm]
+  \node[kotakbiru,text width=2.6cm] (a) {\textbf{Who}\\ jenis visitor};
+  \node[kotakbiru,text width=2.6cm,right=of a] (b) {\textbf{How many}\\ x dari n};
+  \node[kotakbiru,text width=2.6cm,right=of b] (c) {\textbf{Doing what}\\ task yang persis};
+  \node[kotakbiru,text width=2.6cm,right=of c] (d) {\textbf{By which rule}\\ ditulis sebelumnya};
+  \node[kotak,below=8mm of $(b)!0.5!(c)$,text width=7cm] (f) {\textbf{Finding}: ``3 dari 4 visitor baru gagal menemukan IF-105 dalam 60 detik.''};
+  \foreach \n in {a,b,c,d} \draw[panah] (\n.south) -- (f.north);
+\end{tikzpicture}
+\end{center}
+
+\subsection{Kenapa aturan ditulis duluan?}
+Aturan yang dibuat setelah melihat data cenderung condong ke hasil yang diinginkan. Karena itu \textbf{success rule} (1 / 0,5 / 0) dan \istilah{ambiguity log} (daftar kasus tidak jelas beserta keputusannya) ditulis di \texttt{PLAN.md} lalu di-commit \emph{sebelum} S01. Waktu commit itu yang dicek dosen: buktinya aturan sudah ada sebelum data bisa membengkokkannya.
+
+\begin{contoh}[Kasus dari kuliah]
+S05 menemukan ruangan yang benar tapi menyebut lantai yang salah, dan kasus ini tidak ada di aturan. Yang benar: putuskan dengan analogi ke aturan yang sudah ada, tulis keputusannya di ambiguity log, dan nyatakan secara terbuka di laporan. Memberi skor 1 diam-diam atau membuang S05 sama-sama keputusan setelah melihat data.
+\end{contoh}
+
+\section{Mulai dari pertanyaan, bukan dari method}
+
+Kalau kamu memilih kuesioner dulu baru menulis research question, studimu bisa menjawab pertanyaan yang tidak ditanyakan siapa pun. Urutannya:
+
+\begin{center}
+\begin{tikzpicture}[node distance=8mm]
+  \node[kotak] (q) {Pertanyaan};
+  \node[kotak,right=of q] (s) {Scenario};
+  \node[kotak,right=of s] (m) {Method};
+  \node[kotakbiru,right=of m,fill=biru,text=white] (c) {\textbf{COMMIT}\\ PLAN.md};
+  \node[kotak,right=of c] (p) {S01 \ldots\ S08+};
+  \draw[panah] (q) -- (s); \draw[panah] (s) -- (m); \draw[panah] (m) -- (c); \draw[panah] (c) -- (p);
+\end{tikzpicture}
+\end{center}
+
+\subsection{Tujuh scenario evaluasi (Lam et al. 2012)}
+Lam dan rekan membaca 850 paper visualisasi, menemukan 361 yang melaporkan evaluasi, lalu mengelompokkannya jadi tujuh jenis pertanyaan.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+Kode & Pertanyaannya & Contoh method \\
+\midrule
+\multicolumn{3}{l}{\small\color{abu}\textit{Tentang proses memakai visualisasi}}\\
+UWP & Bagaimana orang bekerja sekarang? & observasi, interview, diary \\
+VDAR & Apakah membantu menalar data? & insight-based, think-aloud \\
+CTV & Apakah pesannya tersampaikan? & tes pemahaman atau ingatan \\
+CDA & Apakah membantu analisis bersama? & observasi grup \\
+\multicolumn{3}{l}{\small\color{abu}\textit{Tentang visualisasinya sendiri}}\\
+UP & Seberapa cepat dan tepat? & task, controlled experiment \\
+UE & Bagaimana rasanya memakai? & kuesioner, rating \\
+VA & Seberapa bagus algoritmanya? & \textbf{tanpa user, jadi bukan user study} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Untuk kiosk kelas: mencari ruangan dengan cepat termasuk UP. Terasa sulit atau tidak termasuk UE. Papan ``Sedang berlangsung'' yang harus dipahami orang lewat termasuk CTV.
+
+\section{Tiga cara menguji}
+
+\subsection{Task-based}
+Task punya jawaban benar, lalu dihitung \textbf{success, time, errors}. Hasilnya bisa dibandingkan, tapi hanya untuk task yang terpikir olehmu.
+
+Task harus ditulis dalam empat bagian: kata-kata persis, jawaban benar, success rule, dan apa yang dihitung sebagai error. Kata-katanya \textbf{tidak boleh membocorkan jawaban}:
+\begin{itemize}
+  \item Bocor: ``Find the room called Lab GIGA, which is on Lantai 3.''
+  \item Benar: ``Your friend says the meeting is in the GIGA lab. Find it.''
+\end{itemize}
+
+\subsection{Insight-based}
+Pertanyaan terbuka (misalnya ``Apa yang sedang terjadi di gedung ini?'') ditambah think-aloud. Karena tidak ada jawaban tunggal, yang ditulis duluan adalah \textbf{aturan coding}: apa yang dihitung sebagai satu insight, dan kapan insight itu benar. Insight dinilai dari kebenaran, kedalaman, dan waktu untuk sampai ke sana.
+
+\subsection{Controlled comparison (A vs B)}
+Ubah \emph{satu} hal, sisanya tetap.
+\begin{itemize}
+  \item \istilah{Independent variable}: yang kamu ubah, misalnya skema gesture map vs orbit.
+  \item \istilah{Dependent variable}: yang kamu ukur, misalnya success, waktu, error, kemudahan.
+\end{itemize}
+
+Dengan sedikit participant, biasanya setiap orang mencoba keduanya (\istilah{within-subjects}). Masalahnya, kondisi yang dicoba kedua diuntungkan latihan, atau dirugikan kelelahan. Ini disebut \istilah{order effect}. Obatnya \istilah{counterbalancing}:
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[label,anchor=east] at (-0.2,0.5) {separuh participant};
+  \node[kotakbiru,minimum width=2cm] at (1,0.5) {A}; \node[kotak,minimum width=2cm] at (3.4,0.5) {B};
+  \node[label,anchor=east] at (-0.2,-0.5) {separuh lainnya};
+  \node[kotak,minimum width=2cm] at (1,-0.5) {B}; \node[kotakbiru,minimum width=2cm] at (3.4,-0.5) {A};
+  \node[label] at (1,1.25) {pertama}; \node[label] at (3.4,1.25) {kedua (lebih terlatih)};
+\end{tikzpicture}
+\end{center}
+Karena dibagi dua, jumlah participant harus genap.
+
+\section{Apa yang diukur dan bagaimana melaporkannya}
+
+Ukur minimal satu dari tiap jenis:
+\begin{itemize}
+  \item \textbf{Performance}: success, time, errors.
+  \item \textbf{Subjective}: \istilah{SEQ} (Single Ease Question), satu pertanyaan scale 1--7 tepat setelah tiap task. Satu pertanyaan ini hampir sesensitif kuesioner panjang.
+  \item \textbf{Qualitative}: \istilah{think-aloud}, participant mengucapkan apa yang dipikirkan. Tanya ``\emph{What are you looking for now?}'', jangan ``\emph{Why did you tap that?}''. Pertanyaan ``kenapa'' membuat orang mengarang alasan. Catat yang terlihat (``tap IF-105 dua kali''), bukan tafsiranmu (``bingung'').
+\end{itemize}
+
+Saat melaporkan:
+\begin{itemize}
+  \item Waktu: pakai \textbf{median} dan tampilkan semua nilai. Dengan delapan orang, satu orang yang sangat lambat menarik mean jauh.
+  \item Laporkan tiap jenis visitor \textbf{terpisah}. Rata-rata bisa menyembunyikan kelompok yang justru paling perlu dilindungi.
+  \item Preferensi jangan jadi headline. Orang sering lebih suka desain yang lebih baru atau lebih cantik walaupun hasilnya lebih buruk.
+  \item SEQ rendah walau task berhasil tetap finding: orang sampai, tapi susah payah.
+\end{itemize}
+
+\section{Berapa orang, dan etika sesi}
+
+\subsection{``Lima user sudah cukup''?}
+Nielsen \& Landauer (1993) bilang sekitar 5 user menemukan sebagian besar masalah. Tapi itu hanya berlaku untuk \emph{satu kelompok yang seragam}, tujuannya \emph{mencari masalah} (bukan mengukur), dan dilakukan dalam beberapa ronde. Faulkner (2003) menguji klaim itu: grup lima orang menemukan antara \textbf{55\% dan 99\%} masalah, tergantung lima orang yang mana. Kiosk punya beberapa jenis visitor, jadi tugas kelompok memakai minimal 8 sesi.
+
+\subsection{Aturan sesi di ruang publik}
+\begin{itemize}
+  \item \textbf{Consent setiap kali.} Naskah dibacakan kata per kata. Consent adalah ``ya'' \emph{setelah} naskah. Teman yang bilang ``ya'' duluan tetap dibacakan naskahnya.
+  \item Tanpa data identitas: participant disebut S01, S02, dan foto hanya layar dan tangan.
+  \item Naskah, urutan, dan kata-kata sama untuk semua, tanpa hint.
+  \item Pilot dulu. Sesi pendek, maksimal 7 menit.
+\end{itemize}
+
+\subsection{Literasi visualisasi}
+Kalau participant gagal, mungkin bukan salah papannya, tapi orangnya memang jarang membaca jadwal. Tes yang disebut:
+\begin{itemize}
+  \item \istilah{VLAT}: 53 soal, 12 jenis chart. Menguji kemampuan membaca chart.
+  \item \istilah{Mini-VLAT}: versi pendek, 12 soal.
+  \item \istilah{CALVI}: menguji kemampuan mengenali chart \textbf{menyesatkan} (axis terpotong, scale tidak tepat).
+\end{itemize}
+
+\section{Ringkas sebelum ujian}
+\begin{itemize}
+  \item Inspection = menebak. User study = mengamati, bisa memunculkan surprise.
+  \item Finding = who, x dari n, task, rule. Aturan di-commit sebelum S01.
+  \item Pertanyaan dulu, lalu scenario, lalu method. VA bukan user study.
+  \item Task jangan membocorkan jawaban. Insight-based butuh aturan coding dulu.
+  \item Within-subjects $\to$ order effect $\to$ counterbalancing.
+  \item Median, bukan mean. Tiap jenis visitor dilaporkan terpisah.
+  \item Think-aloud: ``what are you looking for?'', bukan ``why?''.
+  \item Faulkner: 5 orang menemukan 55--99\% masalah. CALVI = chart menyesatkan.
+\end{itemize}
+
+\newpage
+\section{Soal Kuis 6 dan pembahasan}
+{\small\color{abu} 42 peserta, rata-rata benar 94,0\%. Label merah = di bawah 75\% benar.}
+
+\input{soal/kuis6}
+\end{document}

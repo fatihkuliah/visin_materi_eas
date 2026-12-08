@@ -1,0 +1,164 @@
+\begin{soal}{1}{\sering{74.29\%}}
+A chart image has no text alternative. What does a screen reader usually announce?
+\begin{pilihan}
+  \opsi{A}{``Image'', or the file name, with no data at all}
+  \opsi{B}{The chart title and both axis labels read aloud}
+  \opsi{C}{A short summary that the browser writes itself}
+  \opsi{D}{Every data value in the chart, from left to right}
+\end{pilihan}
+\jawaban{A}{Image tanpa text alternative hanya dibacakan ``image'' atau nama file-nya. Tidak ada data sama sekali.\kenapasalah{B dan C (6 dan 2 orang memilih) salah karena screen reader tidak bisa melihat isi gambar. Judul, axis label, dan summary hanya terbaca kalau ditulis sebagai teks.}}
+\end{soal}
+
+\begin{soal}{2}{\benar{88.57\%}}
+``The highest value is 82.6, in Japan.'' Which level of chart description is this?
+\begin{pilihan}
+  \opsi{A}{Level 1, construction}
+  \opsi{B}{Level 2, statistics}
+  \opsi{C}{Level 3, patterns}
+  \opsi{D}{Level 4, context}
+\end{pilihan}
+\jawaban{B}{Nilai tertinggi beserta angkanya adalah statistik, yaitu Level 2.}
+\end{soal}
+
+\begin{soal}{3}{\sering{57.14\%}}
+You must cut one sentence from a description for blind readers. Which one goes?
+\begin{pilihan}
+  \opsi{A}{Highest loans are in week 7, at about 900}
+  \opsi{B}{Loans rise to mid semester, then fall, with one dip}
+  \opsi{C}{So the library should add staff in the middle weeks}
+  \opsi{D}{A line chart of weekly loans, weeks across the bottom}
+\end{pilihan}
+\jawaban{C}{``So the library should add staff'' adalah kesimpulan author (Level 4). Blind reader menilai Level 4 paling tidak berguna, jadi kalimat ini yang dibuang.\kenapasalah{A adalah Level 2 (angka), B Level 3 (pola), D Level 1 (construction). Ketiganya justru yang dibutuhkan.}}
+\end{soal}
+
+\begin{soal}{4}{\sering{54.29\%}}
+A reader presses a key to move from a chart summary down to its axes. Which design dimension is this?
+\begin{pilihan}
+  \opsi{A}{Description, what the screen reader says at each place}
+  \opsi{B}{Structure, how the information is organised as a tree}
+  \opsi{C}{Sonification, turning values into pitch}
+  \opsi{D}{Navigation, how the reader moves between places}
+\end{pilihan}
+\jawaban{D}{Menekan tombol untuk berpindah tempat adalah navigation.\kenapasalah{Structure (B, 8 orang memilih) adalah susunan tree-nya: summary $\to$ axis $\to$ point. Structure adalah ``peta''-nya, navigation adalah ``cara bergerak'' di peta itu.}}
+\end{soal}
+
+\begin{soal}{5}{\sering{71.43\%}}
+A sonified line chart rises, then one note jumps far above the rest. What does the listener learn?
+\begin{pilihan}
+  \opsi{A}{The exact value of that note, to one decimal place}
+  \opsi{B}{The trend is rising, and one value is an outlier}
+  \opsi{C}{The unit and scale printed on the y-axis}
+  \opsi{D}{Which year each of the notes belongs to}
+\end{pilihan}
+\jawaban{B}{Sonification memberi bentuk: trend naik, dan satu note yang melompat jauh adalah outlier.\kenapasalah{Unit dan scale (C), nilai tepat (A), dan tahun (D) tidak bisa didengar dari pitch.}}
+\end{soal}
+
+\begin{soal}{6}{\benar{88.57\%}}
+A button shows ``Lantai 2'' but its accessible name is ``btn-floor-2''. Which criterion fails?
+\begin{pilihan}
+  \opsi{A}{SC 1.4.3 Contrast (Minimum)}
+  \opsi{B}{SC 2.2.2 Pause, Stop, Hide}
+  \opsi{C}{SC 2.5.3 Label in Name}
+  \opsi{D}{SC 1.4.1 Use of Colour}
+\end{pilihan}
+\jawaban{C}{Teks yang terlihat (``Lantai 2'') harus termuat di accessible name. Itu SC 2.5.3 Label in Name.}
+\end{soal}
+
+\begin{soal}{7}{\benar{77.14\%}}
+Why can a public kiosk not rely on features that visitors must learn beforehand?
+\begin{pilihan}
+  \opsi{A}{Screen readers cannot learn any new keys after they start}
+  \opsi{B}{WCAG does not allow any on-screen hints on a public kiosk}
+  \opsi{C}{Kiosks cannot play sound for any visitor who needs it}
+  \opsi{D}{Most visitors use it once, so it must teach in place}
+\end{pilihan}
+\jawaban{D}{Kebanyakan visitor memakai kiosk sekali, jadi tidak sempat belajar. Instruksi harus diajarkan di tempat.\kenapasalah{WCAG tidak melarang hint (B). Justru hint satu baris di tempat adalah solusinya.}}
+\end{soal}
+
+\begin{soal}{8}{\benar{77.14\%}}
+Why are data values usually mapped to pitch on a logarithmic scale?
+\begin{pilihan}
+  \opsi{A}{Laptop speakers distort the lowest notes}
+  \opsi{B}{Pitch is heard as ratios, not equal steps}
+  \opsi{C}{It lets listeners hear exact decimal values}
+  \opsi{D}{WCAG 1.1.1 asks for it in every sound}
+\end{pilihan}
+\jawaban{B}{Telinga mendengar pitch sebagai ratio: 220 ke 440 Hz terdengar sama besar dengan 440 ke 880 Hz. Karena itu dipakai logarithmic scale.\kenapasalah{Pitch tidak bisa memberi nilai desimal yang tepat (C).}}
+\end{soal}
+
+\begin{soal}{9}{\sering{57.14\%}}
+Alt text says ``Bar chart showing data.'' Which rewrite helps a blind reader most?
+\begin{pilihan}
+  \opsi{A}{Loans by week: peak 900 in week 7, low 150 in week 1, one dip}
+  \opsi{B}{A tall, colourful bar chart with a legend and a grey title bar}
+  \opsi{C}{Bar chart of loans by week; it proves the library needs more staff}
+  \opsi{D}{Figure 3: see the report for the chart of loans by week}
+\end{pilihan}
+\jawaban{A}{A memberi isi chart: variabel (loans by week), angka extreme (900 dan 150), dan pola (one dip). Itu Level 1--3.\kenapasalah{C (8 orang memilih) sudah menyebut jenis chart, tapi isinya kesimpulan (Level 4) dan kata ``proves'' berlebihan. B hanya menggambarkan tampilan, D hanya merujuk ke tempat lain.}}
+\end{soal}
+
+\begin{soal}{10}{\benar{91.43\%}}
+One screen says ``Kembali'' and another says ``Mundur'' for the same action. Which WCAG idea fails?
+\begin{pilihan}
+  \opsi{A}{Non-text content: every image needs a text alternative}
+  \opsi{B}{Language of page: each passage declares its language}
+  \opsi{C}{Consistent identification: same function, same name}
+  \opsi{D}{Label in name: the visible text is in the accessible name}
+\end{pilihan}
+\jawaban{C}{Satu fungsi harus punya satu nama di semua screen. Itu Consistent Identification (SC 3.2.4).}
+\end{soal}
+
+\begin{soal}{11}{\sering{31.43\%}}
+Which label for a kiosk button follows the four plain-wording checks best?
+\begin{pilihan}
+  \opsi{A}{Go}
+  \opsi{B}{Room locator service, version two}
+  \opsi{C}{More information and options}
+  \opsi{D}{Show my room on the map}
+\end{pilihan}
+\jawaban{D}{``Show my room on the map'' lolos keempat plain-language check: menyebut apa yang terjadi, memakai kata reader, konsisten, dan kata penting di depan.\kenapasalah{C (17 orang memilih) terdengar aman tapi tidak menyebut apa yang terjadi kalau ditekan, jadi gagal di check 1. B memakai bahasa sistem. A (``Go'') adalah contoh buruk yang disebut langsung di kuliah.}}
+\end{soal}
+
+\begin{soal}{12}{\sering{54.29\%}}
+A sonified chart starts with two short tones, one low and one high. What are they for?
+\begin{pilihan}
+  \opsi{A}{They act like the bottom and top of the y-axis}
+  \opsi{B}{They tell the listener which language to expect}
+  \opsi{C}{They show where each new data series begins}
+  \opsi{D}{They test that the speakers are loud enough}
+\end{pilihan}
+\jawaban{A}{Dua tone pembuka adalah nada terendah dan tertinggi scale. Fungsinya seperti bawah dan atas y-axis, supaya listener tahu batasnya.\kenapasalah{C (8 orang memilih) salah karena tone itu diputar sekali di awal setiap clip, bukan di antara data series.}}
+\end{soal}
+
+\begin{soal}{13}{\sering{54.29\%}}
+Why is a 120 row data table a weak description of a rising trend?
+\begin{pilihan}
+  \opsi{A}{Screen readers cannot read the cells of a table aloud at all}
+  \opsi{B}{The listener must hold the values and work out the trend}
+  \opsi{C}{WCAG 1.1.1 forbids using any table as a description}
+  \opsi{D}{A table always hides the highest and lowest values}
+\end{pilihan}
+\jawaban{B}{Listener harus mengingat 120 nilai satu per satu, lalu menyimpulkan trend-nya sendiri.\kenapasalah{WCAG tidak melarang table (C), dan screen reader bisa membaca table (A). Table memuat semua nilai, tapi tidak menyampaikan pola.}}
+\end{soal}
+
+\begin{soal}{14}{\sering{60.00\%}}
+A description holds only Level 1 and Level 4. What do blind readers still lack?
+\begin{pilihan}
+  \opsi{A}{The chart title, which they never hear read}
+  \opsi{B}{More of the author's own conclusions}
+  \opsi{C}{Statistics and trends, Levels 2 and 3}
+  \opsi{D}{The colour of each bar and the font used}
+\end{pilihan}
+\jawaban{C}{Level 1 dan 4 sudah ada. Yang hilang adalah Level 2 (angka) dan Level 3 (pola), padahal dua itu yang paling dibutuhkan.\kenapasalah{B (lebih banyak kesimpulan author) justru Level 4, yang sudah ada dan dinilai paling tidak berguna.}}
+\end{soal}
+
+\begin{soal}{15}{\sering{60.00\%}}
+An English label sits on an Indonesian page with no language declared. What happens?
+\begin{pilihan}
+  \opsi{A}{The screen reader skips the label as foreign text}
+  \opsi{B}{The screen reader translates it into Indonesian first}
+  \opsi{C}{The label is read in perfect English}
+  \opsi{D}{It is read with Indonesian pronunciation}
+\end{pilihan}
+\jawaban{D}{Screen reader memakai language halaman. Label bahasa Inggris tanpa language declaration dibaca dengan lafal Indonesia.\kenapasalah{A (9 orang memilih) salah karena screen reader tidak melewati teks asing. Teks tetap dibaca, hanya lafalnya salah. Screen reader juga tidak menerjemahkan (B).}}
+\end{soal}

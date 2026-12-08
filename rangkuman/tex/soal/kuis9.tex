@@ -1,0 +1,325 @@
+\begin{soal}{1}{\benar{90.48\%}}
+Which component of the NL2VIS pipeline can a human inspect and verify directly?
+\begin{pilihan}
+  \opsi{A}{The visualization spec}
+  \opsi{B}{The hidden tokens}
+  \opsi{C}{The graphics renderer}
+  \opsi{D}{The raw weights}
+\end{pilihan}
+\jawaban{A}{Spec adalah satu-satunya bagian pipeline yang bisa dibaca manusia baris per baris.}
+\end{soal}
+
+\begin{soal}{2}{\benar{92.86\%} \tipe{True/False}}
+Language models fail quietly on vague prompts by returning a plausible visual specification.
+\begin{pilihan}
+  \opsi{A}{True}
+  \opsi{B}{False}
+\end{pilihan}
+\jawaban{A}{LLM tidak bilang ``saya tidak paham''. Ia tetap memberi spec yang terlihat masuk akal. Itu yang disebut fail quietly.}
+\end{soal}
+
+\begin{soal}{3}{\benar{78.57\%}}
+Why does stating the viewer task improve the generated chart over naming marks?
+\begin{pilihan}
+  \opsi{A}{It formats data tables}
+  \opsi{B}{It reduces token count}
+  \opsi{C}{It speeds up rendering}
+  \opsi{D}{It implies necessary sorting}
+\end{pilihan}
+\jawaban{D}{Task seperti ``viewer must see which stall sells most'' sudah menyiratkan sort dan perbandingan, jadi lebih banyak pilihan yang tertutup.}
+\end{soal}
+
+\begin{soal}{4}{\benar{80.95\%}}
+Why should you write wait\_min instead of waiting time inside your prompt text?
+\begin{pilihan}
+  \opsi{A}{Prevents hallucinating missing columns}
+  \opsi{B}{Makes the text shorter}
+  \opsi{C}{Improves color palette selection}
+  \opsi{D}{Guarantees faster server response}
+\end{pilihan}
+\jawaban{A}{Nama kolom yang persis mencegah model mengarang kolom yang tidak ada (hallucinated field).}
+\end{soal}
+
+\begin{soal}{5}{\benar{85.71\%}}
+What specific challenge inspired researchers to create the newer nvBench two point zero benchmark?
+\begin{pilihan}
+  \opsi{A}{Slow graphics rendering speeds}
+  \opsi{B}{Corrupted tabular database files}
+  \opsi{C}{Missing open source fonts}
+  \opsi{D}{Ambiguous natural language queries}
+\end{pilihan}
+\jawaban{D}{nvBench 2.0 dibuat untuk query yang ambiguous, yaitu pertanyaan yang punya lebih dari satu chart benar.}
+\end{soal}
+
+\begin{soal}{6}{\sering{35.71\%} \tipe{pilih dua}}
+Which two habits ensure reproducible results when generating visualization specifications with chat assistants?
+\begin{pilihan}
+  \opsi{A}{Record the model name}
+  \opsi{B}{Use vague aesthetic terms}
+  \opsi{C}{Start a new chat}
+  \opsi{D}{Combine multiple previous sessions}
+\end{pilihan}
+\jawaban{A dan C}{Dua kebiasaan reproducible dari kuliah: record the model name, dan start a new chat untuk setiap run.\kenapasalah{D (25 orang memilih) justru kebalikannya. Chat mengingat percakapan sebelumnya, jadi menggabungkan sesi lama membuat hasil ikut terpengaruh dan tidak bisa diulang orang lain.}}
+\end{soal}
+
+\begin{soal}{7}{\sering{66.67\%}}
+Why should you spend most of your limited prompt words describing encoding choices?
+\begin{pilihan}
+  \opsi{A}{Defaults easily distort intent}
+  \opsi{B}{Renderers reject short prompts}
+  \opsi{C}{Models cannot understand style}
+  \opsi{D}{Vega-Lite forbids column names}
+\end{pilihan}
+\jawaban{A}{Default library dan model mudah membelokkan maksudmu. Kata-kata di bagian encoding menutup pilihan yang paling sering salah.}
+\end{soal}
+
+\begin{soal}{8}{\sering{71.43\%}}
+Which component of the prompt frame specifically dictates axis choices, ordering, and aggregation?
+\begin{pilihan}
+  \opsi{A}{STYLE}
+  \opsi{B}{ENCODING}
+  \opsi{C}{DATA}
+  \opsi{D}{TASK}
+\end{pilihan}
+\jawaban{B}{Axis, order, dan aggregation termasuk ENCODING.\kenapasalah{TASK (D, 8 orang memilih) hanya menyebut apa yang harus dilakukan viewer. TASK tidak menentukan axis atau aggregation.}}
+\end{soal}
+
+\begin{soal}{9}{\benar{83.33\%} \tipe{True/False}}
+Does a cleanly rendered generated chart prove that the chart is correct?
+\begin{pilihan}
+  \opsi{A}{True}
+  \opsi{B}{False}
+\end{pilihan}
+\jawaban{B}{Render yang bersih hanya membuktikan spec-nya valid. Keenam failure family tetap menghasilkan chart yang rapi.}
+\end{soal}
+
+\begin{soal}{10}{\benar{88.10\%}}
+Which practices make visualization specifications reproducible when using a chat assistant?
+\begin{pilihan}
+  \opsi{A}{Ask several models}
+  \opsi{B}{Use colorful charts}
+  \opsi{C}{Keep raw spec and records}
+  \opsi{D}{Change prompts repeatedly}
+\end{pilihan}
+\jawaban{C}{Simpan raw spec dan catat model serta waktunya.\kenapasalah{Mengganti prompt terus (D) atau memakai banyak model (A) justru membuat hasil tidak bisa diulang.}}
+\end{soal}
+
+\begin{soal}{11}{\benar{80.95\%}}
+Why should prompts devote most of their limited words to encoding choices?
+\begin{pilihan}
+  \opsi{A}{They replace data checks}
+  \opsi{B}{They make prompts shorter}
+  \opsi{C}{They guarantee readability}
+  \opsi{D}{Encodings determine chart meaning}
+\end{pilihan}
+\jawaban{D}{Encoding menentukan arti chart: apa di axis, urutannya, dan aggregation-nya.}
+\end{soal}
+
+\begin{soal}{12}{\sering{61.90\%}}
+Which prompt-frame component specifies axes, ordering, and aggregation?
+\begin{pilihan}
+  \opsi{A}{The chart title}
+  \opsi{B}{The viewer description}
+  \opsi{C}{The task statement}
+  \opsi{D}{The encoding specification}
+\end{pilihan}
+\jawaban{D}{Sama dengan nomor 8, hanya kalimatnya beda: jawabannya encoding specification.\kenapasalah{Chart title (A) masuk STYLE, task statement (C) masuk TASK.}}
+\end{soal}
+
+\begin{soal}{13}{\sering{54.76\%}}
+A chart renders successfully, but its field is absent from the table; what fails first?
+\begin{pilihan}
+  \opsi{A}{Validity}
+  \opsi{B}{Colour contrast}
+  \opsi{C}{Readability}
+  \opsi{D}{Salience}
+\end{pilihan}
+\jawaban{A}{Menurut kuliah, field yang tidak ada di data membuat chart rusak atau kosong, jadi berhenti di gate pertama: Validity.\kenapasalah{Readability (C, 17 orang memilih) adalah gate terakhir, jadi tidak mungkin ``gagal pertama'' kalau masalahnya ada di data. Catatan: kalimat ``renders successfully'' di soal memang membingungkan, tapi kuncinya mengikuti contoh pie chart di kuliah.}}
+\end{soal}
+
+\begin{soal}{14}{\sering{59.52\%}}
+A prompt requests sorted values, but the generated chart is unsorted; which repair diagnosis fits best?
+\begin{pilihan}
+  \opsi{A}{Data hallucination}
+  \opsi{B}{Readability fault}
+  \opsi{C}{Prompt fault}
+  \opsi{D}{Model fault}
+\end{pilihan}
+\jawaban{D}{Sort sudah diminta di prompt tapi tidak diikuti. Itu MODEL failure (dropped instruction).\kenapasalah{Prompt fault (C) berlaku kalau kamu \emph{tidak} menyebut sort. Readability (B) adalah nama gate, bukan diagnosis prompt atau model.}}
+\end{soal}
+
+\begin{soal}{15}{\benar{80.95\%}}
+Which colour strategy best distinguishes categories while preserving readable detail?
+\begin{pilihan}
+  \opsi{A}{One hue for all categories}
+  \opsi{B}{Distinct hues with contrast}
+  \opsi{C}{Red and green only}
+  \opsi{D}{Rainbow for ordered values}
+\end{pilihan}
+\jawaban{B}{Category dibedakan dengan hue yang berbeda dan contrast yang cukup.\kenapasalah{Red-green saja (C) gagal untuk colour-blind viewer. Rainbow (D) salah untuk ordered values.}}
+\end{soal}
+
+\begin{soal}{16}{\benar{78.57\%}}
+A chart uses forty bars to answer a question about score distribution; what issue does this illustrate?
+\begin{pilihan}
+  \opsi{A}{Task mismatch}
+  \opsi{B}{Invalid rendering}
+  \opsi{C}{Missing legend}
+  \opsi{D}{Hallucinated field}
+\end{pilihan}
+\jawaban{A}{Empat puluh bar menunjukkan setiap skor, tapi tidak menjawab pertanyaan distribusi. Itu task mismatch.}
+\end{soal}
+
+\begin{soal}{17}{\benar{85.71\%}}
+In NL2VIS, which part of the output can you read line by line to check it?
+\begin{pilihan}
+  \opsi{A}{The chart picture alone}
+  \opsi{B}{The spec the model wrote}
+  \opsi{C}{The model's training data}
+  \opsi{D}{The chat history of the class}
+\end{pilihan}
+\jawaban{B}{Spec yang ditulis model bisa dibaca baris per baris dan dicocokkan dengan table.}
+\end{soal}
+
+\begin{soal}{18}{\sering{64.29\%}}
+A chat AI returns a clean chart with a title and tidy axes. What do you know so far?
+\begin{pilihan}
+  \opsi{A}{That it matches your data}
+  \opsi{B}{That a viewer can read it easily}
+  \opsi{C}{Only that its spec is valid}
+  \opsi{D}{That it answers the viewer's task}
+\end{pilihan}
+\jawaban{C}{Chart yang ter-render hanya membuktikan spec-nya valid. Legal dan readable belum dicek.\kenapasalah{B (8 orang memilih) salah karena tampilan rapi belum berarti readable untuk task-nya.}}
+\end{soal}
+
+\begin{soal}{19}{\sering{61.90\%}}
+Prompt: 'Show wait time per weekday.' The data have 3 rows per day. What is left to the model?
+\begin{pilihan}
+  \opsi{A}{Whether to use the mean or the sum}
+  \opsi{B}{The exact column names used in the data}
+  \opsi{C}{How many weekdays the data table holds}
+  \opsi{D}{The numbers in the data table}
+\end{pilihan}
+\jawaban{A}{Prompt tidak menyebut aggregation padahal ada tiga row per hari. Model yang memilih mean atau sum.\kenapasalah{Nama kolom (B), jumlah hari (C), dan angkanya (D) sudah ditentukan oleh data yang ditempel.}}
+\end{soal}
+
+\begin{soal}{20}{\sering{66.67\%}}
+Six canteen stalls must be ranked. Which prompt line closes the riskiest default?
+\begin{pilihan}
+  \opsi{A}{Make the chart look modern and clean}
+  \opsi{B}{Use a pleasant and friendly colour palette}
+  \opsi{C}{Add a title that mentions the canteen}
+  \opsi{D}{Sort bars by portions, largest first}
+\end{pilihan}
+\jawaban{D}{Untuk ranking, default paling berisiko adalah urutan. ``Sort bars by portions, largest first'' menutup pilihan itu.\kenapasalah{A, B, dan C hanya soal STYLE, tidak mengubah apakah ranking-nya terbaca.}}
+\end{soal}
+
+\begin{soal}{21}{\sering{64.29\%}}
+'Compare the gross of these films.' The table has local\_gross and world\_gross. What is the issue?
+\begin{pilihan}
+  \opsi{A}{A chat AI cannot read data given as CSV text}
+  \opsi{B}{Gross is not a quantitative field}
+  \opsi{C}{The prompt allows more than one right chart}
+  \opsi{D}{Films can only be shown as a pie chart}
+\end{pilihan}
+\jawaban{C}{Ada dua kolom gross dan prompt tidak menyebut yang mana, jadi lebih dari satu chart bisa benar. Prompt-nya ambiguous.\kenapasalah{B (8 orang memilih) salah karena gross adalah angka pendapatan, jelas quantitative.}}
+\end{soal}
+
+\begin{soal}{22}{\benar{92.86\%}}
+Your CSV says July = 2450. The generated spec's data.values says July = 5400. Which failure family?
+\begin{pilihan}
+  \opsi{A}{Hallucinated data}
+  \opsi{B}{Misleading default}
+  \opsi{C}{Task mismatch}
+  \opsi{D}{Dropped instruction}
+\end{pilihan}
+\jawaban{A}{Angka di data.values berbeda dari table asli. Itu hallucinated data.}
+\end{soal}
+
+\begin{soal}{23}{\sering{73.81\%}}
+The spec encodes theta with field 'share'. The CSV has only 'mode' and 'students'. Which family?
+\begin{pilihan}
+  \opsi{A}{Perceptual fault}
+  \opsi{B}{Hallucinated field}
+  \opsi{C}{Misleading default}
+  \opsi{D}{Dropped instruction}
+\end{pilihan}
+\jawaban{B}{Kolom ``share'' tidak ada di CSV. Itu hallucinated field.\kenapasalah{Misleading default (C) berarti kolomnya ada, hanya diolah dengan default yang salah.}}
+\end{soal}
+
+\begin{soal}{24}{\sering{45.24\%}}
+Lab wait data: 3 rows per day. The chart shows the sum of wait\_min, days from A to Z. Which family?
+\begin{pilihan}
+  \opsi{A}{Hallucinated data}
+  \opsi{B}{Hallucinated field}
+  \opsi{C}{Perceptual fault}
+  \opsi{D}{Misleading default}
+\end{pilihan}
+\jawaban{D}{Kolom wait\_min ada di data. Masalahnya sum (bukan mean) dan urutan A--Z. Keduanya default yang menyesatkan.\kenapasalah{B (17 orang memilih) salah karena hallucinated field berarti kolomnya tidak ada. Di sini kolomnya ada.}}
+\end{soal}
+
+\begin{soal}{25}{\sering{61.90\%}}
+40 exam scores are drawn as 40 bars of height 1 or 2. The task was the distribution. Which family?
+\begin{pilihan}
+  \opsi{A}{Task mismatch}
+  \opsi{B}{Hallucinated data}
+  \opsi{C}{Dropped instruction}
+  \opsi{D}{Perceptual fault}
+\end{pilihan}
+\jawaban{A}{Task-nya distribusi, tapi chart menampilkan setiap skor. Chart menjawab pertanyaan lain, jadi task mismatch.\kenapasalah{Dropped instruction (C) butuh perintah eksplisit yang diabaikan, dan soal tidak menyebut perintah seperti itu. Perceptual fault (D) berarti isinya benar tapi susah dibaca.}}
+\end{soal}
+
+\begin{soal}{26}{\benar{85.71\%}}
+A generated spec is missing a bracket and draws nothing. Which VisEval check fails first?
+\begin{pilihan}
+  \opsi{A}{Legality}
+  \opsi{B}{Readability}
+  \opsi{C}{Reproducibility}
+  \opsi{D}{Validity}
+\end{pilihan}
+\jawaban{D}{Bracket yang hilang berarti spec tidak menghasilkan chart. Gagal di Validity.}
+\end{soal}
+
+\begin{soal}{27}{\sering{50.00\%}}
+The chart renders but ignores 'top 10' and shows all 15 courses. Which VisEval check fails?
+\begin{pilihan}
+  \opsi{A}{Validity}
+  \opsi{B}{Legality}
+  \opsi{C}{Readability}
+  \opsi{D}{None, it rendered}
+\end{pilihan}
+\jawaban{B}{Chart ter-render, jadi lolos Validity. Tapi chart mengabaikan ``top 10'', jadi tidak cocok dengan request dan gagal di Legality.\kenapasalah{A (14 orang memilih) salah karena Validity hanya bertanya ``apakah chart-nya muncul?'', dan jawabannya ya. D (``none, it rendered'') adalah kesalahan yang justru diperingatkan di kuliah.}}
+\end{soal}
+
+\begin{soal}{28}{\benar{90.48\%}}
+Two lines are drawn in pure red and pure green. What is the Week 2 and 3 problem?
+\begin{pilihan}
+  \opsi{A}{Red-green colour-blind viewers cannot separate them}
+  \opsi{B}{Red and green look too bright and harsh on a classroom projector}
+  \opsi{C}{Lines must always be drawn in black}
+  \opsi{D}{Two lines are too many for one chart}
+\end{pilihan}
+\jawaban{A}{Viewer yang red-green colour-blind tidak bisa membedakan kedua line. Repair-nya: dua colour dengan lightness berbeda, misalnya biru dan oranye.}
+\end{soal}
+
+\begin{soal}{29}{\sering{30.95\%}}
+Room occupancy (0 to 100\%) is drawn with a red-yellow-green scale. Why is that poor?
+\begin{pilihan}
+  \opsi{A}{Heatmaps should always use a full rainbow colour scale}
+  \opsi{B}{Percentages cannot be shown with colour}
+  \opsi{C}{Yellow cells cannot be printed on paper}
+  \opsi{D}{It suggests a meaningful midpoint the data lack}
+\end{pilihan}
+\jawaban{D}{Red-yellow-green adalah diverging scale, yang menyiratkan midpoint yang bermakna. Occupancy 0--100\% hanya bergerak satu arah, jadi midpoint itu palsu. Pakai sequential scale.\kenapasalah{B (24 orang, lebih dari separuh kelas) adalah generalisasi berlebihan. Persentase boleh ditampilkan dengan colour; yang salah adalah jenis scale-nya.}}
+\end{soal}
+
+\begin{soal}{30}{\sering{66.67\%}}
+Your repair fixed the colours, but the title disappeared. What does this show?
+\begin{pilihan}
+  \opsi{A}{A repair only ever changes the one line you name in it}
+  \opsi{B}{The first spec must have been invalid}
+  \opsi{C}{Each repair is a new chart, so check it all}
+  \opsi{D}{Titles are never part of a chart spec}
+\end{pilihan}
+\jawaban{C}{Setiap repair me-regenerate seluruh spec, jadi bagian lain bisa ikut berubah. Cek ulang semuanya.\kenapasalah{A (7 orang memilih) salah karena model tidak mengedit satu baris. Ia menulis ulang semuanya.}}
+\end{soal}

@@ -1,0 +1,164 @@
+\begin{soal}{1}{\sering{44.12\%}}
+A spec colours points by ``cluster'' (1, 2, 3) typed quantitative. What does the legend show?
+\begin{pilihan}
+  \opsi{A}{Three separate hues, one for each cluster}
+  \opsi{B}{An error, because 1, 2 and 3 are numbers}
+  \opsi{C}{A smooth gradient, so clusters look ordered}
+  \opsi{D}{No legend, because colour needs a nominal field}
+\end{pilihan}
+\jawaban{C}{Type quantitative selalu digambar sebagai smooth gradient. Library mengikuti type yang ditulis, bukan arti angka 1, 2, 3.\kenapasalah{A (14 orang memilih) adalah hasil kalau field-nya bertipe nominal. Angka cluster di sini hanya label, tapi spec menyebutnya quantitative.}}
+\end{soal}
+
+\begin{soal}{2}{\sering{38.24\%}}
+x is month names typed nominal with no sort given. How do the months run along the axis?
+\begin{pilihan}
+  \opsi{A}{Alphabetical, so April comes before January}
+  \opsi{B}{In calendar order, from January to December}
+  \opsi{C}{Random, and different each time the page loads}
+  \opsi{D}{Longest name first, then the shorter ones}
+\end{pilihan}
+\jawaban{A}{Nominal tidak punya urutan bawaan. Tanpa sort, library mengurutkan secara alfabetis, jadi April muncul sebelum January.\kenapasalah{B (15 orang memilih) mengira library ``tahu'' urutan kalender. Library hanya melihat teks. Calendar order baru muncul dengan sort eksplisit atau type temporal.}}
+\end{soal}
+
+\begin{soal}{3}{\benar{85.29\%}}
+y is the mean of sales per group. Group C has the most rows but not the tallest bar. Why?
+\begin{pilihan}
+  \opsi{A}{The y scale ignores groups that have many rows}
+  \opsi{B}{Rows of group C were dropped as duplicates}
+  \opsi{C}{The x axis sorted group C into the last place}
+  \opsi{D}{A mean is the average per row, not the total}
+\end{pilihan}
+\jawaban{D}{Mean adalah average per row, bukan total. Jumlah row yang banyak tidak membuat average lebih tinggi.}
+\end{soal}
+
+\begin{soal}{4}{\sering{64.71\%}}
+The kiosk browser is old and cannot be updated. What should make you doubt a WebGPU only stack?
+\begin{pilihan}
+  \opsi{A}{WebGPU only works for flat charts, never for maps or 3D scenes}
+  \opsi{B}{Support depends on browser and device, so check them first}
+  \opsi{C}{WebGPU was removed from every major browser earlier this year}
+  \opsi{D}{WebGPU needs a paid licence for every kiosk that runs it}
+\end{pilihan}
+\jawaban{B}{Support WebGPU tergantung browser dan device. Browser kiosk yang lama dan tidak bisa di-update mungkin belum mendukungnya.\kenapasalah{A salah: WebGPU justru dipakai juga untuk peta dan 3D. C dan D juga klaim yang tidak benar.}}
+\end{soal}
+
+\begin{soal}{5}{\sering{38.24\%}}
+A stacked bar uses stack ``normalize''. Users grew from 100 to 900. What can the reader not see?
+\begin{pilihan}
+  \opsi{A}{Which group holds the biggest share of the users}
+  \opsi{B}{The share of each group inside every bar}
+  \opsi{C}{That the total of users grew nine times}
+  \opsi{D}{The order of the groups from bottom to top}
+\end{pilihan}
+\jawaban{C}{Stack normalize membuat setiap bar jadi 100\%. Share tiap group terlihat, tapi total (100 jadi 900) hilang.\kenapasalah{A dan B justru informasi yang paling jelas di chart normalize, karena memang itu tujuannya. Soalnya bertanya apa yang \emph{tidak} terlihat.}}
+\end{soal}
+
+\begin{soal}{6}{\sering{61.76\%}}
+A heatmap shows an ordered quantity in the rainbow scheme. Which Week 2 and 3 idea does it break?
+\begin{pilihan}
+  \opsi{A}{Hue steps do not read as an ordered change in lightness}
+  \opsi{B}{Colour must never be used to carry a quantity on any heatmap}
+  \opsi{C}{A good colour scale needs at least ten clearly separate hues}
+  \opsi{D}{Warm colours must always be used for the larger values}
+\end{pilihan}
+\jawaban{A}{Urutan nilai dibaca dari perubahan lightness (terang ke gelap), bukan dari pergantian hue seperti rainbow.\kenapasalah{B (8 orang memilih) adalah generalisasi berlebihan. Colour boleh membawa quantity; yang salah hanya pemilihan colour scale-nya. Pakai sequential scale.}}
+\end{soal}
+
+\begin{soal}{7}{\sering{44.12\%}}
+Bars use a log y scale. Bar B looks twice as long as bar A. What follows?
+\begin{pilihan}
+  \opsi{A}{B is exactly twice A, as with any bar chart}
+  \opsi{B}{B is about half of A, because logs reverse order}
+  \opsi{C}{Nothing can be said, because log scales hide all data}
+  \opsi{D}{B is not twice A, since length is not proportional}
+\end{pilihan}
+\jawaban{D}{Di log scale, panjang bar sebanding dengan logaritma nilai. Dua kali lebih panjang tidak berarti nilainya dua kali lipat.\kenapasalah{A menganggap log scale sama dengan linear. C berlebihan: nilai tetap bisa dibaca dari axis. B salah karena log tidak membalik urutan.}}
+\end{soal}
+
+\begin{soal}{8}{\sering{67.65\%}}
+A team says ``We choose D3 because it is powerful.'' What is missing from a defensible choice?
+\begin{pilihan}
+  \opsi{A}{A longer list of every feature and chart type that D3 offers}
+  \opsi{B}{Data size, task and platform, a rejected option, a limit}
+  \opsi{C}{A screenshot of the finished chart and the version of D3 used}
+  \opsi{D}{A vote of everyone in the class on which tool looks best}
+\end{pilihan}
+\jawaban{B}{Pilihan stack yang bisa dipertahankan menyebut data size, task, platform, alternatif yang ditolak, dan limit.\kenapasalah{A (10 orang memilih) cuma memperpanjang daftar fitur. Itu tetap tidak menjelaskan kenapa D3 cocok untuk kasus ini.}}
+\end{soal}
+
+\begin{soal}{9}{\sering{67.65\%}}
+A team needs a hand drawn floor plan whose shapes no chart grammar has. Which tool fits best?
+\begin{pilihan}
+  \opsi{A}{Vega-Lite, a declarative grammar for standard charts}
+  \opsi{B}{Altair, which writes Vega-Lite from Python}
+  \opsi{C}{D3, because it draws every shape you tell it to}
+  \opsi{D}{Observable Plot, for quick exploratory charts of tables}
+\end{pilihan}
+\jawaban{C}{Bentuk yang tidak ada di grammar chart mana pun hanya bisa digambar dengan tool imperative seperti D3.\kenapasalah{Vega-Lite, Altair, dan Observable Plot adalah declarative, jadi terbatas pada grammar-nya.}}
+\end{soal}
+
+\begin{soal}{10}{\benar{88.24\%}}
+A team must zoom and filter 2,000,000 GPS points live in the browser. Which stack fits?
+\begin{pilihan}
+  \opsi{A}{A GPU library such as Deck.gl, which draws on the graphics card}
+  \opsi{B}{Altair with its default settings, sending all rows to the browser}
+  \opsi{C}{Vega-Lite drawing one separate SVG circle for every single point}
+  \opsi{D}{A data table with two million rows that the viewer scrolls}
+\end{pilihan}
+\jawaban{A}{Dua juta point yang harus di-zoom dan di-filter langsung butuh GPU, misalnya Deck.gl.}
+\end{soal}
+
+\begin{soal}{11}{\benar{91.18\%}}
+Altair raises MaxRowsError on a 40,000 row DataFrame. Which fix keeps the chart working?
+\begin{pilihan}
+  \opsi{A}{Type every field as nominal so that the rows are ignored}
+  \opsi{B}{Switch the mark to point, which has no limit on rows}
+  \opsi{C}{Hide the error message in the browser console panel}
+  \opsi{D}{Aggregate or sample the rows first, or use VegaFusion}
+\end{pilihan}
+\jawaban{D}{MaxRowsError muncul di atas 5000 row. Solusinya aggregate atau sample dulu, simpan data ke file, atau pakai VegaFusion.}
+\end{soal}
+
+\begin{soal}{12}{\sering{73.53\%}}
+Two million taxi trips, and the question is where pick ups are densest. Best first step?
+\begin{pilihan}
+  \opsi{A}{Draw all two million trips as separate SVG circles}
+  \opsi{B}{Count trips in each map cell, then draw the cells}
+  \opsi{C}{Keep only the first fifty rows and hope they are typical}
+  \opsi{D}{Switch to a pie chart of trips for each hour}
+\end{pilihan}
+\jawaban{B}{Big data belum tentu big chart. Hitung jumlah per map cell dulu (aggregate), lalu gambar cell-nya.\kenapasalah{Menggambar dua juta SVG circle (A) akan sangat lambat, dan mengambil 50 row pertama (C) tidak mewakili data.}}
+\end{soal}
+
+\begin{soal}{13}{\benar{85.29\%}}
+A repository has data, code and a README, yet a colleague gets a different chart. What is likely missing?
+\begin{pilihan}
+  \opsi{A}{A logo and a longer title for the project page}
+  \opsi{B}{A second copy of the data file}
+  \opsi{C}{The versions of the libraries that were used}
+  \opsi{D}{More comments written above every line of the code}
+\end{pilihan}
+\jawaban{C}{Data, code, dan README sudah ada. Yang kurang adalah versions library (requirements.txt atau lockfile).}
+\end{soal}
+
+\begin{soal}{14}{\benar{88.24\%}}
+A notebook shows a chart, but a fresh run from top to bottom gives an error. Which test finds the cause?
+\begin{pilihan}
+  \opsi{A}{Restart the kernel and run every cell in order}
+  \opsi{B}{Zoom the browser out and reload the chart image}
+  \opsi{C}{Run only the last cell twice in a row}
+  \opsi{D}{Add more markdown cells above the chart}
+\end{pilihan}
+\jawaban{A}{Restart kernel lalu run all cells dari atas. Cara ini membuang hidden state.}
+\end{soal}
+
+\begin{soal}{15}{\sering{64.71\%}}
+A one page printed report has 40 rows and four totals to compare. Which stack fits?
+\begin{pilihan}
+  \opsi{A}{D3, because it is the most powerful tool for every chart}
+  \opsi{B}{A declarative library: no custom shape and no GPU needed}
+  \opsi{C}{A GPU library, to be safe in case the data grows}
+  \opsi{D}{Any tool at all, because the stack never matters with 40 rows}
+\end{pilihan}
+\jawaban{B}{40 row dan empat total tidak butuh custom shape maupun GPU. Library declarative sudah cukup.\kenapasalah{D (6 orang memilih) salah karena stack tetap harus dipilih dengan alasan, walaupun datanya kecil. A salah karena ``powerful'' bukan alasan; D3 malah lebih sulit tanpa manfaat di sini.}}
+\end{soal}

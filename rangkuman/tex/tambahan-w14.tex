@@ -1,0 +1,142 @@
+\documentclass[11pt]{article}
+\usepackage{gaya}
+\begin{document}
+\judul{Materi tambahan}{Menggambar ketidakpastian}{materi W14 · Draw the spread (belum ada kuisnya)}
+
+\begin{inti}
+Forecast adalah \textbf{distribusi}, bukan satu angka. Gambarkan sebarannya supaya keputusan bisa dibuat dengan \emph{menghitung}. Setiap chart tentang model hanya mendukung satu klaim sempit. Polanya: ``Display ini menunjukkan \_\_. Display ini \textbf{tidak} menunjukkan \_\_, jadi kita butuh \_\_.''
+\end{inti}
+
+Materi ini tidak ada kuisnya, tapi termasuk bahan yang kamu download. Urutannya: (1) kenapa satu angka menyesatkan, (2) quantile dotplot, (3) menilai forecast, (4) membaca chart model ML, (5) kasus kiosk. Semua data di kuliah ini dikarang untuk keperluan mengajar.
+
+\section{Satu angka menyesatkan}
+
+Kantin Mbak Lia diberi forecast: rata-rata 114 porsi, interval 90\% antara 62 dan 157. Terlihat seperti satu gundukan dengan puncak di 114. Ternyata bentuknya dua punuk: hari hujan sekitar 70, hari kering sekitar 140. Rata-rata 114 jatuh tepat di celah yang \emph{hampir tidak pernah terjadi}.
+
+\begin{center}
+\begin{tikzpicture}[x=0.085cm,y=1cm]
+  \draw[line width=4pt,biru,line cap=round] (62,2.3) -- (157,2.3);
+  \draw[fill=white,draw=biru,line width=1.5pt] (114,2.3) circle (4.5pt);
+  \node[label,above] at (114,2.45) {rata-rata 114};
+  \node[label,anchor=east] at (58,2.3) {interval 90\%};
+  \fill[merahmuda] (86,0) rectangle (123,1.6);
+  \node[font=\sffamily\scriptsize,merah] at (104.5,1.4) {celah kosong};
+  \draw[biru,dashed] (114,2.1) -- (114,0);
+  \foreach \v/\k in {64/1,68/1,68/2,72/1,72/2,72/3,76/1,80/1,
+                     128/1,132/1,132/2,136/1,136/2,140/1,140/2,140/3,144/1,144/2,148/1,156/1}{
+    \fill[biru] (\v,{0.17+(\k-1)*0.3}) circle (3.6pt);}
+  \draw[abu] (40,0) -- (180,0);
+  \foreach \t in {40,60,...,180} \node[label,below] at (\t,0) {\t};
+  \node[label] at (72,1.35) {8 titik}; \node[label] at (140,1.35) {12 titik};
+\end{tikzpicture}
+
+{\small\color{abu} Posisi titik ilustratif. Bentuk dua punuk dan celah 86--123 mengikuti contoh kuliah.}
+\end{center}
+
+Pelajarannya:
+\begin{itemize}
+  \item Interval menyembunyikan \textbf{bentuk}. Mata cenderung menganggap titik tengahnya sebagai jawaban.
+  \item Keputusan jangan diambil dari rata-rata. Keputusan bergantung pada biaya: makanan tersisa vs pelanggan yang ditolak.
+\end{itemize}
+
+\section{Quantile dotplot: cukup menghitung}
+
+Distribusi digambar sebagai \textbf{20 titik}, masing-masing bernilai \textbf{5\%} peluang. Pertanyaan peluang berubah jadi pertanyaan menghitung.
+
+\begin{contoh}[Bakso Pak Man, rata-rata 63 porsi]
+\begin{itemize}
+  \item ``Berapa peluang terjual lebih dari 70?'' Hitung titik di kanan 70: ada 6 dari 20, jadi sekitar \textbf{3 hari dalam 10}.
+  \item ``Masak berapa supaya kehabisan paling banyak 1 hari dalam 4?'' 1 dari 4 = 5 dari 20 titik. Sisakan 5 titik di kanan, lalu ambil \textbf{titik ke-15} dari kiri (persentil 75). Hasilnya \textbf{74}, bukan rata-rata 63.
+  \item Kalau masak 63 (rata-rata), ada 9 titik di atasnya. Artinya kehabisan hampir setiap dua hari.
+\end{itemize}
+\end{contoh}
+
+Penelitian yang mendukung: Kay et al. (2016) menemukan estimasi dari 20 titik lebih konsisten daripada dari kurva density. Fernandes et al. (2018), dengan uang sungguhan untuk keputusan naik bus, menemukan dotplot menghasilkan keputusan lebih baik daripada satu angka forecast.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X}
+\toprule
+Interval & ringkas dan familiar, tapi bentuk tersembunyi dan midpoint dianggap jawaban \\
+Quantile dotplot & untuk keputusan berbasis ambang: pembaca tinggal menghitung titik \\
+HOP & animasi, tiap frame satu kemungkinan hasil. Bagus untuk ``apakah A mengalahkan B?'' (Hullman et al. 2015). Tidak bisa dicetak. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Menilai forecast}
+
+\subsection{Satu hari tidak membuktikan apa-apa}
+Interval 90\% memang \emph{sengaja} meleset sekitar 1 hari dalam 10. Soto terjual 151, di atas 18 dari 20 titik. Apakah prediksinya salah? Tidak bisa dinilai dari satu hari. Forecast dinilai dari \textbf{banyak hari}.
+
+\subsection{Reliability diagram}
+\begin{center}
+\begin{tikzpicture}[x=4cm,y=4cm]
+  \draw[abu] (0,0) rectangle (1,1);
+  \draw[abu,dashed] (0,0) -- (1,1);
+  \node[label,below] at (0.5,-0.04) {peluang yang dikatakan model};
+  \node[label,rotate=90,above] at (-0.04,0.5) {yang benar-benar terjadi};
+  \fill[biru] (0.995,0.885) circle (2.5pt);
+  \node[font=\sffamily\scriptsize,anchor=east] at (0.96,0.93) {0,995 $\to$ 0,885 (n=295)};
+  \node[font=\sffamily\scriptsize,merah,align=center] at (0.72,0.25) {di bawah garis\\ = overconfident};
+  \node[font=\sffamily\scriptsize,hijau,align=center] at (0.27,0.75) {di atas garis\\ = underconfident};
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+  \item Titik di garis diagonal berarti model \istilah{calibrated}: kalau bilang 80\%, memang terjadi 80\%.
+  \item Di \textbf{bawah} diagonal berarti \istilah{overconfident}: model terlalu yakin. Banyak neural network modern seperti ini (Guo et al. 2017).
+  \item Selalu baca \textbf{n}. Titik dengan n = 6 atau 12 bisa saja hanya noise. n = 295 tidak.
+  \item Calibrated belum tentu berguna. Model yang selalu menjawab ``83\%'' bisa calibrated tapi tidak memberi informasi apa pun.
+\end{itemize}
+
+\section{Membaca chart model machine learning}
+
+Setiap chart model hanya menjawab satu pertanyaan sempit. Bagian yang \emph{tidak} ditunjukkan sama pentingnya.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+Display & Menunjukkan & \color{merah}Tidak menunjukkan \\
+\midrule
+PCA & spread data di 2 arah variance terbesar & sisanya. Baca label \%: 35\% terlihat berarti 65\% tidak \\
+t-SNE / UMAP & siapa bertetangga dengan siapa & ukuran grup dan jarak antar-grup. Hasilnya berubah kalau perplexity diubah \\
+SHAP & input yang diandalkan model, dan arah dorongannya & sebab di dunia nyata, dan boleh tidaknya input itu dipakai \\
+Accuracy & persen benar secara keseluruhan & lebih baik dari base rate atau tidak, dan performa per grup \\
+Histogram skor & seberapa yakin model & apakah keyakinan itu beralasan (butuh reliability diagram) \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Istilah yang perlu dipahami:
+\begin{itemize}
+  \item \istilah{Base rate}: seberapa sering hasil itu terjadi. Kalau 83,5\% sesi selesai, model yang selalu menjawab ``selesai'' sudah benar 83,5\%.
+  \item \istilah{Recall}: dari semua kasus satu kelas, berapa yang berhasil ditemukan model.
+  \item \istilah{Leakage}: input yang belum diketahui saat model dipakai, atau yang justru akibat dari hasilnya.
+  \item \istilah{SHAP value}: seberapa besar satu input mendorong forecast satu kasus naik atau turun. SHAP menjelaskan \emph{model}, bukan dunia.
+\end{itemize}
+
+\section{Kasus kiosk: boleh dinyalakan?}
+
+Model kiosk memprediksi visitor mana yang akan tersesat.
+\begin{itemize}
+  \item Accuracy \textbf{83,2\%}, padahal base rate \textbf{83,5\%}. Model tidak lebih baik dari selalu menjawab ``selesai''.
+  \item Model hanya menangkap \textbf{12 dari 57} visitor yang tersesat.
+  \item Fitur SHAP teratas adalah \texttt{duration\_s} (lama sesi). Ini \textbf{leakage}, karena lama sesi baru diketahui saat visitor pergi.
+  \item Tanpa fitur itu, model menangkap 10 dari 57. Di grup ``Other'' recall-nya 0 dari 41.
+\end{itemize}
+Keputusan yang benar: \textbf{belum dinyalakan}. Tanyakan dulu apa yang tidak ditunjukkan setiap display, lalu minta recall per grup beserta n-nya.
+
+\begin{jebakan}[Beda slide dan web]
+Confusion matrix di PDF 14b (450 / 5 / 45 / 12) berbeda dengan halaman web (276 / 13 / 45 / 12, total 346). Pakai angka web. Angka 12 dari 57 sama di keduanya.
+\end{jebakan}
+
+\section{Latihan}
+\begin{enumerate}
+  \item Interval 47--164. Apakah 100 nilai yang paling mungkin?\\ {\color{hijau}Tidak bisa ditentukan. Bentuknya tidak terlihat, bisa saja ada dua punuk.}
+  \item Dua pulau t-SNE letaknya berjauhan. Apakah kedua grup itu sangat berbeda?\\ {\color{hijau}Tidak bisa disimpulkan. t-SNE hanya menjaga tetangga dekat, jarak antar-pulau tidak bermakna.}
+  \item Ukuran pulau t-SNE memberi tahu apa?\\ {\color{hijau}Tidak memberi tahu jumlah kasus maupun pentingnya grup. Hitung per grup.}
+  \item Fitur SHAP teratas, apakah itu penyebab?\\ {\color{hijau}Belum tentu. SHAP menjelaskan model. Fitur itu bisa justru akibat dari hasil, atau leakage.}
+  \item Accuracy 83\%. Apakah modelnya bagus?\\ {\color{hijau}Tergantung base rate. Bandingkan dengan menebak kelas terbanyak, lalu baca recall.}
+  \item Model bilang 0,995 tapi yang terjadi 0,885, dengan n = 295. Artinya?\\ {\color{hijau}Di bawah diagonal, jadi overconfident. Karena n besar, ini bukan noise.}
+\end{enumerate}
+\end{document}

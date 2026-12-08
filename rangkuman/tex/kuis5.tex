@@ -1,0 +1,185 @@
+\documentclass[11pt]{article}
+\usepackage{gaya}
+\begin{document}
+\judul{Kuis 5}{Menjelaskan dengan chart}{materi W09 · Who drives the thread?}
+
+\begin{inti}
+Chart untuk \emph{menjelaskan} harus memutuskan ke mana pembaca melihat, karena penulisnya tidak ada di sana. Caranya ada dua: taruh kata tepat di samping bagian yang dijelaskan, dan ubah hanya satu hal per langkah.
+\end{inti}
+
+Isi file ini mengikuti urutan logisnya: (1) apa bedanya mengeksplorasi dan menjelaskan, (2) tugas kata dan gambar, (3) menaruh kata di chart, (4) presentasi lisan, (5) siapa yang memegang kendali, (6) menyusun langkah. Semua 15 soal Kuis 5 ada di bagian akhir.
+
+\section{Mengeksplorasi vs menjelaskan}
+
+Saat kamu \textbf{mengeksplorasi} data, kamu sendiri yang bertanya, jadi matamu bebas ke mana saja. Saat kamu \textbf{menjelaskan}, pembacanya orang lain. Mereka tidak tahu apa yang kamu temukan.
+
+Urutan gambar, kata, dan ide yang lewat di kepala pembaca disebut \istilah{cognitive thread}. Pertanyaannya: siapa yang menyetirnya?
+
+\begin{itemize}
+  \item Eksplorasi: \textbf{pembaca} yang menyetir. Cocok untuk analis.
+  \item Penjelasan: \textbf{penulis} yang menyetir. Ini perlu untuk semua orang lain.
+\end{itemize}
+
+Data, colour, dan interaktivitas tidak harus berubah. Yang berubah hanya siapa yang memegang setir.
+
+\begin{contoh}[Contoh dari kuliah]
+Chart yang hanya punya title diberikan ke kelas. Setiap mahasiswa menulis cerita yang berbeda, karena tidak ada yang menyetir.
+\end{contoh}
+
+\section{Kata dan gambar punya tugas yang berbeda}
+
+Otak memproses kata dan gambar dengan sistem yang berbeda.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries}l X X}
+\toprule
+ & \textbf{Gambar} & \textbf{Kata} \\
+\midrule
+Cara dibaca & sekaligus, sekali lihat (\emph{gist}) & satu per satu, berurutan \\
+Kuat untuk & struktur, pattern, posisi & logika: \emph{only}, \emph{except}, \emph{because}, \emph{not} \\
+Contoh & bar pendek terlihat pendek & ``nilai nasional \emph{bukan} rata-rata bar'' \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Contoh di kuliah: kalimat ``Jane adalah atasan Jim, Jim atasan Joe\ldots'' sulit diikuti sebagai teks, tapi langsung jelas sebagai bagan organisasi. Sebaliknya, logika \texttt{if/else} lebih jelas ditulis sebagai kata. Itu sebabnya flowchart hampir hilang dari buku pemrograman.
+
+Kalau gambar dan kata membawa informasi yang \emph{sama persis}, memakai keduanya tidak otomatis lebih baik. Pilih medium terbaik untuk tiap bagian, lalu hubungkan keduanya. Chart penjelas yang bagus selalu \textbf{gabungan}.
+
+\section{Taruh kata di samping yang dijelaskan}
+
+Kalau teks jauh dari gambar (paragraf di bawah chart, legend di pojok), mata harus bolak-balik. Selama itu, satu bagian harus ditahan di memori. Masalah ini disebut \istilah{split attention}. Working memory hanya muat sekitar \textbf{3 objek} (Ware), jadi bolak-balik ini mahal.
+
+Solusinya: catatan pendek tepat di samping mark, dengan garis tipis ke mark itu. Ini guideline G9.5 dari Ware.
+
+\subsection{Empat slot anotasi}
+Catatan yang baik menjawab empat pertanyaan pembaca. Kalau satu hilang, akibatnya bisa ditebak.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % axis
+  \draw[abu,line width=.6pt] (0,0) -- (7.6,0);
+  \foreach \h [count=\i] in {2.6,2.4,2.9,2.2,2.7,2.5,0.9,2.8}{
+    \pgfmathsetmacro\x{\i*0.9-0.5}
+    \ifnum\i=7
+      \fill[biru] (\x-0.3,0) rectangle (\x+0.3,\h);
+    \else
+      \fill[abumuda] (\x-0.3,0) rectangle (\x+0.3,\h);
+    \fi}
+  \draw[merah,dashed,line width=.8pt] (0,2.0) -- (7.6,2.0);
+  % label
+  \node[kotakbiru,anchor=west] (claim) at (8.3,3.2) {\textbf{CLAIM}\\ Satu provinsi jauh di bawah};
+  \node[kotakbiru,anchor=west] (anchor) at (8.3,1.9) {\textbf{ANCHOR}\\ garis ke bar yang dimaksud};
+  \node[kotakbiru,anchor=west] (num) at (8.3,0.6) {\textbf{NUMBER}\\ 54,91 vs batas 60};
+  \node[kotakmerah,anchor=north west] (lim) at (0,-0.4) {\textbf{LIMIT}\enspace Empat provinsi Papua baru ada sejak 2022};
+  \draw[panah] (anchor.west) -- (6.0,1.0);
+  \draw[panah,merah] (num.west) -- (7.7,2.0);
+\end{tikzpicture}
+\end{center}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+Slot & Menjawab & Kalau hilang \\
+\midrule
+CLAIM & Chart ini bilang apa? & Pembaca membuat cerita sendiri \\
+ANCHOR & Mark yang mana? & Pembaca melihat bar yang salah \\
+NUMBER & Berapa, dibanding apa? & Klaim tidak bisa dicek \\
+LIMIT & Apa yang tidak bisa ditunjukkan? & Pembaca percaya melebihi data \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+LIMIT tidak melemahkan klaim, justru melindunginya. Contoh LIMIT: ``Empat provinsi Papua belum ada sebelum 2022'', yang berarti datanya tidak bisa dibandingkan ke tahun-tahun sebelumnya.
+
+\section{Saat presentasi: bicara dan tunjuk}
+
+Di depan kelas, kamu punya alat yang tidak dimiliki laporan: suara dan tangan.
+
+\begin{itemize}
+  \item \textbf{Bicara, jangan taruh paragraf di slide.} Orang bisa mendengar sambil melihat. Orang tidak bisa membaca sambil melihat, karena keduanya memakai mata.
+  \item \textbf{Tunjuk dulu, baru bicara.} Menunjuk sambil bicara disebut \istilah{deictic gesture}. Highlight muncul \emph{sesaat sebelum} kalimat tentang mark itu dimulai. Kalau terlambat, pendengar sibuk mencari selama kalimat berjalan.
+  \item Menunjuk paling membantu ketika kata-katanya sendiri kurang jelas, misalnya pembicara yang bahasa ibunya bukan Inggris.
+\end{itemize}
+
+\section{Siapa yang memegang kendali?}
+
+Ada dua hal yang bisa dikendalikan: \textbf{urutan} (order) dan \textbf{kecepatan} (pace). Segel \& Heer (2010) menyusunnya sebagai spektrum.
+
+\begin{center}
+\begin{tikzpicture}[node distance=4mm]
+  \node[kotakbiru,text width=3.6cm] (a) {\textbf{Author-driven}\\ penulis: urutan + kecepatan\\[2pt]\color{abu} talk, video};
+  \node[kotakbiru,text width=3.9cm,right=6mm of a] (m) {\textbf{Mixed}\\ penulis: urutan\\ pembaca: kecepatan\\[2pt]\color{abu} scrollytelling, martini glass};
+  \node[kotakbiru,text width=3.6cm,right=6mm of m] (r) {\textbf{Reader-driven}\\ pembaca: semuanya\\[2pt]\color{abu} dashboard, poster};
+  \draw[{Stealth}-{Stealth},line width=.9pt,abu] ([yshift=-6mm]a.south west) -- node[below,label]{menjelaskan \hspace{6cm} mengeksplorasi} ([yshift=-6mm]r.south east);
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item \istilah{Scrollytelling}: chart tetap di layar, teks pendek di-scroll lewat, dan setiap langkah mengubah apa yang disorot. Penulis menentukan urutan, pembaca menentukan kecepatan (dan bisa scroll balik). Bayangkan slide show yang clicker-nya dipegang pembaca.
+  \item \istilah{Martini glass}: awalnya beberapa langkah terpandu (bar gelas yang sempit), lalu pembaca dibebaskan bereksplorasi (mangkuk gelas).
+\end{itemize}
+
+\section{Menyusun langkah: satu perubahan per langkah}
+
+Di antara dua langkah ada ``cut''. Perubahan besar saat cut sering tidak terlihat. Ini disebut \istilah{change blindness}. Kalau langkah 3 mengubah highlight, scale, dan colour sekaligus, pembaca paling banyak menangkap satu perubahan, dan belum tentu yang kamu maksud.
+
+Karena itu, aturannya:
+\begin{enumerate}
+  \item \textbf{Satu perubahan per langkah.} Scale, colour, dan urutan tetap sama (G9.10).
+  \item \textbf{Selalu ada anchor.} Axis dan gridline sama di setiap langkah, dan sorotan lama tetap samar (G9.12).
+  \item \textbf{Overview dulu.} Langkah pertama memperlihatkan seluruh chart. Hochberg: detail lebih mudah dikenali setelah melihat keseluruhan.
+  \item \textbf{Pakai pull cue.} Yang baru dibuat muncul atau menyala, sisanya abu-abu.
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \foreach \p/\t in {0/1 Establish,1/2 + satu hal,2/3 + hal baru,3/4 + klaim \& limit}{
+    \begin{scope}[xshift=\p*3.9cm]
+      \draw[abumuda,rounded corners=2pt] (0,0) rectangle (3.5,2.6);
+      \node[anchor=north west,font=\sffamily\footnotesize\bfseries] at (0.05,2.6) {\t};
+      \draw[abu] (0.2,0.3) -- (3.3,0.3);
+      \foreach \h [count=\i] in {1.5,1.3,1.7,0.5,1.4,1.6}{
+        \pgfmathsetmacro\x{\i*0.5-0.05}
+        \ifnum\i=4
+          \ifnum\p=0 \fill[abumuda!70!abu] (\x-0.17,0.3) rectangle (\x+0.17,0.3+\h);
+          \else\ifnum\p=1 \fill[biru] (\x-0.17,0.3) rectangle (\x+0.17,0.3+\h);
+          \else \fill[biru!40] (\x-0.17,0.3) rectangle (\x+0.17,0.3+\h);\fi\fi
+        \else \fill[abumuda!70!abu] (\x-0.17,0.3) rectangle (\x+0.17,0.3+\h);\fi}
+      \ifnum\p>1 \draw[merah,line width=.8pt] (0.2,1.45) -- (3.3,1.45);\fi
+      \ifnum\p=3 \node[font=\sffamily\tiny,merah,anchor=south] at (1.95,0.85) {jauh di bawah};\fi
+    \end{scope}}
+\end{tikzpicture}
+
+{\small\color{abu} Scale, colour, dan urutan sama di keempat panel. Setiap langkah menambah tepat satu hal.}
+\end{center}
+
+\subsection{Langkah statis atau animasi?}
+Kalau isinya sama, \textbf{langkah statis} lebih dipahami daripada animasi (Mayer dkk. 2005), karena setiap langkah bisa dilihat ulang. Animasi hanya menampilkan tiap momen sekali. Pakai animasi hanya untuk sebab-akibat dan gerakan tubuh, dan potong jadi segmen pendek yang bisa diulang.
+
+\subsection{Pull cue vs push cue}
+\begin{itemize}
+  \item \istilah{Pull cue}: sesuatu yang muncul atau bergerak. Menarik perhatian dalam sekitar \textbf{100 ms}.
+  \item \istilah{Push cue}: simbol yang menyuruh melihat, misalnya panah. Butuh \textbf{200--400 ms} (Jonides 1981).
+\end{itemize}
+
+\begin{jebakan}[Beda slide dan web]
+Slide PDF memakai 3 langkah (Establish $\to$ Zoom $\to$ Anchor). Halaman web memakai 4 langkah (Establish $\to$ satu hal $\to$ hal baru $\to$ klaim \& limit). Kuis mengikuti versi web.
+\end{jebakan}
+
+\section{Ringkas sebelum ujian}
+\begin{itemize}
+  \item Menjelaskan berarti penulis yang menyetir cognitive thread.
+  \item Gambar untuk struktur, kata untuk logika. Hubungkan keduanya.
+  \item Anotasi di samping mark: CLAIM, ANCHOR, NUMBER, LIMIT.
+  \item Presentasi: bicara, jangan paragraf. Tunjuk sebelum bicara.
+  \item Scrollytelling: penulis menentukan urutan, pembaca menentukan kecepatan.
+  \item Satu perubahan per langkah, anchor tetap, overview dulu, statis lebih baik dari animasi, pull cue lebih cepat dari panah.
+\end{itemize}
+
+\newpage
+\section{Soal Kuis 5 dan pembahasan}
+{\small\color{abu} 36 peserta, rata-rata benar 91,5\%. Label merah = di bawah 75\% benar.}
+
+\input{soal/kuis5}
+\end{document}

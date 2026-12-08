@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage{gaya}
+\begin{document}
+\judul{Kuis 9}{Chart buatan AI adalah klaim}{materi W13 · NL2VIS, a generated chart is a claim}
+
+\begin{inti}
+Prompt adalah spec yang belum lengkap. Setiap pilihan yang tidak kamu sebut akan diisi model secara diam-diam. Chart yang ter-render rapi baru membuktikan satu hal: spec-nya \textbf{valid}. Cek berurutan \textbf{Valid $\to$ Legal $\to$ Readable}, perbaiki satu hal, lalu cek ulang semuanya.
+\end{inti}
+
+Urutan file ini: (1) cara kerja NL2VIS, (2) menulis prompt, (3) enam cara chart AI gagal, (4) tiga gate pemeriksaan, (5) memperbaiki, (6) supaya bisa diulang, (7) benchmark. Kuis 9 punya 30 soal dan 11 di antaranya di bawah 65\%. Semuanya ada di akhir.
+
+\section{Cara kerja NL2VIS}
+
+\istilah{NL2VIS} (natural language to visualisation): kamu memberi kalimat dan tabel, model menulis spec, lalu renderer menggambar chart.
+
+\begin{center}
+\begin{tikzpicture}[node distance=7mm]
+  \node[kotak,text width=2.6cm] (in) {Kalimat + tabel};
+  \node[kotak,right=of in,text width=2.2cm] (m) {Model (LLM)};
+  \node[kotakbiru,right=of m,text width=2.8cm] (s) {\textbf{Spec}\\ Vega-Lite JSON};
+  \node[kotak,right=of s,text width=2.2cm] (r) {Renderer};
+  \node[kotak,right=of r,text width=1.6cm] (c) {Chart};
+  \draw[panah] (in) -- (m); \draw[panah] (m) -- (s); \draw[panah] (s) -- (r); \draw[panah] (r) -- (c);
+  \node[label,below=2mm of s,text width=3.4cm] {satu-satunya bagian yang bisa \textbf{dibaca manusia} baris per row};
+  \node[label,below=2mm of c,text width=2.6cm] {render berhasil $=$ hanya \textbf{valid}};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item Model hanya melihat tiga hal: kata-kata permintaan, data yang ditempel, dan hasil training-nya.
+  \item Sistem lama berbasis aturan (misalnya NL4DV) gagal \emph{keras}: ``I did not understand''. Model bahasa gagal \textbf{diam-diam}: prompt yang samar tetap menghasilkan spec yang tampak masuk akal.
+  \item \textbf{Polish is not evidence.} Chart rapi dengan title dan axis bersih belum membuktikan chart-nya benar.
+\end{itemize}
+
+\section{Menulis prompt}
+
+Prompt yang samar meninggalkan sekitar delapan pilihan terbuka: mark, x/y, aggregation, binning, urutan, colour, filter, dan teks. Semua yang tidak kamu sebut diisi \istilah{default}, yaitu pilihan bawaan library atau pattern yang paling sering muncul di data training.
+
+\subsection{Kerangka prompt lima bagian}
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+Bagian & Isinya & Contoh \\
+\midrule
+TASK & apa yang harus \emph{dilakukan} pembaca & ``The viewer must see which stall sells most.'' \\
+DATA & nama column yang \textbf{persis} & \texttt{wait\_min}, bukan ``waiting time'' \\
+MARK & bentuknya & bars, line with points, heatmap \\
+\rowcolor{birumuda} ENCODING & \textbf{x, y, urutan, aggregation, bin, colour, filter} & ``sorted by portions, largest first''; ``mean, not sum'' \\
+STYLE & title, label dan unit, satu accent colour & ``title mentions the canteen'' \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Kenapa begitu:
+\begin{itemize}
+  \item \textbf{TASK lebih kuat dari nama chart.} ``Pembaca harus melihat stall terlaris'' sudah menyiratkan sort dan perbandingan, jadi lebih banyak pilihan yang tertutup daripada sekadar ``make a bar chart''.
+  \item \textbf{Nama column persis} mencegah model mengarang column yang tidak ada.
+  \item \textbf{Habiskan kata di ENCODING.} Batasnya 60 kata, dan default di bagian inilah yang paling mudah membelokkan maksudmu. Axis, urutan, dan aggregation termasuk ENCODING, \emph{bukan} TASK.
+  \item Kata yang menutup pilihan (``sorted'') lebih berguna daripada kata selera (``nice'', ``modern'').
+\end{itemize}
+
+\begin{contoh}[Apa yang tersisa untuk model?]
+Prompt: ``Show wait time per weekday.'' Datanya punya tiga baris per hari. Model harus memilih sendiri: \textbf{mean atau sum}, dan urutan hari. Nama column dan jumlah hari sudah ditentukan oleh data.
+\end{contoh}
+
+\section{Enam cara chart AI gagal}
+
+Semua failure ini menghasilkan chart yang \textbf{tetap ter-render rapi}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily\raggedright\arraybackslash}p{3cm} X X}
+\toprule
+Family & Ciri & Contoh dari kuliah \\
+\midrule
+Hallucinated data & angka di \texttt{data.values} berbeda dari tabel, karena model mengetik ulang tabelnya & Juli 2450 jadi 5400, titik terendah hilang \\
+Hallucinated field & column yang tidak ada, atau channel tambahan yang tidak diminta & \texttt{theta: "share"} padahal CSV hanya punya mode dan students \\
+Misleading default & kolomnya \emph{ada}, tapi pilihan bawaan menyesatkan: sum bukan mean, urut A--Z, axis tidak dari nol & waktu tunggu dijumlah 3 minggu, hari urut alfabet \\
+Task mismatch & chart menjawab pertanyaan lain & 40 skor ujian jadi 40 bar, padahal yang ditanya distribusi \\
+Dropped instruction & perintah eksplisit diabaikan & ``top 10'' diabaikan, 15 mata kuliah tampil semua \\
+Perceptual fault & isinya benar, tapi pembaca tidak bisa mengerjakan task-nya & merah vs hijau murni; scale merah-kuning-hijau untuk okupansi \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Cara membedakan yang sering tertukar:
+\begin{itemize}
+  \item \textbf{Hallucinated field vs misleading default.} Cek dulu: kolomnya ada di tabel? Kalau tidak ada, hallucinated field. Kalau ada tapi diolah dengan cara yang salah, misleading default.
+  \item \textbf{Task mismatch vs dropped instruction.} Ada perintah eksplisit yang diabaikan? Kalau ada, dropped instruction. Kalau chart-nya menjawab pertanyaan lain, task mismatch.
+\end{itemize}
+
+\subsection{Tentang colour (kembali ke W02--03)}
+\begin{itemize}
+  \item \textbf{Kategori:} hue yang berbeda, dengan kontras yang cukup.
+  \item \textbf{Ordered values} (satu arah, misalnya okupansi 0--100\%): scale \istilah{sequential}, satu hue dari terang ke gelap.
+  \item \textbf{Diverging scale} (misalnya merah-kuning-hijau) hanya untuk data yang punya \emph{midpoint bermakna}, seperti untung/rugi di sekitar nol. Kalau dipakai untuk okupansi, scale itu menciptakan midpoint palsu.
+  \item Jangan merah vs hijau sebagai satu-satunya pembeda, karena pembaca colour-blind merah-hijau tidak bisa memisahkannya. Pakai dua colour yang beda terang-gelapnya, misalnya biru dan oranye.
+\end{itemize}
+
+\section{Tiga gate pemeriksaan (VisEval)}
+
+Urutannya wajib. Chart yang tidak valid tidak bisa dinilai legal, dan chart yang tidak legal tidak ada gunanya dibuat readable.
+
+\begin{center}
+\begin{tikzpicture}[node distance=9mm]
+  \node[kotakbiru,text width=3.7cm,minimum height=2.1cm] (v) {\textbf{1 · VALID}\\ spec menghasilkan chart?\\[2pt] \color{abu}\footnotesize dicek oleh renderer};
+  \node[kotakbiru,text width=3.7cm,minimum height=2.1cm,right=of v] (l) {\textbf{2 · LEGAL}\\ cocok dengan permintaan dan tabel?\\[2pt] \color{abu}\footnotesize bandingkan sendiri};
+  \node[kotakbiru,text width=3.7cm,minimum height=2.1cm,right=of l] (r) {\textbf{3 · READABLE}\\ pembaca bisa mengerjakan task?\\[2pt] \color{abu}\footnotesize kriteria W02--03};
+  \draw[panah] (v) -- (l); \draw[panah] (l) -- (r);
+  \node[kotakmerah,below=4mm of v,text width=3.7cm,font=\sffamily\footnotesize] {kurung hilang\\ field tidak ada di data};
+  \node[kotakmerah,below=4mm of l,text width=3.7cm,font=\sffamily\footnotesize] {angka berubah\\ ``top 10'' diabaikan\\ sum bukan mean, urut A--Z};
+  \node[kotakmerah,below=4mm of r,text width=3.7cm,font=\sffamily\footnotesize] {merah vs hijau\\ diverging tanpa midpoint\\ 15 hue, tidak ada yang menonjol};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item \textbf{Field yang tidak ada di data}: menurut kuliah berhenti di VALID, karena chart-nya rusak atau kosong (tergantung library). Legal otomatis ikut gagal.
+  \item \textbf{Chart ter-render, title ada, axis rapi}: yang kamu ketahui \emph{hanya} bahwa spec-nya valid.
+  \item \textbf{``Top 10'' diabaikan}: chart-nya ter-render (valid), tapi tidak sesuai permintaan, jadi gagal di \textbf{Legality}.
+\end{itemize}
+
+{\small\color{abu} Penempatan ``sum bukan mean'' dan ``urut A--Z'' di gate LEGAL adalah kesimpulan dari definisinya. Kuliah tidak menyebutkannya secara eksplisit.}
+
+\section{Memperbaiki: prompt atau model?}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+ & Artinya & Cara memperbaiki \\
+\midrule
+PROMPT failure & kamu \textbf{tidak menyebut} pilihan itu, lalu model memilih sendiri & tambahkan ke prompt \\
+MODEL failure & kamu \textbf{sudah menyebut}, tapi model melakukan hal lain & ubah kalimatnya, taruh di awal, atau cek row spec-nya \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Contoh: prompt meminta sort, tapi hasilnya tidak urut. Itu \textbf{model failure}. Contoh lain: colour merah-hijau muncul padahal kamu tidak menyebut colour sama sekali. Itu \textbf{prompt failure}.
+
+\subsection{Repair loop}
+\begin{center}
+\begin{tikzpicture}[node distance=6mm]
+  \node[kotak] (a) {\textbf{Diagnose}\\ prompt / model};
+  \node[kotak,right=of a] (b) {\textbf{Sebut kriterianya}};
+  \node[kotak,right=of b,text width=3.6cm] (c) {\textbf{Repair sekali}\\ ``Change \_\_ to \_\_, because the viewer must \_\_''};
+  \node[kotakbiru,right=of c,fill=biru,text=white] (d) {\textbf{Verify semua}};
+  \draw[panah] (a) -- (b); \draw[panah] (b) -- (c); \draw[panah] (c) -- (d);
+\end{tikzpicture}
+\end{center}
+
+Kenapa harus cek ulang semuanya? Model tidak mengedit spec, ia \textbf{menulis ulang seluruhnya}. Warnanya mungkin sudah benar, tapi judulnya bisa ikut hilang. Setiap regenerasi adalah chart baru.
+
+``Make it nicer'' bukan repair, karena tidak ada kriterianya. Repair yang baik: ``Use one blue and one orange line, because the viewer must tell the programmes apart and red against green fails for colour-blind viewers.''
+
+\section{Supaya hasilnya bisa diulang}
+
+\begin{itemize}
+  \item \textbf{Kunci format output}: tepat satu spec Vega-Lite v5, data di dalamnya, tanpa teks lain.
+  \item \textbf{Buka chat baru untuk setiap run.} Chat mengingat percakapan sebelumnya. Kalau tadi membahas pie chart, jawaban berikutnya bisa ikut condong ke sana.
+  \item \textbf{Catat nama model dan waktunya}, dan simpan spec mentahnya.
+  \item Jangan menggabungkan sesi-sesi lama, dan jangan terus mengganti prompt tanpa mencatat.
+\end{itemize}
+
+\section{Benchmark yang disebut}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l l X}
+\toprule
+Nama & Tahun & Kenapa penting \\
+\midrule
+nvBench & 2021 & benchmark besar pertama: 25.750 pasangan pertanyaan--chart dari 780 tabel. NL2VIS jadi bisa diukur. \\
+VisEval & 2024 & memperkenalkan tiga gate valid, legal, readable. Best Paper IEEE VIS 2024. \\
+nvBench 2.0 & 2025 & 7.878 pertanyaan \textbf{ambigu}, masing-masing dengan semua chart yang bisa diterima. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\istilah{Ambiguous}: satu pertanyaan punya lebih dari satu chart yang benar. Contoh: ``Compare the gross of these films'' padahal tabelnya punya \texttt{local\_gross} dan \texttt{world\_gross}.
+
+\begin{jebakan}[Infografis dosen yang keliru]
+Infografis 13a menaruh ``filters'' di bagian DATA, padahal di kuliah filter masuk ENCODING. Infografis 13b berjudul ``6 families'' tapi hanya menampilkan 3 kelompok. Ikuti versi kuliah.
+\end{jebakan}
+
+\section{Ringkas sebelum ujian}
+\begin{itemize}
+  \item Spec adalah bagian yang bisa dibaca manusia. Model gagal diam-diam. Rapi bukan bukti.
+  \item Prompt: TASK, DATA (nama column persis), MARK, ENCODING (kata terbanyak), STYLE.
+  \item Enam family: hallucinated data, hallucinated field, misleading default, task mismatch, dropped instruction, perceptual.
+  \item Gate: VALID (ter-render?) $\to$ LEGAL (sesuai permintaan dan tabel?) $\to$ READABLE (bisa dipakai?).
+  \item Prompt failure: tidak kamu sebut. Model failure: sudah disebut, tidak diikuti.
+  \item Repair satu hal, lalu cek ulang semuanya. Chat baru, catat model.
+  \item Diverging scale hanya kalau ada midpoint bermakna. Merah-hijau: ganti dengan biru-oranye.
+\end{itemize}
+
+\newpage
+\section{Soal Kuis 9 dan pembahasan}
+{\small\color{abu} 42 peserta, rata-rata benar 71,0\%. Label merah = di bawah 75\% benar.}
+
+\input{soal/kuis9}
+\end{document}

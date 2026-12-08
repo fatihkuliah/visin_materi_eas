@@ -1,0 +1,2686 @@
+[
+ {
+  "file": "GIGA-IV Quiz 5 W09 Results.xlsx",
+  "title": "GIGA-IV Quiz 5",
+  "played_on": "28 Oct 2026",
+  "players": "36 players",
+  "overall_correct": 0.91481483,
+  "questions": [
+   {
+    "num": 1,
+    "type": "Quiz",
+    "question": "What changes when a visualization moves from exploring data to explaining it?",
+    "options": [
+     "The data becomes larger and must be filtered first",
+     "Colour can be used freely, since nobody compares values",
+     "Who drives the cognitive thread: the author, not the reader",
+     "The chart must become interactive so readers can ask their questions"
+    ],
+    "correct": [
+     "Who drives the cognitive thread: the author, not the reader"
+    ],
+    "pct_correct": "94.44%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 34,
+     "Incorrect": 2
+    },
+    "counts": {
+     "The data becomes larger and must be filtered first": 0,
+     "Colour can be used freely, since nobody compares values": 0,
+     "Who drives the cognitive thread: the author, not the reader": 34,
+     "The chart must become interactive so readers can ask their questions": 2
+    },
+    "combos": {},
+    "robot": [
+     15,
+     24
+    ]
+   },
+   {
+    "num": 2,
+    "type": "Quiz",
+    "question": "A bar chart shows one short bar among 37 long ones. What can the picture alone NOT say?",
+    "options": [
+     "That one bar is shorter than all of the others",
+     "That the short bar sits far away from all of the other bars",
+     "Which of the 38 bars is the longest",
+     "That the national value is not the average of the bars"
+    ],
+    "correct": [
+     "That the national value is not the average of the bars"
+    ],
+    "pct_correct": "83.33%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 5,
+     "Correct": 30,
+     "Missing": 1
+    },
+    "counts": {
+     "That one bar is shorter than all of the others": 0,
+     "That the short bar sits far away from all of the other bars": 2,
+     "Which of the 38 bars is the longest": 3,
+     "That the national value is not the average of the bars": 30
+    },
+    "combos": {},
+    "robot": [
+     16,
+     27
+    ]
+   },
+   {
+    "num": 3,
+    "type": "Quiz",
+    "question": "Pictures and words carry exactly the same information. What did careful studies find?",
+    "options": [
+     "Twice the learning, because two memory systems are used",
+     "No clear gain; choose the best medium for each part and link them",
+     "Words alone always win, because language is richer than any image",
+     "Pictures alone always win, because they are seen in parallel"
+    ],
+    "correct": [
+     "No clear gain; choose the best medium for each part and link them"
+    ],
+    "pct_correct": "97.22%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 35,
+     "Incorrect": 1
+    },
+    "counts": {
+     "Twice the learning, because two memory systems are used": 0,
+     "No clear gain; choose the best medium for each part and link them": 35,
+     "Words alone always win, because language is richer than any image": 0,
+     "Pictures alone always win, because they are seen in parallel": 1
+    },
+    "combos": {},
+    "robot": [
+     10,
+     27
+    ]
+   },
+   {
+    "num": 4,
+    "type": "Quiz",
+    "question": "Why does a note placed beside its bar beat a paragraph under the chart?",
+    "options": [
+     "The eyes need not travel, so less is held in working memory",
+     "Notes beside bars are larger, so they are easier to read",
+     "A paragraph under the chart is read first and then forgotten",
+     "Readers trust short notes more than paragraphs of long text"
+    ],
+    "correct": [
+     "The eyes need not travel, so less is held in working memory"
+    ],
+    "pct_correct": "100.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 36
+    },
+    "counts": {
+     "The eyes need not travel, so less is held in working memory": 36,
+     "Notes beside bars are larger, so they are easier to read": 0,
+     "A paragraph under the chart is read first and then forgotten": 0,
+     "Readers trust short notes more than paragraphs of long text": 0
+    },
+    "combos": {},
+    "robot": [
+     17,
+     25
+    ]
+   },
+   {
+    "num": 5,
+    "type": "Quiz",
+    "question": "A frame says “Only 3 provinces reach Very high”, but readers looked at the wrong bars. Which slot failed?",
+    "options": [
+     "CLAIM",
+     "ANCHOR",
+     "NUMBER",
+     "LIMIT"
+    ],
+    "correct": [
+     "ANCHOR"
+    ],
+    "pct_correct": "94.44%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 34,
+     "Incorrect": 2
+    },
+    "counts": {
+     "CLAIM": 1,
+     "ANCHOR": 34,
+     "NUMBER": 1,
+     "LIMIT": 0
+    },
+    "combos": {},
+    "robot": [
+     15,
+     25
+    ]
+   },
+   {
+    "num": 6,
+    "type": "Quiz",
+    "question": "Which of these notes on a chart is a LIMIT?",
+    "options": [
+     "Papua Pegunungan: 54.91",
+     "Only one province of 38 is in the Low group, below 60",
+     "Four Papua provinces did not exist before 2022",
+     "Papua Pegunungan, with a line to the shortest bar"
+    ],
+    "correct": [
+     "Four Papua provinces did not exist before 2022"
+    ],
+    "pct_correct": "86.11%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 31,
+     "Incorrect": 5
+    },
+    "counts": {
+     "Papua Pegunungan: 54.91": 0,
+     "Only one province of 38 is in the Low group, below 60": 4,
+     "Four Papua provinces did not exist before 2022": 31,
+     "Papua Pegunungan, with a line to the shortest bar": 1
+    },
+    "combos": {},
+    "robot": [
+     19,
+     29
+    ]
+   },
+   {
+    "num": 7,
+    "type": "Quiz",
+    "question": "In a live talk, why speak about a chart instead of putting a paragraph on the slide?",
+    "options": [
+     "People can listen and look at once; they cannot read and look",
+     "Spoken English is easier to understand than written English",
+     "Slides with text are hard to project clearly in large lecture rooms",
+     "Paragraphs on slides are not allowed in academic presentations"
+    ],
+    "correct": [
+     "People can listen and look at once; they cannot read and look"
+    ],
+    "pct_correct": "100.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 36
+    },
+    "counts": {
+     "People can listen and look at once; they cannot read and look": 36,
+     "Spoken English is easier to understand than written English": 0,
+     "Slides with text are hard to project clearly in large lecture rooms": 0,
+     "Paragraphs on slides are not allowed in academic presentations": 0
+    },
+    "combos": {},
+    "robot": [
+     23,
+     26
+    ]
+   },
+   {
+    "num": 8,
+    "type": "Quiz",
+    "question": "When should a presenter highlight the mark they are going to talk about?",
+    "options": [
+     "Just after finishing the sentence about it",
+     "Only at the end, to summarise the whole chart",
+     "Never, because pointing distracts from the words",
+     "Just before they start to speak about that mark"
+    ],
+    "correct": [
+     "Just before they start to speak about that mark"
+    ],
+    "pct_correct": "97.22%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 35,
+     "Incorrect": 1
+    },
+    "counts": {
+     "Just after finishing the sentence about it": 0,
+     "Only at the end, to summarise the whole chart": 0,
+     "Never, because pointing distracts from the words": 1,
+     "Just before they start to speak about that mark": 35
+    },
+    "combos": {},
+    "robot": [
+     22,
+     26
+    ]
+   },
+   {
+    "num": 9,
+    "type": "Quiz",
+    "question": "Combining pointing with speech reduces misunderstandings most for which speakers?",
+    "options": [
+     "Speakers who use a laser pointer",
+     "Speakers whose first language is not English",
+     "Speakers presenting to fewer than ten people",
+     "Speakers who are sitting rather than standing"
+    ],
+    "correct": [
+     "Speakers whose first language is not English"
+    ],
+    "pct_correct": "100.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 36
+    },
+    "counts": {
+     "Speakers who use a laser pointer": 0,
+     "Speakers whose first language is not English": 36,
+     "Speakers presenting to fewer than ten people": 0,
+     "Speakers who are sitting rather than standing": 0
+    },
+    "combos": {},
+    "robot": [
+     8,
+     25
+    ]
+   },
+   {
+    "num": 10,
+    "type": "Quiz",
+    "question": "In scrollytelling, who controls what?",
+    "options": [
+     "The author sets the order; the reader sets the pace",
+     "The reader sets the order; the author sets the pace",
+     "The author sets both order and pace, like a video",
+     "The reader sets both, as in a free exploration dashboard"
+    ],
+    "correct": [
+     "The author sets the order; the reader sets the pace"
+    ],
+    "pct_correct": "94.44%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 34,
+     "Incorrect": 1,
+     "Missing": 1
+    },
+    "counts": {
+     "The author sets the order; the reader sets the pace": 34,
+     "The reader sets the order; the author sets the pace": 1,
+     "The author sets both order and pace, like a video": 0,
+     "The reader sets both, as in a free exploration dashboard": 0
+    },
+    "combos": {},
+    "robot": [
+     15,
+     26
+    ]
+   },
+   {
+    "num": 11,
+    "type": "Quiz",
+    "question": "Step 3 of a scrolly changes the highlight, the scale and the colours at once. What is the risk?",
+    "options": [
+     "The page loads too slowly on phones with older processors",
+     "Readers notice all three changes and feel overloaded",
+     "Readers notice one change at most, maybe not the intended one",
+     "None, as long as every step has at most 15 words of text"
+    ],
+    "correct": [
+     "Readers notice one change at most, maybe not the intended one"
+    ],
+    "pct_correct": "75.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 9,
+     "Correct": 27
+    },
+    "counts": {
+     "The page loads too slowly on phones with older processors": 2,
+     "Readers notice all three changes and feel overloaded": 6,
+     "Readers notice one change at most, maybe not the intended one": 27,
+     "None, as long as every step has at most 15 words of text": 1
+    },
+    "combos": {},
+    "robot": [
+     17,
+     28
+    ]
+   },
+   {
+    "num": 12,
+    "type": "Quiz",
+    "question": "Which redirects a reader's attention fastest?",
+    "options": [
+     "An arrow symbol pointing at the mark",
+     "A sentence telling the reader where to look",
+     "A legend entry naming the mark's colour",
+     "A mark that appears or starts to move"
+    ],
+    "correct": [
+     "A mark that appears or starts to move"
+    ],
+    "pct_correct": "88.89%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 32,
+     "Incorrect": 4
+    },
+    "counts": {
+     "An arrow symbol pointing at the mark": 4,
+     "A sentence telling the reader where to look": 0,
+     "A legend entry naming the mark's colour": 0,
+     "A mark that appears or starts to move": 32
+    },
+    "combos": {},
+    "robot": [
+     13,
+     29
+    ]
+   },
+   {
+    "num": 13,
+    "type": "Quiz",
+    "question": "Hochberg: viewers identified detail better when which came first?",
+    "options": [
+     "A wide overview of the whole scene",
+     "A close-up of the detail itself",
+     "A title slide with the claim in words",
+     "A short animation of the change"
+    ],
+    "correct": [
+     "A wide overview of the whole scene"
+    ],
+    "pct_correct": "86.11%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 31,
+     "Incorrect": 5
+    },
+    "counts": {
+     "A wide overview of the whole scene": 31,
+     "A close-up of the detail itself": 0,
+     "A title slide with the claim in words": 1,
+     "A short animation of the change": 4
+    },
+    "combos": {},
+    "robot": [
+     9,
+     26
+    ]
+   },
+   {
+    "num": 14,
+    "type": "Quiz",
+    "question": "Static frames and an animation carry the same information. Which helped understanding more?",
+    "options": [
+     "The animation, since motion holds attention for longer",
+     "The static frames, since any step can be revisited when needed",
+     "Neither; understanding depends only on the narration",
+     "The animation, since the brain prefers moving images to still ones"
+    ],
+    "correct": [
+     "The static frames, since any step can be revisited when needed"
+    ],
+    "pct_correct": "77.78%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 28,
+     "Incorrect": 8
+    },
+    "counts": {
+     "The animation, since motion holds attention for longer": 0,
+     "The static frames, since any step can be revisited when needed": 28,
+     "Neither; understanding depends only on the narration": 8,
+     "The animation, since the brain prefers moving images to still ones": 0
+    },
+    "combos": {},
+    "robot": [
+     17,
+     27
+    ]
+   },
+   {
+    "num": 15,
+    "type": "Quiz",
+    "question": "Between two scroll steps, which works as an anchor?",
+    "options": [
+     "A new colour scheme for every step",
+     "A fresh title that replaces the old one",
+     "The same axis and gridlines kept in every step",
+     "A zoom that hides the previous highlight"
+    ],
+    "correct": [
+     "The same axis and gridlines kept in every step"
+    ],
+    "pct_correct": "97.22%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 35,
+     "Incorrect": 1
+    },
+    "counts": {
+     "A new colour scheme for every step": 0,
+     "A fresh title that replaces the old one": 1,
+     "The same axis and gridlines kept in every step": 35,
+     "A zoom that hides the previous highlight": 0
+    },
+    "combos": {},
+    "robot": [
+     17,
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "file": "GIGA-IV Quiz 6 W10 Results.xlsx",
+  "title": "GIGA-IV Quiz 6: User Studies & Evaluation Methods Quiz",
+  "played_on": "4 Nov 2026",
+  "players": "42 players",
+  "overall_correct": 0.93968254,
+  "questions": [
+   {
+    "num": 1,
+    "type": "Quiz",
+    "question": "How does a user study differ from an inspection of a display?",
+    "options": [
+     "It is cheaper, so it always finds more problems than experts do",
+     "It watches real people, so it can find failures nobody imagined",
+     "It needs only experts, who predict where visitors will fail later",
+     "It measures algorithm speed instead of how people use the display"
+    ],
+    "correct": [
+     "It watches real people, so it can find failures nobody imagined"
+    ],
+    "pct_correct": "95.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 40,
+     "Incorrect": 2
+    },
+    "counts": {
+     "It is cheaper, so it always finds more problems than experts do": 0,
+     "It watches real people, so it can find failures nobody imagined": 40,
+     "It needs only experts, who predict where visitors will fail later": 2,
+     "It measures algorithm speed instead of how people use the display": 0
+    },
+    "combos": {},
+    "robot": [
+     24,
+     31
+    ]
+   },
+   {
+    "num": 2,
+    "type": "Quiz",
+    "question": "Before a surprising observation counts as a finding, what must you be able to say?",
+    "options": [
+     "Who, how many (x of n), which exact task, and the rule set first",
+     "Which device, which day, which room, and who typed up the notes",
+     "How fast, how happy, how old, and how many questions they asked",
+     "Which tool, which colour, which font, and the participant's grade"
+    ],
+    "correct": [
+     "Who, how many (x of n), which exact task, and the rule set first"
+    ],
+    "pct_correct": "100.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 42
+    },
+    "counts": {
+     "Who, how many (x of n), which exact task, and the rule set first": 42,
+     "Which device, which day, which room, and who typed up the notes": 0,
+     "How fast, how happy, how old, and how many questions they asked": 0,
+     "Which tool, which colour, which font, and the participant's grade": 0
+    },
+    "combos": {},
+    "robot": [
+     23,
+     32
+    ]
+   },
+   {
+    "num": 3,
+    "type": "Quiz",
+    "question": "A kiosk board must get one message across to people passing by. Which scenario asks if it did?",
+    "options": [
+     "UP: can people do a task correctly and fast?",
+     "UE: how do people feel about using it?",
+     "VA: how good is an algorithm's output, without users?",
+     "CTV: does the message get across to an audience?"
+    ],
+    "correct": [
+     "CTV: does the message get across to an audience?"
+    ],
+    "pct_correct": "97.62%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 1,
+     "Correct": 41
+    },
+    "counts": {
+     "UP: can people do a task correctly and fast?": 0,
+     "UE: how do people feel about using it?": 0,
+     "VA: how good is an algorithm's output, without users?": 1,
+     "CTV: does the message get across to an audience?": 41
+    },
+    "combos": {},
+    "robot": [
+     21,
+     36
+    ]
+   },
+   {
+    "num": 4,
+    "type": "Quiz",
+    "question": "Which of Lam et al.'s seven scenarios is not a user study at all?",
+    "options": [
+     "UP, evaluating user performance",
+     "CDA, evaluating collaborative data analysis",
+     "VA, evaluating visualisation algorithms",
+     "UWP, understanding environments and work practices"
+    ],
+    "correct": [
+     "VA, evaluating visualisation algorithms"
+    ],
+    "pct_correct": "97.62%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 41,
+     "Incorrect": 1
+    },
+    "counts": {
+     "UP, evaluating user performance": 0,
+     "CDA, evaluating collaborative data analysis": 1,
+     "VA, evaluating visualisation algorithms": 41,
+     "UWP, understanding environments and work practices": 0
+    },
+    "combos": {},
+    "robot": [
+     21,
+     35
+    ]
+   },
+   {
+    "num": 5,
+    "type": "Quiz",
+    "question": "A group picks its questionnaire before writing its research question. What is the risk?",
+    "options": [
+     "It may answer a question that nobody actually asked",
+     "It will make the participants prefer the newer design",
+     "It forces a controlled comparison with an odd number of people",
+     "It stops them from running a pilot session first"
+    ],
+    "correct": [
+     "It may answer a question that nobody actually asked"
+    ],
+    "pct_correct": "95.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 40,
+     "Incorrect": 2
+    },
+    "counts": {
+     "It may answer a question that nobody actually asked": 40,
+     "It will make the participants prefer the newer design": 0,
+     "It forces a controlled comparison with an odd number of people": 2,
+     "It stops them from running a pilot session first": 0
+    },
+    "combos": {},
+    "robot": [
+     19,
+     33
+    ]
+   },
+   {
+    "num": 6,
+    "type": "Quiz",
+    "question": "In an insight-based study, what do you write down before the first participant?",
+    "options": [
+     "A 1, 0.5 or 0 success rule for each task with a right answer",
+     "Which half of the participants meets which design first",
+     "The Single Ease Question wording for each insight reported",
+     "Coding rules: what counts as one insight, and a correct one"
+    ],
+    "correct": [
+     "Coding rules: what counts as one insight, and a correct one"
+    ],
+    "pct_correct": "95.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 40,
+     "Incorrect": 2
+    },
+    "counts": {
+     "A 1, 0.5 or 0 success rule for each task with a right answer": 0,
+     "Which half of the participants meets which design first": 0,
+     "The Single Ease Question wording for each insight reported": 2,
+     "Coding rules: what counts as one insight, and a correct one": 40
+    },
+    "combos": {},
+    "robot": [
+     13,
+     33
+    ]
+   },
+   {
+    "num": 7,
+    "type": "Quiz",
+    "question": "Which task wording gives away part of the answer to the participant?",
+    "options": [
+     "Your friend says the meeting is in the GIGA lab. Find it.",
+     "Find the room called Lab GIGA, which is on Lantai 3.",
+     "You need the GIGA lab for a meeting. Where is it?",
+     "A guest asks where the GIGA lab is. Show them on the kiosk."
+    ],
+    "correct": [
+     "Find the room called Lab GIGA, which is on Lantai 3."
+    ],
+    "pct_correct": "90.48%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 38,
+     "Incorrect": 4
+    },
+    "counts": {
+     "Your friend says the meeting is in the GIGA lab. Find it.": 3,
+     "Find the room called Lab GIGA, which is on Lantai 3.": 38,
+     "You need the GIGA lab for a meeting. Where is it?": 1,
+     "A guest asks where the GIGA lab is. Show them on the kiosk.": 0
+    },
+    "combos": {},
+    "robot": [
+     14,
+     29
+    ]
+   },
+   {
+    "num": 8,
+    "type": "Quiz",
+    "question": "Every participant tries both gesture schemes. Why do half meet scheme A first and half meet B first?",
+    "options": [
+     "So that each scheme is tried by the same number of regular students",
+     "So that participants cannot work out which scheme the team prefers",
+     "Practice helps whatever comes second, so orders are balanced",
+     "So that the same task set is never reused under both schemes"
+    ],
+    "correct": [
+     "Practice helps whatever comes second, so orders are balanced"
+    ],
+    "pct_correct": "73.81%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 11,
+     "Correct": 31
+    },
+    "counts": {
+     "So that each scheme is tried by the same number of regular students": 5,
+     "So that participants cannot work out which scheme the team prefers": 5,
+     "Practice helps whatever comes second, so orders are balanced": 31,
+     "So that the same task set is never reused under both schemes": 1
+    },
+    "combos": {},
+    "robot": [
+     14,
+     37
+    ]
+   },
+   {
+    "num": 9,
+    "type": "Quiz",
+    "question": "With eight participants, why report the median time rather than the mean?",
+    "options": [
+     "The median is always the fastest time, which is the fairest result",
+     "The mean cannot be calculated when some participants fail the task",
+     "One very slow person pulls the mean but barely moves the median",
+     "Times are subjective, so only a rating scale can be averaged"
+    ],
+    "correct": [
+     "One very slow person pulls the mean but barely moves the median"
+    ],
+    "pct_correct": "97.62%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 41,
+     "Incorrect": 1
+    },
+    "counts": {
+     "The median is always the fastest time, which is the fairest result": 1,
+     "The mean cannot be calculated when some participants fail the task": 0,
+     "One very slow person pulls the mean but barely moves the median": 41,
+     "Times are subjective, so only a rating scale can be averaged": 0
+    },
+    "combos": {},
+    "robot": [
+     6,
+     31
+    ]
+   },
+   {
+    "num": 10,
+    "type": "Quiz",
+    "question": "Which prompt gives the most faithful think-aloud data?",
+    "options": [
+     "Why did you tap that room label just now?",
+     "What are you looking for on the screen now?",
+     "Do you like this design better than the old one?",
+     "How difficult or easy was that task, from 1 to 7?"
+    ],
+    "correct": [
+     "What are you looking for on the screen now?"
+    ],
+    "pct_correct": "88.10%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 37,
+     "Incorrect": 5
+    },
+    "counts": {
+     "Why did you tap that room label just now?": 3,
+     "What are you looking for on the screen now?": 37,
+     "Do you like this design better than the old one?": 0,
+     "How difficult or easy was that task, from 1 to 7?": 2
+    },
+    "combos": {},
+    "robot": [
+     19,
+     34
+    ]
+   },
+   {
+    "num": 11,
+    "type": "Quiz",
+    "question": "A team has four first-time visitors and four regulars. Why report each kind separately?",
+    "options": [
+     "Eight is too few people to report any single figure at all",
+     "Separate tables are required so that the report reaches eight pages",
+     "Regulars always score higher, so their results must be removed",
+     "An average over all eight can hide the people the model protects"
+    ],
+    "correct": [
+     "An average over all eight can hide the people the model protects"
+    ],
+    "pct_correct": "97.62%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 41,
+     "Incorrect": 1
+    },
+    "counts": {
+     "Eight is too few people to report any single figure at all": 0,
+     "Separate tables are required so that the report reaches eight pages": 1,
+     "Regulars always score higher, so their results must be removed": 0,
+     "An average over all eight can hide the people the model protects": 41
+    },
+    "combos": {},
+    "robot": [
+     22,
+     39
+    ]
+   },
+   {
+    "num": 12,
+    "type": "Quiz",
+    "question": "Faulkner (2003) tested the 'five users' claim. What did groups of five find?",
+    "options": [
+     "From about 55 to 99 percent, depending on which five took part",
+     "Always about 85 percent of the known problems, whichever five",
+     "Almost no problems, so at least thirty users are always needed",
+     "The same problems as ten users, but found twice as fast"
+    ],
+    "correct": [
+     "From about 55 to 99 percent, depending on which five took part"
+    ],
+    "pct_correct": "92.86%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 39,
+     "Incorrect": 3
+    },
+    "counts": {
+     "From about 55 to 99 percent, depending on which five took part": 39,
+     "Always about 85 percent of the known problems, whichever five": 2,
+     "Almost no problems, so at least thirty users are always needed": 0,
+     "The same problems as ten users, but found twice as fast": 1
+    },
+    "combos": {},
+    "robot": [
+     21,
+     32
+    ]
+   },
+   {
+    "num": 13,
+    "type": "Quiz",
+    "question": "Why is the commit time of PLAN.md checked?",
+    "options": [
+     "It shows how quickly the group started on the assignment",
+     "It shows the rules were set before any data could bend them",
+     "It decides which group may book the next big-screen slot",
+     "It proves that every participant was over eighteen years old"
+    ],
+    "correct": [
+     "It shows the rules were set before any data could bend them"
+    ],
+    "pct_correct": "97.62%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 41,
+     "Incorrect": 1
+    },
+    "counts": {
+     "It shows how quickly the group started on the assignment": 1,
+     "It shows the rules were set before any data could bend them": 41,
+     "It decides which group may book the next big-screen slot": 0,
+     "It proves that every participant was over eighteen years old": 0
+    },
+    "combos": {},
+    "robot": [
+     25,
+     35
+    ]
+   },
+   {
+    "num": 14,
+    "type": "Quiz",
+    "question": "A friend you brought says 'yes, fine' before you read the consent script. What now?",
+    "options": [
+     "Skip the script, because a friend has already said yes to you",
+     "Record the yes and read the script only if they ask for it",
+     "Ask them to sign a form that records their name and their NRP",
+     "Read the script aloud anyway; consent is the yes that follows"
+    ],
+    "correct": [
+     "Read the script aloud anyway; consent is the yes that follows"
+    ],
+    "pct_correct": "95.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 40,
+     "Incorrect": 2
+    },
+    "counts": {
+     "Skip the script, because a friend has already said yes to you": 0,
+     "Record the yes and read the script only if they ask for it": 1,
+     "Ask them to sign a form that records their name and their NRP": 1,
+     "Read the script aloud anyway; consent is the yes that follows": 40
+    },
+    "combos": {},
+    "robot": [
+     24,
+     35
+    ]
+   },
+   {
+    "num": 15,
+    "type": "Quiz",
+    "question": "Which test checks whether people can spot misleading charts, such as truncated axes?",
+    "options": [
+     "VLAT, the 53-item test of reading twelve common kinds of chart",
+     "Mini-VLAT, the 12-item short form of the literacy test",
+     "CALVI, the test of critical thinking about misleading charts",
+     "SEQ, a one-question rating of how easy a task felt"
+    ],
+    "correct": [
+     "CALVI, the test of critical thinking about misleading charts"
+    ],
+    "pct_correct": "95.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 40,
+     "Incorrect": 2
+    },
+    "counts": {
+     "VLAT, the 53-item test of reading twelve common kinds of chart": 2,
+     "Mini-VLAT, the 12-item short form of the literacy test": 0,
+     "CALVI, the test of critical thinking about misleading charts": 40,
+     "SEQ, a one-question rating of how easy a task felt": 0
+    },
+    "combos": {},
+    "robot": [
+     18,
+     33
+    ]
+   }
+  ]
+ },
+ {
+  "file": "GIGA-IV Quiz 7 W12 Results.xlsx",
+  "title": "GIGA-IV Quiz 7 (Week 12)",
+  "played_on": "18 Nov 2026",
+  "players": "35 players",
+  "overall_correct": 0.6647619,
+  "questions": [
+   {
+    "num": 1,
+    "type": "Quiz",
+    "question": "A chart image has no text alternative. What does a screen reader usually announce?",
+    "options": [
+     "\"Image\", or the file name, with no data at all",
+     "The chart title and both axis labels read aloud",
+     "A short summary that the browser writes itself",
+     "Every data value in the chart, from left to right"
+    ],
+    "correct": [
+     "\"Image\", or the file name, with no data at all"
+    ],
+    "pct_correct": "74.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 8,
+     "Correct": 26,
+     "Missing": 1
+    },
+    "counts": {
+     "\"Image\", or the file name, with no data at all": 26,
+     "The chart title and both axis labels read aloud": 6,
+     "A short summary that the browser writes itself": 2,
+     "Every data value in the chart, from left to right": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 2,
+    "type": "Quiz",
+    "question": "\"The highest value is 82.6, in Japan.\" Which level of chart description is this?",
+    "options": [
+     "Level 1, construction",
+     "Level 2, statistics",
+     "Level 3, patterns",
+     "Level 4, context"
+    ],
+    "correct": [
+     "Level 2, statistics"
+    ],
+    "pct_correct": "88.57%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 31,
+     "Incorrect": 3,
+     "Missing": 1
+    },
+    "counts": {
+     "Level 1, construction": 1,
+     "Level 2, statistics": 31,
+     "Level 3, patterns": 0,
+     "Level 4, context": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 3,
+    "type": "Quiz",
+    "question": "You must cut one sentence from a description for blind readers. Which one goes?",
+    "options": [
+     "Highest loans are in week 7, at about 900",
+     "Loans rise to mid semester, then fall, with one dip",
+     "So the library should add staff in the middle weeks",
+     "A line chart of weekly loans, weeks across the bottom"
+    ],
+    "correct": [
+     "So the library should add staff in the middle weeks"
+    ],
+    "pct_correct": "57.14%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 14,
+     "Correct": 20,
+     "Missing": 1
+    },
+    "counts": {
+     "Highest loans are in week 7, at about 900": 5,
+     "Loans rise to mid semester, then fall, with one dip": 4,
+     "So the library should add staff in the middle weeks": 20,
+     "A line chart of weekly loans, weeks across the bottom": 5
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 4,
+    "type": "Quiz",
+    "question": "A reader presses a key to move from a chart summary down to its axes. Which design dimension is this?",
+    "options": [
+     "Description, what the screen reader says at each place",
+     "Structure, how the information is organised as a tree",
+     "Sonification, turning values into pitch",
+     "Navigation, how the reader moves between places"
+    ],
+    "correct": [
+     "Navigation, how the reader moves between places"
+    ],
+    "pct_correct": "54.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 12,
+     "Correct": 19,
+     "Missing": 4
+    },
+    "counts": {
+     "Description, what the screen reader says at each place": 3,
+     "Structure, how the information is organised as a tree": 8,
+     "Sonification, turning values into pitch": 1,
+     "Navigation, how the reader moves between places": 19
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 5,
+    "type": "Quiz",
+    "question": "A sonified line chart rises, then one note jumps far above the rest. What does the listener learn?",
+    "options": [
+     "The exact value of that note, to one decimal place",
+     "The trend is rising, and one value is an outlier",
+     "The unit and scale printed on the y-axis",
+     "Which year each of the notes belongs to"
+    ],
+    "correct": [
+     "The trend is rising, and one value is an outlier"
+    ],
+    "pct_correct": "71.43%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 9,
+     "Correct": 25,
+     "Missing": 1
+    },
+    "counts": {
+     "The exact value of that note, to one decimal place": 1,
+     "The trend is rising, and one value is an outlier": 25,
+     "The unit and scale printed on the y-axis": 5,
+     "Which year each of the notes belongs to": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 6,
+    "type": "Quiz",
+    "question": "A button shows \"Lantai 2\" but its accessible name is \"btn-floor-2\". Which criterion fails?",
+    "options": [
+     "SC 1.4.3 Contrast (Minimum)",
+     "SC 2.2.2 Pause, Stop, Hide",
+     "SC 2.5.3 Label in Name",
+     "SC 1.4.1 Use of Colour"
+    ],
+    "correct": [
+     "SC 2.5.3 Label in Name"
+    ],
+    "pct_correct": "88.57%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 3,
+     "Correct": 31,
+     "Missing": 1
+    },
+    "counts": {
+     "SC 1.4.3 Contrast (Minimum)": 0,
+     "SC 2.2.2 Pause, Stop, Hide": 2,
+     "SC 2.5.3 Label in Name": 31,
+     "SC 1.4.1 Use of Colour": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 7,
+    "type": "Quiz",
+    "question": "Why can a public kiosk not rely on features that visitors must learn beforehand?",
+    "options": [
+     "Screen readers cannot learn any new keys after they start",
+     "WCAG does not allow any on-screen hints on a public kiosk",
+     "Kiosks cannot play sound for any visitor who needs it",
+     "Most visitors use it once, so it must teach in place"
+    ],
+    "correct": [
+     "Most visitors use it once, so it must teach in place"
+    ],
+    "pct_correct": "77.14%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 27,
+     "Incorrect": 7,
+     "Missing": 1
+    },
+    "counts": {
+     "Screen readers cannot learn any new keys after they start": 5,
+     "WCAG does not allow any on-screen hints on a public kiosk": 1,
+     "Kiosks cannot play sound for any visitor who needs it": 1,
+     "Most visitors use it once, so it must teach in place": 27
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 8,
+    "type": "Quiz",
+    "question": "Why are data values usually mapped to pitch on a logarithmic scale?",
+    "options": [
+     "Laptop speakers distort the lowest notes",
+     "Pitch is heard as ratios, not equal steps",
+     "It lets listeners hear exact decimal values",
+     "WCAG 1.1.1 asks for it in every sound"
+    ],
+    "correct": [
+     "Pitch is heard as ratios, not equal steps"
+    ],
+    "pct_correct": "77.14%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 27,
+     "Incorrect": 7,
+     "Missing": 1
+    },
+    "counts": {
+     "Laptop speakers distort the lowest notes": 1,
+     "Pitch is heard as ratios, not equal steps": 27,
+     "It lets listeners hear exact decimal values": 5,
+     "WCAG 1.1.1 asks for it in every sound": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 9,
+    "type": "Quiz",
+    "question": "Alt text says \"Bar chart showing data.\" Which rewrite helps a blind reader most?",
+    "options": [
+     "Loans by week: peak 900 in week 7, low 150 in week 1, one dip",
+     "A tall, colourful bar chart with a legend and a grey title bar",
+     "Bar chart of loans by week; it proves the library needs more staff",
+     "Figure 3: see the report for the chart of loans by week"
+    ],
+    "correct": [
+     "Loans by week: peak 900 in week 7, low 150 in week 1, one dip"
+    ],
+    "pct_correct": "57.14%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 14,
+     "Correct": 20,
+     "Missing": 1
+    },
+    "counts": {
+     "Loans by week: peak 900 in week 7, low 150 in week 1, one dip": 20,
+     "A tall, colourful bar chart with a legend and a grey title bar": 4,
+     "Bar chart of loans by week; it proves the library needs more staff": 8,
+     "Figure 3: see the report for the chart of loans by week": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 10,
+    "type": "Quiz",
+    "question": "One screen says \"Kembali\" and another says \"Mundur\" for the same action. Which WCAG idea fails?",
+    "options": [
+     "Non-text content: every image needs a text alternative",
+     "Language of page: each passage declares its language",
+     "Consistent identification: same function, same name",
+     "Label in name: the visible text is in the accessible name"
+    ],
+    "correct": [
+     "Consistent identification: same function, same name"
+    ],
+    "pct_correct": "91.43%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 32,
+     "Incorrect": 1,
+     "Missing": 2
+    },
+    "counts": {
+     "Non-text content: every image needs a text alternative": 0,
+     "Language of page: each passage declares its language": 1,
+     "Consistent identification: same function, same name": 32,
+     "Label in name: the visible text is in the accessible name": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 11,
+    "type": "Quiz",
+    "question": "Which label for a kiosk button follows the four plain-wording checks best?",
+    "options": [
+     "Go",
+     "Room locator service, version two",
+     "More information and options",
+     "Show my room on the map"
+    ],
+    "correct": [
+     "Show my room on the map"
+    ],
+    "pct_correct": "31.43%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 23,
+     "Correct": 11,
+     "Missing": 1
+    },
+    "counts": {
+     "Go": 1,
+     "Room locator service, version two": 5,
+     "More information and options": 17,
+     "Show my room on the map": 11
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 12,
+    "type": "Quiz",
+    "question": "A sonified chart starts with two short tones, one low and one high. What are they for?",
+    "options": [
+     "They act like the bottom and top of the y-axis",
+     "They tell the listener which language to expect",
+     "They show where each new data series begins",
+     "They test that the speakers are loud enough"
+    ],
+    "correct": [
+     "They act like the bottom and top of the y-axis"
+    ],
+    "pct_correct": "54.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 19,
+     "Incorrect": 15,
+     "Missing": 1
+    },
+    "counts": {
+     "They act like the bottom and top of the y-axis": 19,
+     "They tell the listener which language to expect": 4,
+     "They show where each new data series begins": 8,
+     "They test that the speakers are loud enough": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 13,
+    "type": "Quiz",
+    "question": "Why is a 120 row data table a weak description of a rising trend?",
+    "options": [
+     "Screen readers cannot read the cells of a table aloud at all",
+     "The listener must hold the values and work out the trend",
+     "WCAG 1.1.1 forbids using any table as a description",
+     "A table always hides the highest and lowest values"
+    ],
+    "correct": [
+     "The listener must hold the values and work out the trend"
+    ],
+    "pct_correct": "54.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 14,
+     "Correct": 19,
+     "Missing": 2
+    },
+    "counts": {
+     "Screen readers cannot read the cells of a table aloud at all": 5,
+     "The listener must hold the values and work out the trend": 19,
+     "WCAG 1.1.1 forbids using any table as a description": 6,
+     "A table always hides the highest and lowest values": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 14,
+    "type": "Quiz",
+    "question": "A description holds only Level 1 and Level 4. What do blind readers still lack?",
+    "options": [
+     "The chart title, which they never hear read",
+     "More of the author's own conclusions",
+     "Statistics and trends, Levels 2 and 3",
+     "The colour of each bar and the font used"
+    ],
+    "correct": [
+     "Statistics and trends, Levels 2 and 3"
+    ],
+    "pct_correct": "60.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 21,
+     "Incorrect": 12,
+     "Missing": 2
+    },
+    "counts": {
+     "The chart title, which they never hear read": 2,
+     "More of the author's own conclusions": 6,
+     "Statistics and trends, Levels 2 and 3": 21,
+     "The colour of each bar and the font used": 4
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 15,
+    "type": "Quiz",
+    "question": "An English label sits on an Indonesian page with no language declared. What happens?",
+    "options": [
+     "The screen reader skips the label as foreign text",
+     "The screen reader translates it into Indonesian first",
+     "The label is read in perfect English",
+     "It is read with Indonesian pronunciation"
+    ],
+    "correct": [
+     "It is read with Indonesian pronunciation"
+    ],
+    "pct_correct": "60.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 21,
+     "Incorrect": 13,
+     "Missing": 1
+    },
+    "counts": {
+     "The screen reader skips the label as foreign text": 9,
+     "The screen reader translates it into Indonesian first": 4,
+     "The label is read in perfect English": 0,
+     "It is read with Indonesian pronunciation": 21
+    },
+    "combos": {},
+    "robot": null
+   }
+  ]
+ },
+ {
+  "file": "GIGA-IV Quiz 8 W12 Results.xlsx",
+  "title": "GIGA-IV Quiz 8 (Week 12)",
+  "played_on": "18 Nov 2026",
+  "players": "34 players",
+  "overall_correct": 0.66862744,
+  "questions": [
+   {
+    "num": 1,
+    "type": "Quiz",
+    "question": "A spec colours points by \"cluster\" (1, 2, 3) typed quantitative. What does the legend show?",
+    "options": [
+     "Three separate hues, one for each cluster",
+     "An error, because 1, 2 and 3 are numbers",
+     "A smooth gradient, so clusters look ordered",
+     "No legend, because colour needs a nominal field"
+    ],
+    "correct": [
+     "A smooth gradient, so clusters look ordered"
+    ],
+    "pct_correct": "44.12%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 19,
+     "Correct": 15
+    },
+    "counts": {
+     "Three separate hues, one for each cluster": 14,
+     "An error, because 1, 2 and 3 are numbers": 4,
+     "A smooth gradient, so clusters look ordered": 15,
+     "No legend, because colour needs a nominal field": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 2,
+    "type": "Quiz",
+    "question": "x is month names typed nominal with no sort given. How do the months run along the axis?",
+    "options": [
+     "Alphabetical, so April comes before January",
+     "In calendar order, from January to December",
+     "Random, and different each time the page loads",
+     "Longest name first, then the shorter ones"
+    ],
+    "correct": [
+     "Alphabetical, so April comes before January"
+    ],
+    "pct_correct": "38.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 21,
+     "Correct": 13
+    },
+    "counts": {
+     "Alphabetical, so April comes before January": 13,
+     "In calendar order, from January to December": 15,
+     "Random, and different each time the page loads": 6,
+     "Longest name first, then the shorter ones": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 3,
+    "type": "Quiz",
+    "question": "y is the mean of sales per group. Group C has the most rows but not the tallest bar. Why?",
+    "options": [
+     "The y scale ignores groups that have many rows",
+     "Rows of group C were dropped as duplicates",
+     "The x axis sorted group C into the last place",
+     "A mean is the average per row, not the total"
+    ],
+    "correct": [
+     "A mean is the average per row, not the total"
+    ],
+    "pct_correct": "85.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 29,
+     "Incorrect": 5
+    },
+    "counts": {
+     "The y scale ignores groups that have many rows": 2,
+     "Rows of group C were dropped as duplicates": 1,
+     "The x axis sorted group C into the last place": 2,
+     "A mean is the average per row, not the total": 29
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 4,
+    "type": "Quiz",
+    "question": "The kiosk browser is old and cannot be updated. What should make you doubt a WebGPU only stack?",
+    "options": [
+     "WebGPU only works for flat charts, never for maps or 3D scenes",
+     "Support depends on browser and device, so check them first",
+     "WebGPU was removed from every major browser earlier this year",
+     "WebGPU needs a paid licence for every kiosk that runs it"
+    ],
+    "correct": [
+     "Support depends on browser and device, so check them first"
+    ],
+    "pct_correct": "64.71%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 12,
+     "Correct": 22
+    },
+    "counts": {
+     "WebGPU only works for flat charts, never for maps or 3D scenes": 6,
+     "Support depends on browser and device, so check them first": 22,
+     "WebGPU was removed from every major browser earlier this year": 2,
+     "WebGPU needs a paid licence for every kiosk that runs it": 4
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 5,
+    "type": "Quiz",
+    "question": "A stacked bar uses stack \"normalize\". Users grew from 100 to 900. What can the reader not see?",
+    "options": [
+     "Which group holds the biggest share of the users",
+     "The share of each group inside every bar",
+     "That the total of users grew nine times",
+     "The order of the groups from bottom to top"
+    ],
+    "correct": [
+     "That the total of users grew nine times"
+    ],
+    "pct_correct": "38.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 18,
+     "Correct": 13,
+     "Missing": 3
+    },
+    "counts": {
+     "Which group holds the biggest share of the users": 8,
+     "The share of each group inside every bar": 7,
+     "That the total of users grew nine times": 13,
+     "The order of the groups from bottom to top": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 6,
+    "type": "Quiz",
+    "question": "A heatmap shows an ordered quantity in the rainbow scheme. Which Week 2 and 3 idea does it break?",
+    "options": [
+     "Hue steps do not read as an ordered change in lightness",
+     "Colour must never be used to carry a quantity on any heatmap",
+     "A good colour scale needs at least ten clearly separate hues",
+     "Warm colours must always be used for the larger values"
+    ],
+    "correct": [
+     "Hue steps do not read as an ordered change in lightness"
+    ],
+    "pct_correct": "61.76%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 21,
+     "Incorrect": 12,
+     "Missing": 1
+    },
+    "counts": {
+     "Hue steps do not read as an ordered change in lightness": 21,
+     "Colour must never be used to carry a quantity on any heatmap": 8,
+     "A good colour scale needs at least ten clearly separate hues": 4,
+     "Warm colours must always be used for the larger values": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 7,
+    "type": "Quiz",
+    "question": "Bars use a log y scale. Bar B looks twice as long as bar A. What follows?",
+    "options": [
+     "B is exactly twice A, as with any bar chart",
+     "B is about half of A, because logs reverse order",
+     "Nothing can be said, because log scales hide all data",
+     "B is not twice A, since length is not proportional"
+    ],
+    "correct": [
+     "B is not twice A, since length is not proportional"
+    ],
+    "pct_correct": "44.12%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 18,
+     "Correct": 15,
+     "Missing": 1
+    },
+    "counts": {
+     "B is exactly twice A, as with any bar chart": 6,
+     "B is about half of A, because logs reverse order": 5,
+     "Nothing can be said, because log scales hide all data": 7,
+     "B is not twice A, since length is not proportional": 15
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 8,
+    "type": "Quiz",
+    "question": "A team says \"We choose D3 because it is powerful.\" What is missing from a defensible choice?",
+    "options": [
+     "A longer list of every feature and chart type that D3 offers",
+     "Data size, task and platform, a rejected option, a limit",
+     "A screenshot of the finished chart and the version of D3 used",
+     "A vote of everyone in the class on which tool looks best"
+    ],
+    "correct": [
+     "Data size, task and platform, a rejected option, a limit"
+    ],
+    "pct_correct": "67.65%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 11,
+     "Correct": 23
+    },
+    "counts": {
+     "A longer list of every feature and chart type that D3 offers": 10,
+     "Data size, task and platform, a rejected option, a limit": 23,
+     "A screenshot of the finished chart and the version of D3 used": 1,
+     "A vote of everyone in the class on which tool looks best": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 9,
+    "type": "Quiz",
+    "question": "A team needs a hand drawn floor plan whose shapes no chart grammar has. Which tool fits best?",
+    "options": [
+     "Vega-Lite, a declarative grammar for standard charts",
+     "Altair, which writes Vega-Lite from Python",
+     "D3, because it draws every shape you tell it to",
+     "Observable Plot, for quick exploratory charts of tables"
+    ],
+    "correct": [
+     "D3, because it draws every shape you tell it to"
+    ],
+    "pct_correct": "67.65%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 10,
+     "Correct": 23,
+     "Missing": 1
+    },
+    "counts": {
+     "Vega-Lite, a declarative grammar for standard charts": 4,
+     "Altair, which writes Vega-Lite from Python": 3,
+     "D3, because it draws every shape you tell it to": 23,
+     "Observable Plot, for quick exploratory charts of tables": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 10,
+    "type": "Quiz",
+    "question": "A team must zoom and filter 2,000,000 GPS points live in the browser. Which stack fits?",
+    "options": [
+     "A GPU library such as Deck.gl, which draws on the graphics card",
+     "Altair with its default settings, sending all rows to the browser",
+     "Vega-Lite drawing one separate SVG circle for every single point",
+     "A data table with two million rows that the viewer scrolls"
+    ],
+    "correct": [
+     "A GPU library such as Deck.gl, which draws on the graphics card"
+    ],
+    "pct_correct": "88.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 30,
+     "Incorrect": 4
+    },
+    "counts": {
+     "A GPU library such as Deck.gl, which draws on the graphics card": 30,
+     "Altair with its default settings, sending all rows to the browser": 0,
+     "Vega-Lite drawing one separate SVG circle for every single point": 3,
+     "A data table with two million rows that the viewer scrolls": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 11,
+    "type": "Quiz",
+    "question": "Altair raises MaxRowsError on a 40,000 row DataFrame. Which fix keeps the chart working?",
+    "options": [
+     "Type every field as nominal so that the rows are ignored",
+     "Switch the mark to point, which has no limit on rows",
+     "Hide the error message in the browser console panel",
+     "Aggregate or sample the rows first, or use VegaFusion"
+    ],
+    "correct": [
+     "Aggregate or sample the rows first, or use VegaFusion"
+    ],
+    "pct_correct": "91.18%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 31,
+     "Incorrect": 3
+    },
+    "counts": {
+     "Type every field as nominal so that the rows are ignored": 1,
+     "Switch the mark to point, which has no limit on rows": 2,
+     "Hide the error message in the browser console panel": 0,
+     "Aggregate or sample the rows first, or use VegaFusion": 31
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 12,
+    "type": "Quiz",
+    "question": "Two million taxi trips, and the question is where pick ups are densest. Best first step?",
+    "options": [
+     "Draw all two million trips as separate SVG circles",
+     "Count trips in each map cell, then draw the cells",
+     "Keep only the first fifty rows and hope they are typical",
+     "Switch to a pie chart of trips for each hour"
+    ],
+    "correct": [
+     "Count trips in each map cell, then draw the cells"
+    ],
+    "pct_correct": "73.53%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 9,
+     "Correct": 25
+    },
+    "counts": {
+     "Draw all two million trips as separate SVG circles": 3,
+     "Count trips in each map cell, then draw the cells": 25,
+     "Keep only the first fifty rows and hope they are typical": 2,
+     "Switch to a pie chart of trips for each hour": 4
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 13,
+    "type": "Quiz",
+    "question": "A repository has data, code and a README, yet a colleague gets a different chart. What is likely missing?",
+    "options": [
+     "A logo and a longer title for the project page",
+     "A second copy of the data file",
+     "The versions of the libraries that were used",
+     "More comments written above every line of the code"
+    ],
+    "correct": [
+     "The versions of the libraries that were used"
+    ],
+    "pct_correct": "85.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 29,
+     "Incorrect": 5
+    },
+    "counts": {
+     "A logo and a longer title for the project page": 0,
+     "A second copy of the data file": 3,
+     "The versions of the libraries that were used": 29,
+     "More comments written above every line of the code": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 14,
+    "type": "Quiz",
+    "question": "A notebook shows a chart, but a fresh run from top to bottom gives an error. Which test finds the cause?",
+    "options": [
+     "Restart the kernel and run every cell in order",
+     "Zoom the browser out and reload the chart image",
+     "Run only the last cell twice in a row",
+     "Add more markdown cells above the chart"
+    ],
+    "correct": [
+     "Restart the kernel and run every cell in order"
+    ],
+    "pct_correct": "88.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 30,
+     "Incorrect": 4
+    },
+    "counts": {
+     "Restart the kernel and run every cell in order": 30,
+     "Zoom the browser out and reload the chart image": 1,
+     "Run only the last cell twice in a row": 3,
+     "Add more markdown cells above the chart": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 15,
+    "type": "Quiz",
+    "question": "A one page printed report has 40 rows and four totals to compare. Which stack fits?",
+    "options": [
+     "D3, because it is the most powerful tool for every chart",
+     "A declarative library: no custom shape and no GPU needed",
+     "A GPU library, to be safe in case the data grows",
+     "Any tool at all, because the stack never matters with 40 rows"
+    ],
+    "correct": [
+     "A declarative library: no custom shape and no GPU needed"
+    ],
+    "pct_correct": "64.71%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 22,
+     "Incorrect": 12
+    },
+    "counts": {
+     "D3, because it is the most powerful tool for every chart": 4,
+     "A declarative library: no custom shape and no GPU needed": 22,
+     "A GPU library, to be safe in case the data grows": 2,
+     "Any tool at all, because the stack never matters with 40 rows": 6
+    },
+    "combos": {},
+    "robot": null
+   }
+  ]
+ },
+ {
+  "file": "GIGA-IV Quiz 9 W13 Results.xlsx",
+  "title": "GIGA-IV-Quiz 9: NL2Viz",
+  "played_on": "25 Nov 2026",
+  "players": "42 players",
+  "overall_correct": 0.71031743,
+  "questions": [
+   {
+    "num": 1,
+    "type": "Quiz",
+    "question": "Which component of the NL2VIS pipeline can a human inspect and verify directly?",
+    "options": [
+     "The visualization spec",
+     "The hidden tokens",
+     "The graphics renderer",
+     "The raw weights"
+    ],
+    "correct": [
+     "The visualization spec"
+    ],
+    "pct_correct": "90.48%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 38,
+     "Incorrect": 4
+    },
+    "counts": {
+     "The visualization spec": 38,
+     "The hidden tokens": 0,
+     "The graphics renderer": 4,
+     "The raw weights": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 2,
+    "type": "True or False",
+    "question": "Language models fail quietly on vague prompts by returning a plausible visual specification.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "correct": [
+     "True"
+    ],
+    "pct_correct": "92.86%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 39,
+     "Incorrect": 3
+    },
+    "counts": {
+     "True": 39,
+     "False": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 3,
+    "type": "Quiz",
+    "question": "Why does stating the viewer task improve the generated chart over naming marks?",
+    "options": [
+     "It formats data tables",
+     "It reduces token count",
+     "It speeds up rendering",
+     "It implies necessary sorting"
+    ],
+    "correct": [
+     "It implies necessary sorting"
+    ],
+    "pct_correct": "78.57%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 33,
+     "Incorrect": 8,
+     "Missing": 1
+    },
+    "counts": {
+     "It formats data tables": 6,
+     "It reduces token count": 1,
+     "It speeds up rendering": 1,
+     "It implies necessary sorting": 33
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 4,
+    "type": "Quiz",
+    "question": "Why should you write wait_min instead of waiting time inside your prompt text?",
+    "options": [
+     "Prevents hallucinating missing columns",
+     "Makes the text shorter",
+     "Improves color palette selection",
+     "Guarantees faster server response"
+    ],
+    "correct": [
+     "Prevents hallucinating missing columns"
+    ],
+    "pct_correct": "80.95%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 34,
+     "Incorrect": 6,
+     "Missing": 2
+    },
+    "counts": {
+     "Prevents hallucinating missing columns": 34,
+     "Makes the text shorter": 4,
+     "Improves color palette selection": 1,
+     "Guarantees faster server response": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 5,
+    "type": "Quiz",
+    "question": "What specific challenge inspired researchers to create the newer nvBench two point zero benchmark?",
+    "options": [
+     "Slow graphics rendering speeds",
+     "Corrupted tabular database files",
+     "Missing open source fonts",
+     "Ambiguous natural language queries"
+    ],
+    "correct": [
+     "Ambiguous natural language queries"
+    ],
+    "pct_correct": "85.71%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 36,
+     "Missing": 3,
+     "Incorrect": 3
+    },
+    "counts": {
+     "Slow graphics rendering speeds": 0,
+     "Corrupted tabular database files": 3,
+     "Missing open source fonts": 0,
+     "Ambiguous natural language queries": 36
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 6,
+    "type": "Multiple-select Quiz",
+    "question": "Which two habits ensure reproducible results when generating visualization specifications with chat assistants?",
+    "options": [
+     "Record the model name",
+     "Use vague aesthetic terms",
+     "Start a new chat",
+     "Combine multiple previous sessions"
+    ],
+    "correct": [
+     "Record the model name",
+     "Start a new chat"
+    ],
+    "pct_correct": "35.71%",
+    "duration": "20 seconds",
+    "status": {
+     "Incorrect": 27,
+     "Correct": 15
+    },
+    "counts": {
+     "Record the model name": 31,
+     "Use vague aesthetic terms": 4,
+     "Start a new chat": 22,
+     "Combine multiple previous sessions": 25
+    },
+    "combos": {
+     "Record the model name + Start a new chat": 15,
+     "Combine multiple previous sessions + Record the model name": 13,
+     "Combine multiple previous sessions + Start a new chat": 6,
+     "Combine multiple previous sessions + Use vague aesthetic terms": 3,
+     "Combine multiple previous sessions": 2,
+     "Record the model name + Use vague aesthetic terms": 1,
+     "Combine multiple previous sessions + Record the model name + Start a new chat": 1,
+     "Record the model name": 1
+    },
+    "robot": null
+   },
+   {
+    "num": 7,
+    "type": "Quiz",
+    "question": "Why should you spend most of your limited prompt words describing encoding choices?",
+    "options": [
+     "Defaults easily distort intent",
+     "Renderers reject short prompts",
+     "Models cannot understand style",
+     "Vega-Lite forbids column names"
+    ],
+    "correct": [
+     "Defaults easily distort intent"
+    ],
+    "pct_correct": "66.67%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 28,
+     "Missing": 3,
+     "Incorrect": 11
+    },
+    "counts": {
+     "Defaults easily distort intent": 28,
+     "Renderers reject short prompts": 2,
+     "Models cannot understand style": 5,
+     "Vega-Lite forbids column names": 4
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 8,
+    "type": "Quiz",
+    "question": "Which component of the prompt frame specifically dictates axis choices, ordering, and aggregation?",
+    "options": [
+     "STYLE",
+     "ENCODING",
+     "DATA",
+     "TASK"
+    ],
+    "correct": [
+     "ENCODING"
+    ],
+    "pct_correct": "71.43%",
+    "duration": "20 seconds",
+    "status": {
+     "Incorrect": 12,
+     "Correct": 30
+    },
+    "counts": {
+     "STYLE": 0,
+     "ENCODING": 30,
+     "DATA": 4,
+     "TASK": 8
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 9,
+    "type": "True or False",
+    "question": "Does a cleanly rendered generated chart prove that the chart is correct?",
+    "options": [
+     "True",
+     "False"
+    ],
+    "correct": [
+     "False"
+    ],
+    "pct_correct": "83.33%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 35,
+     "Incorrect": 7
+    },
+    "counts": {
+     "True": 7,
+     "False": 35
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 10,
+    "type": "Quiz",
+    "question": "Which practices make visualization specifications reproducible when using a chat assistant?",
+    "options": [
+     "Ask several models",
+     "Use colorful charts",
+     "Keep raw spec and records",
+     "Change prompts repeatedly"
+    ],
+    "correct": [
+     "Keep raw spec and records"
+    ],
+    "pct_correct": "88.10%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 37,
+     "Incorrect": 4,
+     "Missing": 1
+    },
+    "counts": {
+     "Ask several models": 2,
+     "Use colorful charts": 0,
+     "Keep raw spec and records": 37,
+     "Change prompts repeatedly": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 11,
+    "type": "Quiz",
+    "question": "Why should prompts devote most of their limited words to encoding choices?",
+    "options": [
+     "They replace data checks",
+     "They make prompts shorter",
+     "They guarantee readability",
+     "Encodings determine chart meaning"
+    ],
+    "correct": [
+     "Encodings determine chart meaning"
+    ],
+    "pct_correct": "80.95%",
+    "duration": "20 seconds",
+    "status": {
+     "Incorrect": 7,
+     "Correct": 34,
+     "Missing": 1
+    },
+    "counts": {
+     "They replace data checks": 0,
+     "They make prompts shorter": 6,
+     "They guarantee readability": 1,
+     "Encodings determine chart meaning": 34
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 12,
+    "type": "Quiz",
+    "question": "Which prompt-frame component specifies axes, ordering, and aggregation?",
+    "options": [
+     "The chart title",
+     "The viewer description",
+     "The task statement",
+     "The encoding specification"
+    ],
+    "correct": [
+     "The encoding specification"
+    ],
+    "pct_correct": "61.90%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 26,
+     "Incorrect": 15,
+     "Missing": 1
+    },
+    "counts": {
+     "The chart title": 7,
+     "The viewer description": 2,
+     "The task statement": 6,
+     "The encoding specification": 26
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 13,
+    "type": "Quiz",
+    "question": "A chart renders successfully, but its field is absent from the table; what fails first?",
+    "options": [
+     "Validity",
+     "Colour contrast",
+     "Readability",
+     "Salience"
+    ],
+    "correct": [
+     "Validity"
+    ],
+    "pct_correct": "54.76%",
+    "duration": "20 seconds",
+    "status": {
+     "Incorrect": 17,
+     "Correct": 23,
+     "Missing": 2
+    },
+    "counts": {
+     "Validity": 23,
+     "Colour contrast": 0,
+     "Readability": 17,
+     "Salience": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 14,
+    "type": "Quiz",
+    "question": "A prompt requests sorted values, but the generated chart is unsorted; which repair diagnosis fits best?",
+    "options": [
+     "Data hallucination",
+     "Readability fault",
+     "Prompt fault",
+     "Model fault"
+    ],
+    "correct": [
+     "Model fault"
+    ],
+    "pct_correct": "59.52%",
+    "duration": "20 seconds",
+    "status": {
+     "Incorrect": 17,
+     "Correct": 25
+    },
+    "counts": {
+     "Data hallucination": 2,
+     "Readability fault": 8,
+     "Prompt fault": 7,
+     "Model fault": 25
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 15,
+    "type": "Quiz",
+    "question": "Which colour strategy best distinguishes categories while preserving readable detail?",
+    "options": [
+     "One hue for all categories",
+     "Distinct hues with contrast",
+     "Red and green only",
+     "Rainbow for ordered values"
+    ],
+    "correct": [
+     "Distinct hues with contrast"
+    ],
+    "pct_correct": "80.95%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 34,
+     "Incorrect": 7,
+     "Missing": 1
+    },
+    "counts": {
+     "One hue for all categories": 5,
+     "Distinct hues with contrast": 34,
+     "Red and green only": 0,
+     "Rainbow for ordered values": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 16,
+    "type": "Quiz",
+    "question": "A chart uses forty bars to answer a question about score distribution; what issue does this illustrate?",
+    "options": [
+     "Task mismatch",
+     "Invalid rendering",
+     "Missing legend",
+     "Hallucinated field"
+    ],
+    "correct": [
+     "Task mismatch"
+    ],
+    "pct_correct": "78.57%",
+    "duration": "20 seconds",
+    "status": {
+     "Correct": 33,
+     "Incorrect": 9
+    },
+    "counts": {
+     "Task mismatch": 33,
+     "Invalid rendering": 3,
+     "Missing legend": 1,
+     "Hallucinated field": 5
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 17,
+    "type": "Quiz",
+    "question": "In NL2VIS, which part of the output can you read line by line to check it?",
+    "options": [
+     "The chart picture alone",
+     "The spec the model wrote",
+     "The model's training data",
+     "The chat history of the class"
+    ],
+    "correct": [
+     "The spec the model wrote"
+    ],
+    "pct_correct": "85.71%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 36,
+     "Incorrect": 6
+    },
+    "counts": {
+     "The chart picture alone": 2,
+     "The spec the model wrote": 36,
+     "The model's training data": 1,
+     "The chat history of the class": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 18,
+    "type": "Quiz",
+    "question": "A chat AI returns a clean chart with a title and tidy axes. What do you know so far?",
+    "options": [
+     "That it matches your data",
+     "That a viewer can read it easily",
+     "Only that its spec is valid",
+     "That it answers the viewer's task"
+    ],
+    "correct": [
+     "Only that its spec is valid"
+    ],
+    "pct_correct": "64.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 27,
+     "Incorrect": 15
+    },
+    "counts": {
+     "That it matches your data": 4,
+     "That a viewer can read it easily": 8,
+     "Only that its spec is valid": 27,
+     "That it answers the viewer's task": 3
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 19,
+    "type": "Quiz",
+    "question": "Prompt: 'Show wait time per weekday.' The data have 3 rows per day. What is left to the model?",
+    "options": [
+     "Whether to use the mean or the sum",
+     "The exact column names used in the data",
+     "How many weekdays the data table holds",
+     "The numbers in the data table"
+    ],
+    "correct": [
+     "Whether to use the mean or the sum"
+    ],
+    "pct_correct": "61.90%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 15,
+     "Correct": 26,
+     "Missing": 1
+    },
+    "counts": {
+     "Whether to use the mean or the sum": 26,
+     "The exact column names used in the data": 5,
+     "How many weekdays the data table holds": 8,
+     "The numbers in the data table": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 20,
+    "type": "Quiz",
+    "question": "Six canteen stalls must be ranked. Which prompt line closes the riskiest default?",
+    "options": [
+     "Make the chart look modern and clean",
+     "Use a pleasant and friendly colour palette",
+     "Add a title that mentions the canteen",
+     "Sort bars by portions, largest first"
+    ],
+    "correct": [
+     "Sort bars by portions, largest first"
+    ],
+    "pct_correct": "66.67%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 28,
+     "Incorrect": 14
+    },
+    "counts": {
+     "Make the chart look modern and clean": 2,
+     "Use a pleasant and friendly colour palette": 7,
+     "Add a title that mentions the canteen": 5,
+     "Sort bars by portions, largest first": 28
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 21,
+    "type": "Quiz",
+    "question": "'Compare the gross of these films.' The table has local_gross and world_gross. What is the issue?",
+    "options": [
+     "A chat AI cannot read data given as CSV text",
+     "Gross is not a quantitative field",
+     "The prompt allows more than one right chart",
+     "Films can only be shown as a pie chart"
+    ],
+    "correct": [
+     "The prompt allows more than one right chart"
+    ],
+    "pct_correct": "64.29%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 15,
+     "Correct": 27
+    },
+    "counts": {
+     "A chat AI cannot read data given as CSV text": 5,
+     "Gross is not a quantitative field": 8,
+     "The prompt allows more than one right chart": 27,
+     "Films can only be shown as a pie chart": 2
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 22,
+    "type": "Quiz",
+    "question": "Your CSV says July = 2450. The generated spec's data.values says July = 5400. Which failure family?",
+    "options": [
+     "Hallucinated data",
+     "Misleading default",
+     "Task mismatch",
+     "Dropped instruction"
+    ],
+    "correct": [
+     "Hallucinated data"
+    ],
+    "pct_correct": "92.86%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 39,
+     "Incorrect": 3
+    },
+    "counts": {
+     "Hallucinated data": 39,
+     "Misleading default": 1,
+     "Task mismatch": 1,
+     "Dropped instruction": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 23,
+    "type": "Quiz",
+    "question": "The spec encodes theta with field 'share'. The CSV has only 'mode' and 'students'. Which family?",
+    "options": [
+     "Perceptual fault",
+     "Hallucinated field",
+     "Misleading default",
+     "Dropped instruction"
+    ],
+    "correct": [
+     "Hallucinated field"
+    ],
+    "pct_correct": "73.81%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 31,
+     "Incorrect": 11
+    },
+    "counts": {
+     "Perceptual fault": 2,
+     "Hallucinated field": 31,
+     "Misleading default": 5,
+     "Dropped instruction": 4
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 24,
+    "type": "Quiz",
+    "question": "Lab wait data: 3 rows per day. The chart shows the sum of wait_min, days from A to Z. Which family?",
+    "options": [
+     "Hallucinated data",
+     "Hallucinated field",
+     "Perceptual fault",
+     "Misleading default"
+    ],
+    "correct": [
+     "Misleading default"
+    ],
+    "pct_correct": "45.24%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 23,
+     "Correct": 19
+    },
+    "counts": {
+     "Hallucinated data": 3,
+     "Hallucinated field": 17,
+     "Perceptual fault": 3,
+     "Misleading default": 19
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 25,
+    "type": "Quiz",
+    "question": "40 exam scores are drawn as 40 bars of height 1 or 2. The task was the distribution. Which family?",
+    "options": [
+     "Task mismatch",
+     "Hallucinated data",
+     "Dropped instruction",
+     "Perceptual fault"
+    ],
+    "correct": [
+     "Task mismatch"
+    ],
+    "pct_correct": "61.90%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 26,
+     "Incorrect": 16
+    },
+    "counts": {
+     "Task mismatch": 26,
+     "Hallucinated data": 0,
+     "Dropped instruction": 8,
+     "Perceptual fault": 8
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 26,
+    "type": "Quiz",
+    "question": "A generated spec is missing a bracket and draws nothing. Which VisEval check fails first?",
+    "options": [
+     "Legality",
+     "Readability",
+     "Reproducibility",
+     "Validity"
+    ],
+    "correct": [
+     "Validity"
+    ],
+    "pct_correct": "85.71%",
+    "duration": "30 seconds",
+    "status": {
+     "Incorrect": 6,
+     "Correct": 36
+    },
+    "counts": {
+     "Legality": 2,
+     "Readability": 1,
+     "Reproducibility": 3,
+     "Validity": 36
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 27,
+    "type": "Quiz",
+    "question": "The chart renders but ignores 'top 10' and shows all 15 courses. Which VisEval check fails?",
+    "options": [
+     "Validity",
+     "Legality",
+     "Readability",
+     "None, it rendered"
+    ],
+    "correct": [
+     "Legality"
+    ],
+    "pct_correct": "50.00%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 21,
+     "Incorrect": 21
+    },
+    "counts": {
+     "Validity": 14,
+     "Legality": 21,
+     "Readability": 6,
+     "None, it rendered": 1
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 28,
+    "type": "Quiz",
+    "question": "Two lines are drawn in pure red and pure green. What is the Week 2 and 3 problem?",
+    "options": [
+     "Red-green colour-blind viewers cannot separate them",
+     "Red and green look too bright and harsh on a classroom projector",
+     "Lines must always be drawn in black",
+     "Two lines are too many for one chart"
+    ],
+    "correct": [
+     "Red-green colour-blind viewers cannot separate them"
+    ],
+    "pct_correct": "90.48%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 38,
+     "Incorrect": 4
+    },
+    "counts": {
+     "Red-green colour-blind viewers cannot separate them": 38,
+     "Red and green look too bright and harsh on a classroom projector": 4,
+     "Lines must always be drawn in black": 0,
+     "Two lines are too many for one chart": 0
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 29,
+    "type": "Quiz",
+    "question": "Room occupancy (0 to 100%) is drawn with a red-yellow-green scale. Why is that poor?",
+    "options": [
+     "Heatmaps should always use a full rainbow colour scale",
+     "Percentages cannot be shown with colour",
+     "Yellow cells cannot be printed on paper",
+     "It suggests a meaningful midpoint the data lack"
+    ],
+    "correct": [
+     "It suggests a meaningful midpoint the data lack"
+    ],
+    "pct_correct": "30.95%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 13,
+     "Incorrect": 29
+    },
+    "counts": {
+     "Heatmaps should always use a full rainbow colour scale": 5,
+     "Percentages cannot be shown with colour": 24,
+     "Yellow cells cannot be printed on paper": 0,
+     "It suggests a meaningful midpoint the data lack": 13
+    },
+    "combos": {},
+    "robot": null
+   },
+   {
+    "num": 30,
+    "type": "Quiz",
+    "question": "Your repair fixed the colours, but the title disappeared. What does this show?",
+    "options": [
+     "A repair only ever changes the one line you name in it",
+     "The first spec must have been invalid",
+     "Each repair is a new chart, so check it all",
+     "Titles are never part of a chart spec"
+    ],
+    "correct": [
+     "Each repair is a new chart, so check it all"
+    ],
+    "pct_correct": "66.67%",
+    "duration": "30 seconds",
+    "status": {
+     "Correct": 28,
+     "Incorrect": 14
+    },
+    "counts": {
+     "A repair only ever changes the one line you name in it": 7,
+     "The first spec must have been invalid": 3,
+     "Each repair is a new chart, so check it all": 28,
+     "Titles are never part of a chart spec": 4
+    },
+    "combos": {},
+    "robot": null
+   }
+  ]
+ }
+]

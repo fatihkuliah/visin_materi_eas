@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\usepackage{gaya}
+\begin{document}
+\judul{Kuis 7}{Chart untuk pembaca yang tidak melihat}{materi W11 · What a chart gives}
+
+\begin{inti}
+Pembaca yang tidak bisa melihat hanya mendapat apa yang kita \textbf{tulis}, \textbf{susun}, dan \textbf{bunyikan}. Targetnya \emph{equivalent purpose}: dengan kata-kata kita, mereka bisa melakukan apa yang dilakukan pembaca awas dengan chart.
+\end{inti}
+
+Urutan file ini: (1) apa yang terjadi kalau tidak ada teks, (2) apa yang ditulis di deskripsi, (3) menyusun chart supaya bisa dijelajahi, (4) mendengar data lewat suara, (5) label tombol. Kuis 7 rata-ratanya 66,5\%, salah satu yang paling sulit. Semua 15 soal ada di akhir.
+
+\section{Tanpa teks, chart tidak memberi apa-apa}
+
+\istilah{Screen reader} membacakan layar dengan suara. Chart yang berupa gambar tanpa teks alternatif dibacakan sebagai ``\emph{image}'' atau nama filenya. Chart di \texttt{canvas} bahkan tidak dibacakan sama sekali.
+
+WCAG SC \textbf{1.1.1} (Level A, syarat minimum) mewajibkan teks alternatif untuk semua konten non-teks. Ukurannya \istilah{equivalent purpose}: pembaca bisa \emph{melakukan} hal yang sama, bukan sekadar tahu ada chart. W3C meminta dua bagian: alt pendek (gambar apa dan poin utamanya), ditambah \istilah{long description} (teks atau tabel yang membawa isinya).
+
+\section{Apa yang ditulis: empat level}
+
+Lundgard \& Satyanarayan (2022) memilah ribuan kalimat deskripsi chart dan menemukan empat jenis isi. Level ini \textbf{bukan ranking kualitas}. Masing-masing adalah hal berbeda yang bisa dimasukkan, atau terlupa.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\linewidth}{>{\sffamily\bfseries}c >{\raggedright\arraybackslash}p{3.6cm} X}
+\toprule
+ & Isinya & Contoh (chart peminjaman perpustakaan) \\
+\midrule
+\cellcolor{merahmuda}\color{merah}L4 & Konteks, kesimpulan author & ``Jadi perpustakaan perlu staf tambahan di tengah semester.'' \\
+\cellcolor{birumuda}\color{biru}L3 & Pattern dan exception & ``Naik sampai tengah semester, lalu turun, dengan satu penurunan di minggu ujian.'' \\
+\cellcolor{birumuda}\color{biru}L2 & Statistik: angka, maks, min & ``Tertinggi minggu 7, sekitar 900; terendah minggu 1, sekitar 150.'' \\
+L1 & Construction: jenis chart, axis & ``Line chart peminjaman per minggu; minggu di x-axis, jumlah di y-axis.'' \\
+\bottomrule
+\end{tabularx}
+\end{center}
+{\small\color{abu} Biru = yang paling dibutuhkan pembaca tunanetra. Merah = yang mereka nilai paling tidak berguna. L1 dan L2 bisa dibuat komputer dari data; L3 butuh mata; L4 butuh pengetahuan tentang dunia.}
+
+\subsection{Yang dibutuhkan pembaca tunanetra}
+Dalam studi itu, 30 pembaca tunanetra dan 90 pembaca awas menilai deskripsi, dan penilaian keduanya sangat berbeda.
+\begin{itemize}
+  \item Pembaca tunanetra minta \textbf{fakta}: angka (L2) dan pattern (L3). L3 adalah yang tidak bisa mereka dapat sendiri, karena pembaca awas melihatnya sekilas.
+  \item Mereka menilai \textbf{L4 paling tidak berguna}. Penulis awas cenderung menulis ceritanya sendiri, dan tanpa angka pembaca tidak bisa mengecek kesimpulannya.
+  \item L1 saja hampir tidak membantu. ``Bar chart showing data'' itu hanya L1.
+\end{itemize}
+
+\begin{contoh}[Resep 50 kata]
+Satu klausa L1 $\to$ angka ekstrem (L2) $\to$ pattern dan satu exception (L3). L4 diserahkan ke teks di sekitarnya. Urutan penting: overview dulu, karena screen reader membaca dari awal. Tulis untuk telinga: unit dieja, kalimat pendek.
+\end{contoh}
+
+\subsection{Kenapa tabel saja lemah?}
+Tabel 120 row memang memuat semua nilai. Masalahnya, pendengar harus mengingat nilai satu per satu lalu menyimpulkan trennya sendiri. Tabel boleh dipakai (WCAG tidak melarang), tapi tren, bentuk, dan exception harus ditulis.
+
+\section{Menyusun chart supaya bisa dijelajahi}
+
+Satu alt text itu syarat minimum, bukan tujuan. Zong et al. (2022) menguji desain chart untuk screen reader dengan 13 pembaca tunanetra dan menemukan tiga \textbf{dimensi desain}:
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[kotakbiru] (r) at (0,0) {Ringkasan chart};
+  \node[kotak] (x) at (-3.5,-1.5) {x-axis (minggu)};
+  \node[kotak] (y) at (0,-1.5) {y-axis (jumlah)};
+  \node[kotak] (l) at (3.5,-1.5) {Legend};
+  \node[kotak] (i1) at (-5.4,-3) {Minggu 1--5};
+  \node[kotak] (i2) at (-1.6,-3) {Minggu 6--10};
+  \node[kotak] (p) at (-5.4,-4.4) {Minggu 3: 420};
+  \foreach \a/\b in {r/x,r/y,r/l,x/i1,x/i2,i1/p} \draw[biru,line width=.7pt] (\a.south) -- (\b.north);
+  \draw[panah,merah,{Stealth}-{Stealth}] (i1.east) -- node[above,font=\sffamily\scriptsize,merah]{kiri/kanan} (i2.west);
+  \draw[panah,merah] (1.6,-0.3) to[bend left] node[right,font=\sffamily\scriptsize,merah]{turun level} (1.6,-1.2);
+  \node[label,anchor=west] at (-0.5,-3.6) {Tree = \textbf{structure}\\ panah merah = \textbf{navigation}\\ isi tiap kotak = \textbf{description}};
+\end{tikzpicture}
+\end{center}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X}
+\toprule
+Structure & Informasi disusun sebagai \textbf{tree}: summary $\to$ axis $\to$ interval $\to$ titik data. \\
+Navigation & \textbf{Cara berpindah} di tree itu: turun/naik level, kiri/kanan ke tetangga, lompat langsung ke target. Menekan tombol untuk pindah dari summary ke axis = navigation. \\
+Description & Apa yang \textbf{dibacakan} di setiap tempat: di summary isinya summary, di interval isinya range dan rata-rata, di titik isinya nilainya. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Hasilnya: pemahaman spasial lebih baik, pembaca bisa fokus di berbagai tingkat detail, dan merasa lebih memegang kendali. Ini mengikuti Shneiderman: overview dulu, zoom dan filter, lalu detail kalau diminta.
+
+\section{Mendengar data: sonification}
+
+\istilah{Sonification} menyampaikan data dengan suara non-ucapan. Yang paling umum adalah \istilah{parameter mapping}: waktu di x-axis menjadi waktu di suara, nilai di y-axis menjadi \textbf{pitch}.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[abu,line width=.6pt] (0,0) -- (10,0);
+  \foreach \x/\f/\v in {0/220 Hz/nilai 0,5/440 Hz/nilai 50,10/880 Hz/nilai 100}{
+    \fill[biru] (\x,0) circle (3pt);
+    \node[above,font=\sffamily\small\bfseries] at (\x,0.1) {\f};
+    \node[below,label] at (\x,-0.1) {\v};}
+  \draw[decorate,decoration={brace,amplitude=5pt,mirror},abu] (0,-0.7) -- node[below=4pt,label]{1 oktaf} (5,-0.7);
+  \draw[decorate,decoration={brace,amplitude=5pt,mirror},abu] (5,-0.7) -- node[below=4pt,label]{1 oktaf} (10,-0.7);
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item \textbf{Kenapa log scale?} Telinga mendengar pitch sebagai \emph{rasio}. Langkah 220 ke 440 Hz terdengar sama besar dengan 440 ke 880 Hz. Rentang dijaga 2--3 oktaf supaya nyaman didengar.
+  \item \textbf{Dua nada pembuka} adalah nada terendah dan tertinggi. Fungsinya seperti dasar dan puncak y-axis.
+  \item \textbf{Apa yang didapat:} tren (naik, turun) dan exception (satu nada yang melompat adalah outlier). Yang tidak didapat: nilai tepat dan unit. Tidak ada yang bisa mendengar bahwa sebuah nada berarti 17,3.
+  \item \istilah{Polarity}: apakah ``lebih banyak'' berarti nada lebih tinggi? Pendengar tidak selalu sepakat, jadi harus disebutkan.
+\end{itemize}
+
+Channel lain juga ada: grafik taktil (diraba), getaran, dan objek fisik.
+
+\section{Label adalah kontrol}
+
+Di layar interaktif seperti kiosk, label adalah janji tentang apa yang terjadi kalau disentuh. Standar ISO 24495-1 (plain language) mendefinisikan teks yang baik sebagai teks yang pembaca bisa \emph{temukan, pahami, dan pakai}. Dari situ ada empat cek:
+
+\begin{enumerate}
+  \item \textbf{Sebut apa yang terjadi.} ``Show my room on the map'', bukan ``Go'' atau ``More information and options''.
+  \item \textbf{Pakai kata pembaca}, bukan kode sistem. ``Ruang dosen'', bukan kode tipe ruangan di database.
+  \item \textbf{Satu kata untuk satu hal}, di semua layar. Jangan ``Kembali'' di satu layar dan ``Mundur'' di layar lain.
+  \item \textbf{Kata penting di depan.} Pembaca dan screen reader memindai awal label.
+\end{enumerate}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+WCAG & Isinya & Contoh gagal \\
+\midrule
+1.1.1 & Teks alternatif untuk non-teks & chart gambar tanpa alt \\
+2.4.6 / 3.3.2 & Label menjelaskan tujuannya & heading ``Info''; QR tanpa teks \\
+2.5.3 & Teks yang terlihat \emph{termuat} di accessible name & tampil ``Lantai 2'', nama ``btn-floor-2'' \\
+3.2.4 & Fungsi sama, nama sama & ``Kembali'' vs ``Mundur'' \\
+3.1.1 / 3.1.2 & Bahasa dideklarasikan & label Inggris dibaca dengan lafal Indonesia \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{itemize}
+  \item Label tanpa deklarasi bahasa \textbf{tetap dibacakan}, hanya dengan lafal yang salah. Tidak dilewati dan tidak diterjemahkan.
+  \item Bahasa kedua ditaruh \emph{di samping} bahasa pertama dengan urutan kata yang sama, dan masing-masing dideklarasikan.
+  \item Kiosk dipakai kebanyakan orang hanya sekali, jadi apa pun yang perlu dipelajari harus diajarkan \textbf{di tempat}.
+\end{itemize}
+
+\begin{jebakan}[Infografis dosen yang keliru]
+Infografis 11a memberi label ``Level 1: Fact vs. Editorialising''. Itu salah: Level 1 adalah Construction. Infografis yang sama menulis bahwa label harus ``match'' accessible name, padahal SC 2.5.3 hanya meminta label \emph{termuat} di accessible name.
+\end{jebakan}
+
+\section{Ringkas sebelum ujian}
+\begin{itemize}
+  \item Tanpa alt, chart dibacakan ``image'' atau nama file. SC 1.1.1, equivalent purpose.
+  \item L1 construction, L2 angka, L3 pattern. L4 kesimpulan, paling tidak berguna.
+  \item Buang L4 dulu. Yang kurang dari L1+L4 adalah L2 dan L3.
+  \item Zong: structure (tree), navigation (cara pindah), description (yang dibacakan).
+  \item Pitch log scale karena rasio. Dua nada awal = bawah dan atas y-axis. Sonification memberi tren dan outlier, bukan nilai tepat.
+  \item Label: sebut apa yang terjadi, kata pembaca, konsisten, kata penting di depan.
+  \item 2.5.3 label termuat di nama. 3.2.4 konsisten. 3.1.x deklarasi bahasa.
+\end{itemize}
+
+\newpage
+\section{Soal Kuis 7 dan pembahasan}
+{\small\color{abu} 35 peserta, rata-rata benar 66,5\%. Label merah = di bawah 75\% benar.}
+
+\input{soal/kuis7}
+\end{document}

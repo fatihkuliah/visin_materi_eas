@@ -1,0 +1,198 @@
+\documentclass[11pt]{article}
+\usepackage{gaya}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\small,columns=fullflexible,frame=none,backgroundcolor=\color{birumuda},xleftmargin=6pt,xrightmargin=6pt,aboveskip=4pt,belowskip=4pt}
+\begin{document}
+\judul{Kuis 8}{Membaca spec dan memilih stack}{materi W12 · Reading a chart spec and choosing a stack}
+
+\begin{inti}
+Spec chart adalah \textbf{resep}. Library menggambar apa yang kamu \emph{tulis}, bukan apa yang kamu \emph{maksud}. Satu kata yang salah (type, aggregate, scale) menghasilkan chart yang salah \textbf{tanpa pesan error}. Alatnya dipilih dari tiga fakta: data, task, dan platform.
+\end{inti}
+
+Urutan file ini: (1) apa itu spec, (2) membacanya dengan empat slot, (3) kata kecil yang mengubah gambar, (4) declarative vs imperative, (5) data besar, (6) memilih stack, (7) supaya orang lain bisa mengulang. Kuis 8 rata-ratanya 66,9\%. Semua 15 soal ada di akhir.
+
+\section{Spec adalah resep}
+
+Ide dasarnya disebut \istilah{grammar of graphics} (Wilkinson 1999): chart dirakit dari bagian-bagian yang terpisah. Bar chart dan scatter plot bedanya hanya di satu bagian, yaitu bentuk mark-nya.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X}
+\toprule
+data & tabelnya. Satu row biasanya jadi satu mark. \\
+mark & bentuk yang digambar per row: \texttt{point}, \texttt{bar}, \texttt{line}, \texttt{area}, \texttt{rect}. \\
+encoding & column mana masuk ke channel mana: \texttt{x}, \texttt{y}, \texttt{color}, \texttt{size}. \\
+type & jenis column: nominal, ordinal, quantitative, temporal. Menentukan \emph{cara} digambar. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Contoh spec Vega-Lite dari kuliah. Coba baca dulu sebelum lanjut:
+
+\begin{lstlisting}
+{ "data":   {"values": [ ...6 row... ]},
+  "mark":   "point",
+  "encoding": {
+    "x":     {"field": "hours",  "type": "quantitative"},
+    "y":     {"field": "score",  "type": "quantitative"},
+    "color": {"field": "course", "type": "nominal"} } }
+\end{lstlisting}
+
+Hasilnya 6 titik, dua colour (IF dan SI), naik dari kiri ke kanan. Kalau \texttt{"point"} diganti \texttt{"bar"}, data yang sama jadi 6 bar.
+
+\section{Membaca spec dengan empat slot}
+
+Saat membaca spec, isi empat slot ini:
+
+\begin{center}
+\begin{tikzpicture}[node distance=4mm]
+  \node[kotakbiru,text width=3cm] (m) {\textbf{MARK}\\ bentuk apa?};
+  \node[kotakbiru,text width=3cm,right=of m] (x) {\textbf{X}\\ column + type: penggaris atau daftar?};
+  \node[kotakbiru,text width=3cm,right=of x] (y) {\textbf{Y}\\ mentah atau aggregate? linear atau log?};
+  \node[kotakmerah,text width=3cm,right=of y] (e) {\textbf{EXTRA}\\ color, size, stack, bin. \emph{Surprise di sini}};
+\end{tikzpicture}
+\end{center}
+
+Kalimat bantunya: ``Mark-nya \_\_. x-axis menunjukkan \_\_ (type \_\_). y-axis menunjukkan \_\_ (aggregate \_\_).''
+
+\section{Kata kecil yang mengubah gambar}
+
+\subsection{Type menentukan axis dan colour}
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+Type & Di axis & Di colour \\
+\midrule
+nominal & satu slot per nama. Tanpa \texttt{sort}: \textbf{urut alfabet} & hue terpisah \\
+ordinal & slot sesuai urutan (S, M, L) & terang $\to$ gelap \\
+quantitative & penggaris (ada jarak, bisa ada celah) & \textbf{gradient halus} \\
+temporal & penggaris waktu kalender & -- \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Dua kesalahan yang paling sering di kuis:
+\begin{itemize}
+  \item \textbf{Bulan bertipe nominal tanpa sort} jadi urut alfabet: Apr, Feb, Jan, Jun, Mar, May. Library tidak tahu urutan kalender. Perbaikannya: \texttt{"sort": ["Jan","Feb",...]}, atau type temporal/ordinal.
+  \item \textbf{Cluster 1, 2, 3 bertipe quantitative} jadi gradient, sehingga cluster 2 tampak ``di antara'' 1 dan 3. Angka di sini hanya label. Seharusnya nominal, supaya jadi tiga colour terpisah.
+\end{itemize}
+
+\subsection{Aggregate}
+Tanpa aggregate, 1 row = 1 mark. Dengan \texttt{mean} per course, 6 titik jadi 2 bar (IF $\approx$ 63,7; SI $\approx$ 62,3).
+
+\textbf{Mean adalah rata-rata per row}, bukan total. Kelompok dengan row terbanyak belum tentu bar-nya paling tinggi.
+
+\subsection{Transformasi yang menyembunyikan sesuatu}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % stacked biasa
+  \node[label] at (1,3.3) {stack biasa};
+  \fill[biru] (0.5,0) rectangle (1.0,0.4); \fill[biru!40] (0.5,0.4) rectangle (1.0,0.7);
+  \fill[biru] (1.2,0) rectangle (1.7,2.2); \fill[biru!40] (1.2,2.2) rectangle (1.7,3.0);
+  \node[label] at (0.75,-0.3) {100}; \node[label] at (1.45,-0.3) {900};
+  % normalize
+  \node[label] at (4,3.3) {stack ``normalize''};
+  \fill[biru] (3.5,0) rectangle (4.0,1.9); \fill[biru!40] (3.5,1.9) rectangle (4.0,3.0);
+  \fill[biru] (4.2,0) rectangle (4.7,2.2); \fill[biru!40] (4.2,2.2) rectangle (4.7,3.0);
+  \node[label] at (3.75,-0.3) {100\%}; \node[label] at (4.45,-0.3) {100\%};
+  \node[kotakmerah,anchor=west,text width=6.3cm] at (6,1.5) {Normalize membuat setiap bar 100\%. Porsi tiap kelompok terlihat, tapi \textbf{total hilang}: pertumbuhan 100 $\to$ 900 tidak terlihat sama sekali.};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item \textbf{Log scale:} panjang bar sebanding dengan \emph{logaritma} nilai. Bar dua kali lebih panjang \textbf{bukan} berarti nilainya dua kali lipat.
+  \item \textbf{Rainbow untuk ordered values:} salah, karena mata membaca urutan dari terang-gelap (lightness), bukan dari pergantian hue. Colour tetap boleh dipakai; gunakan sequential scale satu hue.
+\end{itemize}
+
+Kesalahan seperti ini \textbf{bukan bug library} dan tidak memunculkan error.
+
+\section{Declarative vs imperative}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\sffamily}l X X}
+\toprule
+ & Declarative & Imperative \\
+\midrule
+Kamu menulis & \emph{apa} yang diinginkan & \emph{bagaimana} menggambarnya, bentuk demi bentuk \\
+Tool & Vega-Lite (JSON), Altair (Python), Observable Plot (JS) & D3 \\
+Kuat & cepat ditulis, axis dan legend otomatis & bebas menggambar bentuk apa pun \\
+Batas & hanya bisa menggambar yang ada di grammar-nya & lebih lambat dibuat, kurva belajar curam \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Aturannya: pilih tool \textbf{paling tinggi levelnya} yang masih bisa menggambar chart yang dibutuhkan. Turun ke D3 hanya kalau butuh bentuk custom, misalnya denah lantai gambar tangan yang tidak ada di grammar chart mana pun. Altair menulis Vega-Lite untukmu, jadi kemampuan membaca Vega-Lite berlaku untuk ketiga tool declarative.
+
+\section{Data besar}
+
+Browser punya tiga cara menggambar:
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[panah] (0,0) -- (14.5,0) node[right,label]{lebih banyak mark};
+  \node[kotakbiru,text width=4cm,anchor=south] at (2.3,0.25) {\textbf{SVG}\\ 1 elemen per mark: bisa diklik, di-style, dibaca screen reader. Lambat kalau mark banyak.};
+  \node[kotakbiru,text width=4cm,anchor=south] at (7,0.25) {\textbf{Canvas}\\ satu permukaan piksel. Lebih banyak mark, tapi mark bukan objek lagi.};
+  \node[kotakbiru,text width=4cm,anchor=south] at (11.7,0.25) {\textbf{GPU} (WebGL, WebGPU)\\ jutaan mark secara paralel. Tool lebih khusus.};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item Tidak ada angka batas yang universal. Batasnya tergantung device dan browser, jadi ukur sendiri.
+  \item \textbf{Data besar belum tentu chart besar.} Dua juta perjalanan taksi, pertanyaannya ``di mana paling padat?'': hitung per sel peta dulu (aggregate), lalu gambar beberapa ribu sel saja.
+  \item GPU (misalnya Deck.gl) dipakai kalau memang butuh setiap titik, atau harus zoom dan filter langsung di browser, misalnya 2.000.000 titik GPS.
+  \item Dukungan \textbf{WebGPU tergantung browser dan device}. Kiosk dengan browser lama yang tidak bisa di-update mungkin tidak mendukungnya, jadi siapkan fallback WebGL.
+\end{itemize}
+
+\section{Memilih stack}
+
+\begin{center}
+\begin{tikzpicture}[node distance=5mm and 6mm]
+  \node[kotakbiru,text width=12cm] (f) {Tulis tiga fakta: \textbf{DATA} (berapa row, di mana) · \textbf{TASK} (apa yang dilakukan pembaca) · \textbf{PLATFORM} (dijalankan di mana)};
+  \node[kotak,below=of f,text width=5.5cm] (q1) {Butuh bentuk yang tidak ada di grammar chart?};
+  \node[kotakmerah,right=of q1,text width=3.5cm] (d3) {\textbf{B}: D3};
+  \node[kotak,below=of q1,text width=5.5cm] (q2) {Butuh jutaan mark satu per satu, atau zoom/filter langsung?};
+  \node[kotakmerah,right=of q2,text width=3.5cm] (gpu) {\textbf{C}: GPU (Deck.gl)};
+  \node[kotakbiru,below=of q2,text width=5.5cm] (a) {\textbf{A}: declarative\\ Vega-Lite, Altair, Plot};
+  \node[kotak,right=of a,text width=3.5cm,fill=biru,text=white] (p) {\textbf{+ P}: pipeline reproducible};
+  \draw[panah] (f) -- (q1); \draw[panah] (q1) -- node[above,label]{ya} (d3);
+  \draw[panah] (q1) -- node[left,label]{tidak} (q2); \draw[panah] (q2) -- node[above,label]{ya} (gpu);
+  \draw[panah] (q2) -- node[left,label]{tidak} (a); \draw[panah] (a) -- (p);
+\end{tikzpicture}
+\end{center}
+
+Jawaban yang bisa dipertahankan punya tiga bagian: \textbf{alasan} (dari data, task, platform), \textbf{opsi yang ditolak} beserta alasannya, dan \textbf{batasan} (apa yang terjadi kalau data 100 kali lebih besar). ``Kami pilih D3 karena powerful'' tidak menyebut satu pun.
+
+\begin{contoh}[Your call di kuliah]
+Laporan cetak satu halaman, 40 row, membandingkan empat total. Jawabannya: \textbf{A + P}. D3 tidak perlu karena tidak ada bentuk custom. GPU tidak perlu untuk 40 row; memilihnya ``untuk jaga-jaga'' hanya menambah kesulitan tanpa manfaat. P saja tidak bisa, karena P bukan cara menggambar.
+\end{contoh}
+
+\section{Supaya orang lain bisa mengulang}
+
+Pipeline \istilah{reproducible} artinya orang lain, di komputer lain, mendapat chart yang sama dari repository-mu. Isinya empat hal:
+
+\begin{enumerate}
+  \item \textbf{DATA}, atau cara mendapatkannya.
+  \item \textbf{CODE}, di version control.
+  \item \textbf{VERSIONS}: \texttt{requirements.txt} atau lockfile. Ini yang paling sering lupa. Kalau data, code, dan README ada tapi hasilnya berbeda, biasanya versinya yang kurang.
+  \item \textbf{ONE COMMAND} di README, supaya orang baru tidak perlu menebak urutan.
+\end{enumerate}
+
+\textbf{Notebook} bisa punya \istilah{hidden state}: cell bergantung pada variabel dari cell yang sudah dihapus. Tesnya: \emph{restart kernel, lalu run all} dari atas.
+
+\textbf{MaxRowsError} di Altair muncul kalau data lebih dari \textbf{5000 row}, karena Altair menanamkan data di dalam spec lalu mengirimnya ke browser. Ini peringatan, bukan kegagalan. Ada tiga solusi: aggregate atau sample dulu, simpan data ke file lalu arahkan chart ke file itu, atau pakai VegaFusion.
+
+\section{Ringkas sebelum ujian}
+\begin{itemize}
+  \item Library menggambar yang ditulis, bukan yang dimaksud. Salah type tidak memunculkan error.
+  \item Nominal tanpa sort $\to$ alfabet. Quantitative di colour $\to$ gradient.
+  \item Mean = rata-rata per row. Normalize menyembunyikan total. Log: panjang tidak proporsional. Rainbow salah untuk ordered values.
+  \item Declarative dulu. D3 hanya untuk bentuk custom. GPU hanya kalau datanya memaksa, dan aggregate dulu.
+  \item Stack: data, task, platform $\to$ alasan, opsi ditolak, batasan.
+  \item Reproducible: data, code, versions, one command. Restart and run all. MaxRowsError $>$ 5000 row.
+\end{itemize}
+
+\newpage
+\section{Soal Kuis 8 dan pembahasan}
+{\small\color{abu} 34 peserta, rata-rata benar 66,9\%. Label merah = di bawah 75\% benar.}
+
+\input{soal/kuis8}
+\end{document}
