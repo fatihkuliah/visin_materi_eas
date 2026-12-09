@@ -9,6 +9,8 @@ dari kelas, dan hasil Kahoot Kuis 5–9.
 
 ## Cara menjalankan web latihan (ala Kahoot)
 
+Versi online: **<https://fatihkuliah.github.io/visin_materi_eas/>** (latihan Kahoot + semua PDF). Kalau mau jalan lokal:
+
 Butuh Python 3 (sudah ada di Linux/macOS; di Windows install dari python.org).
 
 ```sh
