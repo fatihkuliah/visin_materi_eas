@@ -167,9 +167,11 @@ Kenapa harus cek ulang semuanya? Model tidak mengedit spec, ia \textbf{menulis u
 \toprule
 Nama & Tahun & Kenapa penting \\
 \midrule
-nvBench & 2021 & benchmark besar pertama: 25.750 pasangan pertanyaan--chart dari 780 tabel. NL2VIS jadi bisa diukur. \\
-VisEval & 2024 & memperkenalkan tiga gate valid, legal, readable. Best Paper IEEE VIS 2024. \\
-nvBench 2.0 & 2025 & 7.878 pertanyaan \textbf{ambigu}, masing-masing dengan semua chart yang bisa diterima. \\
+NL4DV & 2010-an & sistem \textbf{rule-based} (Narechania, Srinivasan \& Stasko 2021). Hanya paham kalimat yang sesuai aturannya, gagal keras. \\
+nvBench & 2021 & langkah \textbf{data}: benchmark besar pertama (Tsinghua; Luo, Tang \& Li): 25.750 pasangan pertanyaan--chart dari 780 tabel, 105 domain. NL2VIS jadi bisa diukur. \\
+LLM & -- & langkah kedua: chat AI umum sudah bisa menulis Vega-Lite/matplotlib langsung, tidak perlu sistem NL2VIS khusus. \\
+VisEval & 2024 & langkah \textbf{checking} (Chen et al.; Microsoft Research \& ShanghaiTech): 2.524 query dari 146 database, tiga gate valid, legal, readable. Best Paper IEEE VIS 2024. \\
+nvBench 2.0 & 2025 & langkah \textbf{ambiguity} (Luo et al.): 7.878 pertanyaan \textbf{ambigu}, masing-masing dengan semua chart yang bisa diterima. \\
 \bottomrule
 \end{tabularx}
 \end{center}

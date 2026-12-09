@@ -112,8 +112,14 @@ Istilah yang perlu dipahami:
   \item \istilah{Base rate}: seberapa sering hasil itu terjadi. Kalau 83,5\% sesi selesai, model yang selalu menjawab ``selesai'' sudah benar 83,5\%.
   \item \istilah{Recall}: dari semua kasus satu kelas, berapa yang berhasil ditemukan model.
   \item \istilah{Leakage}: input yang belum diketahui saat model dipakai, atau yang justru akibat dari hasilnya.
-  \item \istilah{SHAP value}: seberapa besar satu input mendorong forecast satu kasus naik atau turun. SHAP menjelaskan \emph{model}, bukan dunia.
+  \item \istilah{SHAP value}: seberapa besar satu input mendorong forecast satu kasus naik atau turun. SHAP menjelaskan \emph{model}, bukan dunia. Kalau dua input membawa informasi yang sama (correlated), credit bisa jatuh ke salah satunya, jadi bar SHAP yang pendek \textbf{tidak} membuktikan input itu tidak penting.
 \end{itemize}
+
+\begin{jebakan}[Confidence bukan correctness]
+Histogram skor kiosk: 289 dari 346 sesi ada di bin teratas, jadi model terlihat sangat yakin. Di reliability diagram, saat model bilang 0,995, kejadiannya hanya 0,885 (n = 295). Model terlalu yakin (overconfident).
+\end{jebakan}
+
+Model baru menjadi \istilah{intelligent system} ketika outputnya dipakai untuk keputusan (kiosk menawarkan bantuan atau tidak). Pilih display berdasarkan keputusan itu.
 
 \section{Kasus kiosk: boleh dinyalakan?}
 
